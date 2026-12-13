@@ -32,8 +32,12 @@ fn collect(directory: &Path, files: &mut Vec<PathBuf>) -> io::Result<()> {
 }
 
 fn main() -> Result<(), Box<dyn std::error::Error>> {
-    let manifest = PathBuf::from(env::var("CARGO_MANIFEST_DIR")?);
-    let root = manifest.join("../..").canonicalize()?;
+    // Canonicalize both sides of strip_prefix, including the Windows verbatim prefix.
+    let manifest = PathBuf::from(env::var("CARGO_MANIFEST_DIR")?).canonicalize()?;
+    let root = manifest
+        .ancestors()
+        .nth(2)
+        .ok_or_else(|| io::Error::other("missing workspace root"))?;
     let mut files = vec![
         root.join("Cargo.toml"),
         root.join("Cargo.lock"),
@@ -75,7 +79,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     hash.update(b"rve-pipeline-source-identity-v1\0");
     for file in files {
         println!("cargo:rerun-if-changed={}", file.display());
-        let path = file.strip_prefix(&root)?.to_string_lossy();
+        let path = file.strip_prefix(root)?.to_string_lossy();
         let bytes = fs::read(&file)?;
         hash.update(&(path.len() as u64).to_le_bytes());
         hash.update(path.as_bytes());
