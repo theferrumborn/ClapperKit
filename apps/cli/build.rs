@@ -20,6 +20,15 @@ fn collect(dir: &Path, files: &mut Vec<String>) {
     }
 }
 fn main() {
+    // Debug builds of the nested CLI parser exceed the Windows main stack.
+    // Reserve address space for rve only. Windows commits pages on demand.
+    if env::var("CARGO_CFG_TARGET_OS").as_deref() == Ok("windows") {
+        match env::var("CARGO_CFG_TARGET_ENV").as_deref() {
+            Ok("msvc") => println!("cargo:rustc-link-arg-bin=rve=/STACK:16777216"),
+            Ok("gnu") => println!("cargo:rustc-link-arg-bin=rve=-Wl,--stack,16777216"),
+            _ => {}
+        }
+    }
     let mut files = vec!["SKILL.md".to_owned(), "skills/README.md".to_owned()];
     for input in ["skills", "SKILL.md"] {
         println!("cargo:rerun-if-changed=../../{input}");

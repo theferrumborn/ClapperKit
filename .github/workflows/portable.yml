@@ -27,6 +27,7 @@ jobs:
           persist-credentials: false
       - run: rustup update stable --no-self-update && rustup default stable && rustc -Vv
       - name: Build CLI and independent verifier
+        id: build
         run: cargo build --locked -p rve-cli -p rve-media-oracle
       - name: Run native CLI and inspect an editable scene
         run: |
@@ -34,8 +35,10 @@ jobs:
           target/debug/rve skills install
           target/debug/rve inspect examples/gallery/motion/scene.json > inspect.json
       - name: Test CLI and documentation
-        run: cargo test --locked -p rve-cli --bin rve --test agent_entry --test docs_lint
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        run: cargo test --locked --no-fail-fast -p rve-cli --bin rve --test agent_entry --test docs_lint
       - name: Test scene, motion and authoring contracts
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
         run: |
           cargo test --locked -p rve-scene --test documented_limits --test reference_doc --test schema_descriptions
           cargo test --locked -p rve-motion --lib reference
