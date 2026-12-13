@@ -6,6 +6,8 @@ Draw a scene in Rust, animate it on a frame clock, inspect the result, then expo
 
 The current scene format is **Scene35**. RustVideo is an independent project. It is not affiliated with or endorsed by the Rust Project or Rust Foundation.
 
+![Make Space motion study](examples/gallery/motion.png)
+
 ## First minute
 
 Use Rust 1.100 or newer and the platform linker. From the source root, install the CLI with one command.
@@ -56,7 +58,16 @@ Install once per project. The CLI creates a single [entry skill](SKILL.md) in .a
 | Swallow | [Flight](examples/swallow-flight/scene.json) | Short illustrated animation cycle |
 | Geometry in Motion | [Vector](examples/vector-study/scene.json) | Shape animation and a traced curve |
 
+![Navigation Array](examples/gallery/hud.png)
+![The Orbital](examples/gallery/cinema.png)
+
 The scene files are authoritative. For the first three studies the distributed excerpts use frames 0 through 179. The other two use the complete scene.
+
+To audit a downloaded gallery from the source root, pass the directory containing the five MP4 files. The verifier decodes each movie, checks dimensions, frame counts, duration and every presentation timestamp, rejects static output and emits SHA-256 receipts. Visual acceptance remains a human review.
+
+```sh
+cargo run --locked --profile fast-release -p rve-media-oracle --example verify_gallery -- gallery
+```
 
 ## Platform boundaries
 
