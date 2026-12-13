@@ -8,9 +8,9 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     let directory = PathBuf::from(env::args_os().nth(1).ok_or("expected gallery directory")?);
     let root = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../examples");
     let mut receipts = vec![];
-    for name in ["motion", "hud", "cinema", "vector-study", "swallow-flight"] {
+    for name in ["motion", "hud", "cinema", "vector-study", "sky-steps"] {
         let excerpt = matches!(name, "motion" | "hud" | "cinema");
-        let scene_dir = if excerpt {
+        let scene_dir = if excerpt || name == "sky-steps" {
             root.join("gallery")
         } else {
             root.clone()

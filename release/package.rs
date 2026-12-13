@@ -89,7 +89,8 @@ fn main() -> io::Result<()> {
         "skills",
         "docs",
         "examples/gallery",
-        "examples/swallow-flight",
+        "benchmarks",
+        "tools/compose/examples/sky_steps.rs",
         "examples/vector-study",
         "assets/fonts/OFL.txt",
     ] {

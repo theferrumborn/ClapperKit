@@ -4,7 +4,7 @@
 
 **Public alpha** · CLI and 30 agent workflows · Rust 1.100+ · MIT OR Apache-2.0
 
-[Quick start](#quick-start) · [Agent workflow](#work-with-a-coding-agent) · [Gallery](#open-the-scenes) · [Rust SDK](#build-a-scene-in-rust) · [Documentation](docs/INDEX.md)
+[Quick start](#quick-start) · [Agent workflow](#work-with-a-coding-agent) · [Gallery](#open-the-scenes) · [Benchmarks](#benchmarks) · [Rust SDK](#build-a-scene-in-rust) · [Documentation](docs/INDEX.md)
 
 [![Make Space for Ideas. Two lines of type beside an illuminated orbital diagram. Open the editable scene.](examples/gallery/motion.png)](examples/gallery/motion/scene.json)
 
@@ -98,10 +98,20 @@ Each image links to the editable scene that produced it.
 | [Navigation Array](examples/gallery/hud/scene.json) · instrument animation | [The Orbital](examples/gallery/cinema/scene.json) · 3D camera and lighting |
 |---|---|
 | [![Animated navigation instruments](examples/gallery/hud.png)](examples/gallery/hud/scene.json) | [![Lit 3D objects with type and graphic overlays](examples/gallery/cinema.png)](examples/gallery/cinema/scene.json) |
-| **[Geometry in Motion](examples/vector-study/scene.json)** · vector morph and path reveal | **[Swallow](examples/swallow-flight/scene.json)** · illustrated flight cycle |
-| [![Morphing geometry and a traced curve](examples/gallery/vector-study.png)](examples/vector-study/scene.json) | [![Illustrated swallow in flight](examples/gallery/swallow-flight.png)](examples/swallow-flight/scene.json) |
 
-The downloadable gallery uses frames 0–179 for Make Space, Navigation Array and The Orbital. Geometry in Motion runs at 60 fps. Swallow is a one-second 320 × 180 drawing study.
+### [Sky Steps](examples/gallery/sky-steps/scene.json) · 1080 × 1920 at 30 fps
+
+A small robot crosses three rooftops in a single tracking shot. The character and environment are built from procedural 3D meshes. [Read the Rust generator](tools/compose/examples/sky_steps.rs) in the source archive.
+
+| Frame 8 | Frame 51 | Frame 79 |
+|---|---|---|
+| ![Robot on the cyan platform](examples/gallery/sky-8.png) | ![Camera follows the robot onto the red platform](examples/gallery/sky-steps.png) | ![Robot reaches the amber platform](examples/gallery/sky-79.png) |
+
+### [Geometry in Motion](examples/vector-study/scene.json) · 1920 × 1080 at 60 fps
+
+[![Morphing geometry and a traced curve](examples/gallery/vector-study.png)](examples/vector-study/scene.json)
+
+The gallery includes six-second excerpts of Make Space, Navigation Array and The Orbital, plus the complete three-second Geometry in Motion and Sky Steps scenes.
 
 <details>
 <summary>Verify all five gallery movies against their scene clocks</summary>
@@ -137,6 +147,35 @@ fn main() -> Result<(), String> {
 ```
 
 The SDK writes the same scene format the CLI can inspect and edit. Explore [procedural drawing](skills/rve-procedural-modeling/SKILL.md), [character continuity](skills/rve-character-continuity/SKILL.md) and [audio editing](docs/AUDIO_EDIT.md).
+
+## Benchmarks
+
+On this Mac, a 60-frame vector explainer exported in **0.378 s**. A 60-frame 3D shot with animated objects and type took **4.716 s**. Both timings include H.264 encoding and MP4 writing.
+
+Apple M4 · 10 CPU cores · 8 GPU cores · 16 GB unified memory · Metal · VideoToolbox · optimized CLI. Median of three measured exports after one warm-up, persistent frame cache off. Throughput is exported frames per second of processing time.
+
+| Editable example | Canvas | Frames | Full export | Throughput |
+|---|---:|---:|---:|---:|
+| [Geometry in Motion](examples/vector-study/scene.json) · vector animation | 1920 × 1080 | 60 | 0.378 s | 158.9 fps |
+| [Make Space](examples/gallery/motion/scene.json) · moving type | 1920 × 1080 | 60 | 1.994 s | 30.1 fps |
+| [Sky Steps](examples/gallery/sky-steps/scene.json) · vertical 3D | 1080 × 1920 | 60 | 3.433 s | 17.5 fps |
+| [Navigation Array](examples/gallery/hud/scene.json) · animated instruments | 1920 × 1080 | 60 | 3.519 s | 17.1 fps |
+| [The Orbital](examples/gallery/cinema/scene.json) · 3D and typography | 1920 × 1080 | 60 | 4.716 s | 12.7 fps |
+
+**H.264 + AAC.** A separate, lightweight sync benchmark moves four small regions over a mostly static background. Four seconds of portrait video exported in **0.606 s**. Two seconds of 4K video exported in **1.077 s**. These figures describe the sync workload. Use the table above to estimate the cost of more complex artwork.
+
+[Reproduce the runs, compare earlier builds and inspect GPU timings](benchmarks/README.md) · [Raw measurements](benchmarks/m4.json)
+
+### Hardware coverage
+
+| Hardware | Local runtime status |
+|---|---|
+| Apple M4 CPU and integrated GPU | Tested together on macOS. The table uses GPU rendering. |
+| AMD CPUs and Radeon GPUs | Untested. Planned for the next hardware test round. |
+| Intel CPUs and integrated or Arc GPUs | Untested. Planned for the next hardware test round. |
+| NVIDIA GPUs and NVENC | Untested. Planned for the next hardware test round. |
+
+Have a machine we haven't measured? Run the [same scenes](benchmarks/README.md) and open a hardware report. We welcome successes, fallback reports and failures. Reproducible results can be added here after review.
 
 ## What ships today
 
