@@ -1,0 +1,42 @@
+name: Linux and Windows
+on:
+  workflow_dispatch:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  cli:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    env:
+      CARGO_INCREMENTAL: '0'
+      CARGO_PROFILE_DEV_DEBUG: '0'
+      CARGO_PROFILE_TEST_DEBUG: '0'
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: rustup update stable --no-self-update && rustup default stable && rustc -Vv
+      - name: Build CLI and independent verifier
+        run: cargo build --locked -p rve-cli -p rve-media-oracle
+      - name: Run native CLI and inspect an editable scene
+        run: |
+          target/debug/rve capabilities --json
+          target/debug/rve skills install
+          target/debug/rve inspect examples/gallery/motion/scene.json > inspect.json
+      - name: Test CLI and documentation
+        run: cargo test --locked -p rve-cli --bin rve --test agent_entry --test docs_lint
+      - name: Test scene, motion and authoring contracts
+        run: |
+          cargo test --locked -p rve-scene --test documented_limits --test reference_doc --test schema_descriptions
+          cargo test --locked -p rve-motion --lib reference
+          cargo test --locked -p rve-compose --test reference_doc
