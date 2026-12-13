@@ -84,6 +84,9 @@ fn main() -> io::Result<()> {
         "SECURITY.md",
         "CHANGELOG.md",
         "README.md",
+        // Keep setup instructions and the offline player next to the editable scenes.
+        "INSTALL.md",
+        "gallery",
         "CONTRIBUTING.md",
         "SKILL.md",
         "skills",

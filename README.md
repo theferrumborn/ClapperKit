@@ -4,15 +4,17 @@
 
 **Public alpha** · CLI and 30 agent workflows · Rust 1.100+ · MIT OR Apache-2.0
 
-[Quick start](#quick-start) · [Agent workflow](#work-with-a-coding-agent) · [Gallery](#open-the-scenes) · [Benchmarks](#benchmarks) · [Rust SDK](#build-a-scene-in-rust) · [Documentation](docs/INDEX.md)
+[Install & connect your agent](INSTALL.md) · [Quick start](#quick-start) · [Agent workflow](#work-with-a-coding-agent) · [Gallery](#open-the-scenes) · [Benchmarks](#benchmarks) · [Rust SDK](#build-a-scene-in-rust) · [Documentation](docs/INDEX.md)
 
-[![Make Space for Ideas. Two lines of type beside an illuminated orbital diagram. Open the editable scene.](examples/gallery/motion.png)](examples/gallery/motion/scene.json)
+[![Make Space animated preview](gallery/previews/motion.gif)](gallery/motion.mp4)
 
-*Make Space · Frame 60 at 1920 × 1080. [Open the scene](examples/gallery/motion/scene.json) or [change the headline](#change-the-headline).*
+*Make Space · [Watch the 6-second MP4](gallery/motion.mp4) · 1920 × 1080. [Open the scene](examples/gallery/motion/scene.json) or [change the headline](#change-the-headline).*
 
 ClapperKit is the working title for the RustVideo engine and tools. The command is `rve`. Your source files hold the artwork, timing, camera paths and asset references. You can review a change in Git, preview a single frame and export just the section you need.
 
 ## Quick start
+
+[Install the macOS binary or build from source](INSTALL.md). For Codex, Claude Code, Cursor, Copilot and Gemini CLI, see [agent setup](INSTALL.md#c-connect-an-existing-agent).
 
 From the source root, install the CLI with Rust 1.100 or newer and your platform's linker.
 
@@ -93,23 +95,26 @@ The end frame is exclusive. The exporter refuses to overwrite an existing movie.
 
 ## Open the scenes
 
-Each image links to the editable scene that produced it.
+Open a preview for the silent Full HD MP4. Titles link to editable scenes. If the file view offers a download, save the MP4 to play it locally. Both archives include an offline player. Open `gallery/index.html` in your browser after extraction.
 
 | [Navigation Array](examples/gallery/hud/scene.json) · instrument animation | [The Orbital](examples/gallery/cinema/scene.json) · 3D camera and lighting |
 |---|---|
-| [![Animated navigation instruments](examples/gallery/hud.png)](examples/gallery/hud/scene.json) | [![Lit 3D objects with type and graphic overlays](examples/gallery/cinema.png)](examples/gallery/cinema/scene.json) |
+| [![Animated navigation instruments](gallery/previews/hud.gif)](gallery/hud.mp4) | [![Lit 3D objects with graphic overlays](gallery/previews/cinema.gif)](gallery/cinema.mp4) |
+| [Watch Navigation Array · 6 s](gallery/hud.mp4) | [Watch The Orbital · 6 s](gallery/cinema.mp4) |
 
 ### [Sky Steps](examples/gallery/sky-steps/scene.json) · 1080 × 1920 at 30 fps
 
-A small robot crosses three rooftops in a single tracking shot. The character and environment are built from procedural 3D meshes. [Read the Rust generator](tools/compose/examples/sky_steps.rs) in the source archive.
+[Watch Sky Steps · 3 s](gallery/sky-steps.mp4) · A small robot crosses three rooftops in a single tracking shot. The character and environment are built from procedural 3D meshes. [Read the Rust generator](tools/compose/examples/sky_steps.rs) in the source archive.
 
-| Frame 8 | Frame 51 | Frame 79 |
+| Frame 8 | Animated preview | Frame 79 |
 |---|---|---|
-| ![Robot on the cyan platform](examples/gallery/sky-8.png) | ![Camera follows the robot onto the red platform](examples/gallery/sky-steps.png) | ![Robot reaches the amber platform](examples/gallery/sky-79.png) |
+| ![Robot on the cyan platform](examples/gallery/sky-8.png) | [![Camera follows the robot](gallery/previews/sky-steps.gif)](gallery/sky-steps.mp4) | ![Robot reaches the amber platform](examples/gallery/sky-79.png) |
 
 ### [Geometry in Motion](examples/vector-study/scene.json) · 1920 × 1080 at 60 fps
 
-[![Morphing geometry and a traced curve](examples/gallery/vector-study.png)](examples/vector-study/scene.json)
+[![Morphing geometry and a traced curve](gallery/previews/vector-study.gif)](gallery/vector-study.mp4)
+
+[Watch Geometry in Motion · 3 s](gallery/vector-study.mp4)
 
 The gallery includes six-second excerpts of Make Space, Navigation Array and The Orbital, plus the complete three-second Geometry in Motion and Sky Steps scenes.
 
