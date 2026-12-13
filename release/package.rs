@@ -36,7 +36,44 @@ fn main() -> io::Result<()> {
     let root = dest.join("rustvideo");
     for binary in ["rve", "rve-media-oracle"] {
         let file = format!("{}{}", binary, env::consts::EXE_SUFFIX);
-        copy(&Path::new(build).join(&file), &root.join("bin").join(&file))?;
+        let target = root.join("bin").join(&file);
+        copy(&Path::new(build).join(&file), &target)?;
+        #[cfg(target_os = "macos")]
+        {
+            // Mach-O linker debug maps can retain private toolchain paths after rustc remapping.
+            for (tool, args) in [
+                ("/usr/bin/strip", &["-S", "-x"][..]),
+                (
+                    "/usr/bin/codesign",
+                    &["--force", "--sign", "-", "--timestamp=none"][..],
+                ),
+                ("/usr/bin/codesign", &["--verify", "--strict"][..]),
+            ] {
+                if !Command::new(tool)
+                    .args(args)
+                    .arg(&target)
+                    .status()?
+                    .success()
+                {
+                    return Err(io::Error::other(format!(
+                        "failed to prepare {file} with {tool}"
+                    )));
+                }
+            }
+        }
+        let bytes = fs::read(&target)?;
+        for var in ["HOME", "CARGO_HOME", "CARGO_TARGET_DIR"] {
+            if let Ok(value) = env::var(var) {
+                if value.len() > 4
+                    && Path::new(&value).is_absolute()
+                    && bytes.windows(value.len()).any(|s| s == value.as_bytes())
+                {
+                    return Err(io::Error::other(format!(
+                        "{file} retains a local {var} path"
+                    )));
+                }
+            }
+        }
     }
     for name in [
         "LICENSE-MIT",
