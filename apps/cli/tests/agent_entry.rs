@@ -52,7 +52,7 @@ fn install_route_and_review_are_offline_and_non_destructive() {
         let body = run(&["skills", "show", name]);
         assert_eq!(
             body["markdown"],
-            fs::read_to_string(dst.join(format!("references/skills/{name}/SKILL.md"))).unwrap()
+            fs::read_to_string(dst.join(format!("references/skills/{name}/guide.md"))).unwrap()
         );
     }
     for brief in ["sessiz 2D dizi", "silent 3D animation"] {

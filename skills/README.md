@@ -2,17 +2,17 @@
 
 ## Select a Rust production workflow
 
-From the repository root, pass the brief as one quoted argument.
+With the installed CLI, pass the brief as one quoted argument.
 
 ```sh
-cargo run -q -p rve-compose --example route_skills -- "Sessiz 2D + 3B dizi, karakter ve PBR"
+rve skills route "Sessiz 2D + 3B dizi, karakter ve PBR"
 ```
 
 Read the returned skill names in order. The local matcher uses English and Turkish words and can miss synonyms, inflections or negation. Check the brief against the table below and add any missing discipline. A silent request excludes sound work. The selector reads no project files and starts no render.
 
 Use Rust for all procedural scene and asset generation, layout calculations, captions, validation and review helpers. Keep editable Scene and Motion documents, linked assets and vector data beside the Rust authoring source. Run the existing Rust CLI directly for supported operations. For custom generators, use the [Compose SDK](../docs/COMPOSE_REFERENCE.md) and its [examples](../tools/compose/examples/visual_checks.rs). Never introduce a Python generator, helper, notebook or subprocess.
 
-Start with the deliverable. The project skills exposed through `.agents/skills` cover writing, directing, shot planning, drawing prompts, character drawing, continuity, motion doctrine, film styles, data/code/architecture explainers, procedural audio, reference video rebuilding, frame-by-frame visual review, and social repurposing. Production and import instructions are also available directly below.
+Start with the deliverable. The specialist guides bundled with `rve skills install` cover writing, directing, shot planning, drawing prompts, character drawing, continuity, motion doctrine, film styles, data/code/architecture explainers, procedural audio, reference video rebuilding, frame-by-frame visual review, and social repurposing. Production and import instructions are also available directly below.
 
 | When you need to… | Open | Try it with |
 |---|---|---|

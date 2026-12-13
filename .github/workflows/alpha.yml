@@ -1,0 +1,38 @@
+name: CLI alpha
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: rustup update stable && rustup default stable
+      - run: cargo install cargo-deny --locked --version 0.20.2
+      - run: cargo deny check
+      - run: cargo test --locked -p rve-cli --bin rve --test docs_lint --test agent_entry --test native_audio_export
+      - run: cargo test --locked -p rve-compose --test reference_doc
+      - run: cargo test --locked -p rve-scene --test documented_limits --test reference_doc --test schema_descriptions
+      - run: cargo test --locked -p rve-motion --lib reference
+      - name: Build a local unsigned candidate
+        if: github.event_name == 'workflow_dispatch'
+        run: |
+          export RUSTFLAGS="--remap-path-prefix=$HOME=/builder --remap-path-prefix=$PWD=/src"
+          cargo build --locked --profile fast-release -p rve-cli -p rve-media-oracle
+          rustc --edition 2024 release/package.rs -o target/package-alpha
+          target/package-alpha target/fast-release dist
+          cd dist
+          tar -czf cli-macos-$(uname -m).tar.gz rustvideo
+          shasum -a 256 *.tar.gz > SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'workflow_dispatch'
+        with:
+          name: unsigned-cli-candidate
+          path: |
+            dist/*.tar.gz
+            dist/SHA256SUMS
+          if-no-files-found: error

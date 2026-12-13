@@ -20,7 +20,7 @@ fn collect(dir: &Path, files: &mut Vec<String>) {
     }
 }
 fn main() {
-    let mut files = vec!["SKILL.md".to_owned()];
+    let mut files = vec!["SKILL.md".to_owned(), "skills/README.md".to_owned()];
     for input in ["skills", "SKILL.md"] {
         println!("cargo:rerun-if-changed=../../{input}");
     }
@@ -30,18 +30,16 @@ fn main() {
             collect(&e.path(), &mut files);
         }
     }
-    for name in ["CLI", "MOTION", "SCENE", "COMPOSE"] {
-        let path = format!("docs/{name}_REFERENCE.md");
-        println!("cargo:rerun-if-changed=../../{path}");
-        files.push(path);
-    }
+    // Include the public, curated guides with the installed workflows.
+    println!("cargo:rerun-if-changed=../../docs");
+    collect(Path::new("../../docs"), &mut files);
     files.sort();
     let mut source = String::from("&[\n");
     for file in files {
         let target = if file == "SKILL.md" {
             file.clone()
         } else {
-            format!("references/{file}")
+            format!("references/{file}").replace("/SKILL.md", "/guide.md")
         };
         source.push_str(&format!("({target:?},include_str!(concat!(env!(\"CARGO_MANIFEST_DIR\"),\"/../../\",{file:?}))),\n"));
     }

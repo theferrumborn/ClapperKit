@@ -30,7 +30,7 @@ fn names() -> Vec<&'static str> {
         .iter()
         .filter_map(|(p, _)| {
             p.strip_prefix("references/skills/")?
-                .strip_suffix("/SKILL.md")
+                .strip_suffix("/guide.md")
         })
         .filter(|n| !n.contains('/'))
         .collect()
@@ -46,12 +46,12 @@ pub(crate) fn run(action: Guide) -> Result<Value, Box<dyn Error>> {
             Ok(json!({"skills":rve_compose::routing::production_skills(&brief)}))
         }
         Guide::Show { name } => {
-            let key = format!("references/skills/{name}/SKILL.md");
+            let key = format!("references/skills/{name}/guide.md");
             let (_, body) = FILES
                 .iter()
                 .find(|(path, _)| *path == key)
                 .ok_or("unknown workflow, see rve skills list")?;
-            Ok(json!({"name":name,"markdown":body}))
+            Ok(json!({"name":name,"markdown":body.replace("/SKILL.md","/guide.md")}))
         }
         Guide::Install { dir } => {
             // Claim a new root exclusively, then publish the entry point last.
@@ -62,7 +62,9 @@ pub(crate) fn run(action: Guide) -> Result<Value, Box<dyn Error>> {
             for (file, text) in FILES.iter().rev() {
                 let path = dir.join(file);
                 fs::create_dir_all(path.parent().unwrap())?;
-                fs::File::create_new(path)?.write_all(text.as_bytes())?;
+                // Specialist guides must not register as independent auto-discovered skills.
+                let linked = text.replace("/SKILL.md", "/guide.md");
+                fs::File::create_new(path)?.write_all(linked.as_bytes())?;
             }
             Ok(json!({"entry":dir.join("SKILL.md"),"files":FILES.len(),"skills":names()}))
         }
