@@ -7,10 +7,10 @@ use std::{
 };
 static ID: AtomicU64 = AtomicU64::new(0);
 
-#[path = "../../mcp/tests/support/brush_contract.rs"]
+#[path = "../../../fixtures/support/brush_contract.rs"]
 mod brush_contract;
 
-#[path = "../../mcp/tests/support/glyph_contract.rs"]
+#[path = "../../../fixtures/support/glyph_contract.rs"]
 mod glyph_contract;
 
 fn root() -> PathBuf {

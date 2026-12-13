@@ -4,7 +4,7 @@ use super::*;
 use serde_json::json;
 use std::sync::atomic::{AtomicU64, Ordering};
 
-#[path = "../../../apps/mcp/tests/support/glyph_contract.rs"]
+#[path = "../../../fixtures/support/glyph_contract.rs"]
 mod fixture;
 
 struct Root(PathBuf);

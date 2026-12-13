@@ -6,7 +6,7 @@ mod canonical_unused_attribute_tests {
     #[test]
     fn unlit_masked_varying_color_matches_cpu() {
         let mut value: Value = serde_json::from_str(include_str!(
-            "../../../fixtures/canonical-tie-mask-v1/red-green.json"
+            "../../../../fixtures/canonical-tie-mask-v1/red-green.json"
         ))
         .unwrap();
         // Retain the original mask cutoffs and interpolated vertex alpha while
@@ -34,7 +34,7 @@ mod canonical_unused_attribute_tests {
     #[test]
     fn dense_unlit_fixed4_admits_and_matches_cpu() {
         let mut value: Value = serde_json::from_str(include_str!(
-            "../../../fixtures/scene21-clipping-v1/near.json"
+            "../../../../fixtures/scene21-clipping-v1/near.json"
         ))
         .unwrap();
         let native = &mut value["layers"][0]["content"]["scene"];
@@ -84,7 +84,7 @@ mod canonical_unused_attribute_tests {
     #[test]
     fn lit_and_unlit_blended_scene_match_cpu() {
         let input: Value = serde_json::from_str(include_str!(
-            "../../../fixtures/scene21-clipping-v1/near.json"
+            "../../../../fixtures/scene21-clipping-v1/near.json"
         ))
         .unwrap();
         for unlit in [false, true] {
@@ -115,11 +115,11 @@ mod canonical_unused_attribute_tests {
             if pinned {
                 let baseline = if unlit {
                     include_bytes!(
-                        "../../../fixtures/canonical-unused-attrs-v1/near-unlit-baseline.rgba8"
+                        "../../../../fixtures/canonical-unused-attrs-v1/near-unlit-baseline.rgba8"
                     )
                 } else {
                     include_bytes!(
-                        "../../../fixtures/canonical-unused-attrs-v1/near-baseline.rgba8"
+                        "../../../../fixtures/canonical-unused-attrs-v1/near-baseline.rgba8"
                     )
                 };
                 assert_eq!(actual.rgba.as_slice(), baseline);

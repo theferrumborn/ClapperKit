@@ -5,7 +5,7 @@ use crate::{FONT, FrameCache, TEMP_ID};
 use rve_render::{Backend, Frame, Renderer};
 use std::{fs, path::PathBuf, sync::atomic::Ordering};
 
-#[path = "../../../apps/mcp/tests/support/glyph_contract.rs"]
+#[path = "../../../fixtures/support/glyph_contract.rs"]
 mod fixture;
 
 fn document() -> Value {

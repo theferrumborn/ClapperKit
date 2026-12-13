@@ -5,7 +5,7 @@ use crate::{FrameCache, TEMP_ID};
 use rve_render::{Backend, Frame, Renderer};
 use std::{fs, path::PathBuf, sync::atomic::Ordering};
 
-#[path = "../../../apps/mcp/tests/support/brush_contract.rs"]
+#[path = "../../../fixtures/support/brush_contract.rs"]
 mod fixture;
 
 struct Root(PathBuf);
