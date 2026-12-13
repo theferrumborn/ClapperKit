@@ -365,7 +365,8 @@ pub fn gpu_available() -> bool {
     #[cfg(feature = "gpu")]
     {
         static AVAILABLE: std::sync::OnceLock<bool> = std::sync::OnceLock::new();
-        *AVAILABLE.get_or_init(|| gpu::GpuRenderer::new().is_ok())
+        // Software adapters such as Windows WARP are not hardware acceleration.
+        *AVAILABLE.get_or_init(|| gpu::GpuRenderer::open_raster(false).is_ok())
     }
     #[cfg(not(feature = "gpu"))]
     {

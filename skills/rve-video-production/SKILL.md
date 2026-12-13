@@ -295,6 +295,11 @@ For example, when the generated project contains this font license:
 ```sh
 rve project package-declared artifacts/my-video/scene.json --output artifacts/my-video.rvepack --max-bytes 1073741824 --extra assets/fonts/OFL.txt --max-extra-bytes 1048576
 rve project verify-declared artifacts/my-video.rvepack --max-bytes 1073741824
+```
+
+Restore on macOS or Linux only.
+
+```sh macos linux
 rve project restore-declared artifacts/my-video.rvepack --output artifacts/my-video-restored --max-bytes 1073741824
 ```
 

@@ -707,8 +707,12 @@ impl GpuRenderer {
     }
 
     pub fn new() -> Result<Self, RenderError> {
-        // Preserve raster's software fallback only after all hardware fails.
-        crate::native_gpu::open(true, |adapter| {
+        // Preserve software fallback when the caller explicitly requests raster GPU.
+        Self::open_raster(true)
+    }
+
+    pub(super) fn open_raster(allow_software: bool) -> Result<Self, RenderError> {
+        crate::native_gpu::open(allow_software, |adapter| {
             Self::from_adapter(adapter).map_err(|e| e.to_string())
         })
         .map_err(RenderError::Gpu)

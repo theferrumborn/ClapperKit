@@ -4,7 +4,13 @@ use serde_json::{Value, json};
 use std::{fs, path::Path};
 
 fn check_block(lang: &str, body: &str, root: &Path, cli: &clap::Command) -> Vec<String> {
+    // Validate platform-specific examples where the command exists in the CLI.
     let mut errors = Vec::new();
+    let lang = match lang {
+        "sh macos linux" if cfg!(any(target_os = "macos", target_os = "linux")) => "sh",
+        "sh macos linux" => return errors,
+        other => other,
+    };
     if matches!(lang, "sh" | "bash" | "zsh" | "shell") {
         for line in body.replace("\\\n", " ").lines() {
             let first = line.split_whitespace().next().unwrap_or("");

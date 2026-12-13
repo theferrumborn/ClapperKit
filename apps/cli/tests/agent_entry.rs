@@ -8,8 +8,9 @@ fn run(args: &[&str]) -> Value {
         .unwrap();
     assert!(
         out.status.success(),
-        "{:?} {}",
+        "{:?} exited with {}: {}",
         args,
+        out.status,
         String::from_utf8_lossy(&out.stderr)
     );
     serde_json::from_slice(&out.stdout).unwrap()

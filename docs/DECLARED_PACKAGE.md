@@ -9,6 +9,11 @@ rve project package-declared my-project/scene.json --output project.rvepack --ma
 rve project package-declared my-project/scene.json --output project-with-license.rvepack --max-bytes 1073741824 --extra assets/fonts/OFL.txt --max-extra-bytes 1048576
 rve project package-declared my-project/scene.json --output managed.rvepack --max-bytes 1073741824 --include-managed --max-managed-bytes 16777216
 rve project verify-declared project.rvepack --max-bytes 1073741824
+```
+
+Restore on macOS or Linux only.
+
+```sh macos linux
 rve project restore-declared project.rvepack --output restored-project --max-bytes 1073741824
 ```
 
