@@ -2,7 +2,7 @@
 
 **Create and edit video with code or a coding agent.** Draw a character, animate a title, move a camera through a 3D scene, then combine the layers in one editable project.
 
-**Public alpha** · CLI and 30 agent workflows · Rust 1.100+ · MIT OR Apache-2.0
+[**Download v0.1.0-alpha**](https://github.com/theferrumborn/ClapperKit/releases/tag/v0.1.0-alpha) · CLI and 30 agent workflows · Rust 1.100+ · MIT OR Apache-2.0
 
 [Install & connect your agent](INSTALL.md) · [Quick start](#quick-start) · [Agent workflow](#work-with-a-coding-agent) · [Gallery](#open-the-scenes) · [Benchmarks](#benchmarks) · [Rust SDK](#build-a-scene-in-rust) · [Documentation](docs/INDEX.md)
 
@@ -10,7 +10,7 @@
 
 *Make Space · [Watch the 6-second MP4](gallery/motion.mp4) · 1920 × 1080. [Open the scene](examples/gallery/motion/scene.json) or [change the headline](#change-the-headline).*
 
-ClapperKit is the working title for the RustVideo engine and tools. The command is `rve`. Your source files hold the artwork, timing, camera paths and asset references. You can review a change in Git, preview a single frame and export just the section you need.
+ClapperKit packages the RustVideo engine and tools. The command is `rve`. Your source files hold the artwork, timing, camera paths and asset references. You can review a change in Git, preview a single frame and export just the section you need.
 
 ## Quick start
 
@@ -176,9 +176,9 @@ Apple M4 · 10 CPU cores · 8 GPU cores · 16 GB unified memory · Metal · Vide
 | Hardware | Local runtime status |
 |---|---|
 | Apple M4 CPU and integrated GPU | Tested together on macOS. The table uses GPU rendering. |
-| AMD CPUs and Radeon GPUs | Untested. Planned for the next hardware test round. |
-| Intel CPUs and integrated or Arc GPUs | Untested. Planned for the next hardware test round. |
-| NVIDIA GPUs and NVENC | Untested. Planned for the next hardware test round. |
+| AMD CPUs and Radeon GPUs | Hardware benchmarking is planned. |
+| Intel CPUs and integrated or Arc GPUs | Hardware benchmarking is planned. |
+| NVIDIA GPUs and NVENC | Hardware benchmarking is planned. |
 
 Have a machine we haven't measured? Run the [same scenes](benchmarks/README.md) and open a hardware report. We welcome successes, fallback reports and failures. Reproducible results can be added here after review.
 
@@ -195,9 +195,9 @@ Have a machine we haven't measured? Run the [same scenes](benchmarks/README.md) 
 
 The current scene format is **Scene35**. Keep the seed, assets, lockfile and render settings with your project. Output can vary with GPU drivers and hardware encoders.
 
-**macOS on Apple silicon** is the first tested target. H.264 uses Apple VideoToolbox through Rust bindings. Audio encoding and MP4 packaging run in Rust. Local preview archives are ad hoc signed and have no Apple notarization.
+**macOS on Apple silicon** is the first tested target. H.264 uses Apple VideoToolbox through Rust bindings. Audio encoding and MP4 packaging run in Rust. The macOS binaries are ad hoc signed and have no Apple notarization.
 
-**Linux and Windows** are experimental. Hardware H.264 on supported x86-64 systems requires the `vendor-h264` feature and compatible drivers. Check the build with `rve capabilities --json` and a short export.
+**Linux and Windows** are experimental source builds. [Follow the native build and test jobs](https://github.com/theferrumborn/ClapperKit/actions/workflows/portable.yml). The default builds support scene authoring and previews. Hardware H.264 on supported x86-64 systems requires the `vendor-h264` feature and compatible drivers. Check the build with `rve capabilities --json` and a short export.
 
 ## Documentation and contributions
 

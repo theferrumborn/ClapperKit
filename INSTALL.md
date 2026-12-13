@@ -2,6 +2,8 @@
 
 The command is `rve`. Choose **A** for the ready-to-run Apple silicon package or **B** to build from source. Then follow **C** in the project your agent will edit. You can also use the CLI directly without an AI account.
 
+[Get the release files and SHA256SUMS](https://github.com/theferrumborn/ClapperKit/releases/tag/v0.1.0-alpha). Use the named source archive for the instructions below. GitHub also generates archives with different top-level directory names.
+
 ## A. Use the macOS arm64 archive
 
 Start in a fresh directory containing the binary archive and the trusted release checksum list. These commands use the current directory for installation. Keep it in a permanent location with enough space for your projects.
@@ -11,7 +13,7 @@ uname -sm
 shasum -a 256 rustvideo-macos-arm64-0.1.0-alpha.tar.gz
 ```
 
-Expect `Darwin arm64`. Compare the full digest with the entry for this filename in `SHA256SUMS` before extraction. Stop on a mismatch. The local alpha has ad hoc signatures and has not been notarized by Apple. If macOS blocks it, use the source build or wait for a notarized package. Keep system security settings enabled.
+Expect `Darwin arm64`. Compare the full digest with the entry for this filename in `SHA256SUMS` before extraction. Stop on a mismatch. The macOS alpha has ad hoc signatures and has not been notarized by Apple. If macOS blocks it, use the source build or wait for a notarized package. Keep system security settings enabled.
 
 ```sh
 test ! -e rustvideo && tar -xzf rustvideo-macos-arm64-0.1.0-alpha.tar.gz
@@ -41,6 +43,20 @@ rve capabilities --json
 ```
 
 Cargo normally installs into `~/.cargo/bin`. If you set `CARGO_INSTALL_ROOT`, use its bin directory instead. The first build downloads dependencies. This command installs the CLI only. Keep the source checkout for the Rust authoring SDK and gallery verification examples. Apple silicon is the tested release target. On another platform check the reported capabilities before promising hardware export.
+
+### Windows and Linux
+
+On x86-64 Windows, install the Rust MSVC toolchain and Visual Studio Build Tools with Desktop development with C++ and a Windows SDK for the linker. In PowerShell, from the source root, run the following commands.
+
+```powershell
+cargo install --locked --path apps/cli --bin rve --profile fast-release
+Get-Command rve
+rve capabilities --json
+```
+
+If PowerShell cannot find the executable, restart the terminal or use `& "$HOME\.cargo\bin\rve.exe" capabilities --json` with the default Cargo install location. In the following examples use `Get-Command rve` wherever a POSIX shell uses `command -v rve`.
+
+On x86-64 Linux, install a system linker and standard development tools (for example the Ubuntu package `build-essential`) and follow the Cargo steps above. Both systems use the same project-local skill commands. Hardware video export on these platforms is experimental and requires an additional build feature and compatible drivers. The default CLI build and scene tests do not verify a hardware encoder.
 
 ## C. Connect an existing agent
 
