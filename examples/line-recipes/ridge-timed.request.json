@@ -1,0 +1,76 @@
+{
+  "authoring_version": 1,
+  "recipe": {
+    "id": "line-study",
+    "revision": 1
+  },
+  "instance_id": "ridge",
+  "name": "Ridge line study",
+  "canvas": {
+    "width": 640,
+    "height": 360,
+    "fps": {
+      "numerator": 30,
+      "denominator": 1
+    }
+  },
+  "timeline": {
+    "duration_frames": 120,
+    "events": {
+      "title_in": 25,
+      "draw_start": 15,
+      "draw_end": 95
+    }
+  },
+  "content": {
+    "text": {
+      "eyebrow": "FIELD / 01",
+      "title": "FOLLOW\nTHE RIDGE",
+      "subtitle": "An original contour study.",
+      "footer": "LINE STUDY / ORIGINAL GEOMETRY"
+    },
+    "items": {}
+  },
+  "theme": {
+    "background": [
+      0.025,
+      0.055,
+      0.075,
+      1
+    ],
+    "accent": [
+      0.22,
+      0.88,
+      0.75,
+      1
+    ],
+    "primary": [
+      0.95,
+      0.97,
+      0.95,
+      1
+    ],
+    "muted": [
+      0.58,
+      0.7,
+      0.7,
+      1
+    ]
+  },
+  "parameters": {},
+  "seed": 414,
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "assets": [
+    {
+      "id": "drawing",
+      "path": "assets/ridge.svg",
+      "kind": "svg"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[package]
+name = "rve-scene"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+rve-core = { version = "0.1.0", path = "../core" }
+rve-animation = { version = "0.1.0", path = "../animation" }
+serde.workspace = true
+serde_json.workspace = true
+# Isolate exact decimal decoding from the frozen legacy parser's Cargo features.
+serde_json_exact = { package = "rve-serde-json-exact", version = "=1.0.157", path = "../../vendor/serde-json-exact", features = ["float_roundtrip"] }
+schemars.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,164 @@
+{
+  "name": "Violet native perspective with original stereo pulse cues",
+  "audio": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "assets": [
+      {
+        "id": "original-synth",
+        "path": "assets/violet-native3d-sync.wav"
+      }
+    ],
+    "tracks": [
+      {
+        "id": "soundtrack",
+        "asset": "original-synth",
+        "start_frame": 0,
+        "end_frame": 300,
+        "source_start_sample": 0,
+        "source_end_sample": 480000,
+        "gain": 1.0,
+        "fade_in_samples": 0,
+        "fade_out_samples": 0,
+        "loop": false,
+        "channel_map": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "word_cues": [
+      {
+        "text": "pulse 1",
+        "start_sample": 48000,
+        "end_sample": 51200
+      },
+      {
+        "text": "pulse 2",
+        "start_sample": 144000,
+        "end_sample": 147200
+      },
+      {
+        "text": "pulse 3",
+        "start_sample": 240000,
+        "end_sample": 243200
+      },
+      {
+        "text": "pulse 4",
+        "start_sample": 336000,
+        "end_sample": 339200
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "audio-cue-surround",
+      "content": {
+        "type": "rect",
+        "width": 48,
+        "height": 32
+      },
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "transform": {
+        "x": 584,
+        "y": 8
+      },
+      "animations": []
+    },
+    {
+      "id": "audio-cue-0",
+      "content": {
+        "type": "rect",
+        "width": 32,
+        "height": 16
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 592,
+        "y": 16
+      },
+      "animations": [],
+      "start_frame": 30,
+      "end_frame": 32
+    },
+    {
+      "id": "audio-cue-1",
+      "content": {
+        "type": "rect",
+        "width": 32,
+        "height": 16
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 592,
+        "y": 16
+      },
+      "animations": [],
+      "start_frame": 90,
+      "end_frame": 92
+    },
+    {
+      "id": "audio-cue-2",
+      "content": {
+        "type": "rect",
+        "width": 32,
+        "height": 16
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 592,
+        "y": 16
+      },
+      "animations": [],
+      "start_frame": 150,
+      "end_frame": 152
+    },
+    {
+      "id": "audio-cue-3",
+      "content": {
+        "type": "rect",
+        "width": 32,
+        "height": 16
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 592,
+        "y": 16
+      },
+      "animations": [],
+      "start_frame": 210,
+      "end_frame": 212
+    }
+  ]
+}

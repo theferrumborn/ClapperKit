@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "operations": [
+    {
+      "type": "replace_native_light",
+      "id": "sculpture",
+      "light": {
+        "id": "soft-key",
+        "rotation_xyzw": [
+          -0.40821789367673483,
+          -0.23456971600980447,
+          -0.109381654946615,
+          0.875426098065593
+        ],
+        "rotation_keys": [],
+        "linear_rgb": [
+          1,
+          0.88,
+          0.76
+        ],
+        "intensity": 0.95,
+        "intensity_keys": [],
+        "shadow": {
+          "type": "orthographic",
+          "origin": [
+            -0.81,
+            4.59,
+            -3.25
+          ],
+          "origin_translation_tracks": [],
+          "vertical_span": 8,
+          "near": 0.1,
+          "far": 16,
+          "resolution": 256,
+          "bias_ndc": 0.006,
+          "filter": "pcf3x3"
+        }
+      }
+    },
+    {
+      "type": "replace_native_material",
+      "id": "sculpture",
+      "material": {
+        "id": "floor",
+        "base_rgba": [
+          0.42,
+          0.45,
+          0.48,
+          1
+        ],
+        "alpha": {
+          "type": "opaque"
+        },
+        "diffuse": 0.85,
+        "specular_rgb": [
+          0.02,
+          0.02,
+          0.02
+        ],
+        "shininess": 10,
+        "cull": "back"
+      }
+    },
+    {
+      "type": "set_layer_transform",
+      "id": "description",
+      "transform": {
+        "x": 40,
+        "y": 191,
+        "scale_x": 1,
+        "scale_y": 1,
+        "rotation_degrees": 0,
+        "opacity": 1
+      }
+    },
+    {
+      "type": "set_layer_color",
+      "id": "description",
+      "color": [
+        0.8,
+        0.82,
+        0.8,
+        1
+      ]
+    },
+    {
+      "type": "set_layer_color",
+      "id": "footer",
+      "color": [
+        0.96,
+        0.97,
+        0.95,
+        1
+      ]
+    },
+    {
+      "type": "set_layer_color",
+      "id": "edition",
+      "color": [
+        0.96,
+        0.97,
+        0.95,
+        1
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+[package]
+name = "rve-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "rve"
+path = "src/main.rs"
+
+[dependencies]
+rve-scene = { version = "0.1.0", path = "../../crates/scene" }
+rve-project = { version = "0.1.0", path = "../../crates/project" }
+rve-graphics = { version = "0.1.0", path = "../../crates/graphics" }
+rve-render = { version = "0.1.0", path = "../../crates/render" }
+rve-media = { version = "0.1.0", path = "../../crates/media" }
+rve-agent = { version = "0.1.0", path = "../../crates/agent" }
+rve-audio = { version = "0.1.0", path = "../../crates/audio" }
+rve-motion = { version = "0.1.0", path = "../../tools/motion" }
+rve-compose = { version = "0.1.0", path = "../../tools/compose" }
+rve-miracle = { version = "0.1.0", path = "../../crates/miracle" }
+rve-import3d = { version = "0.1.0", path = "../../crates/import3d" }
+serde.workspace = true
+clap.workspace = true
+serde_json = { workspace = true, features = ["raw_value"] }
+blake3.workspace = true
+rusty_aac = "=2.3.0"
+gif = "=0.14.2"
+rusty_vp9 = "=0.3.0"
+oxideav-core = { version = "=0.1.42", path = "../../vendor/oxideav-core" }
+oxideav-prores = "=0.1.4"
+oxideav-opus = { version = "=0.1.2", default-features = false }
+ctrlc = { version = "3.5.2", default-features = false, features = ["termination"] }
+
+
+[target.'cfg(all(target_arch = "x86_64", any(target_os = "linux", target_os = "windows")))'.dependencies]
+# Rust driver APIs. oneVPL generates ABI types from headers at build time.
+rusty_nvenc = { version = "=0.6.0", optional = true }
+amffi = { version = "=0.1.0", optional = true }
+vpl-sys = { version = "=0.2.3", optional = true }
+libloading = { version = "0.9", optional = true }
+
+[features]
+vendor-h264 = ["dep:rusty_nvenc", "dep:amffi", "dep:vpl-sys", "dep:libloading"]
+# Let an external Rust application supply experimental GPU consent.
+embedded-cli = ["gpu"]
+gif-decode = ["rve-project/gif-decode"]
+default = ["gpu"]
+# Offline compatibility builds only. Automatic exports always use H.264.
+av1-export = []
+gpu = ["rve-render/gpu", "rve-agent/gpu"]
+# Opt-in filtered native texture path; the CPU reference is enabled as well.
+experimental-native3d-mip-gpu = ["gpu", "rve-render/experimental-native3d-mip-gpu"]
+# Expose the existing canonical raster implementation through the CLI build.
+gpu-canonical-raster = ["gpu", "rve-render/gpu-canonical-raster"]
+# Enable the experimental bounded canonical carrier layout for this CLI build.
+gpu-canonical-bands = ["gpu-canonical-raster", "rve-render/gpu-canonical-bands"]
+audio-decode = ["rve-project/audio-decode", "rve-agent/audio-decode"]
+# Optional bounded clip decoding and CPU clip compositing input capture.
+clip-decode = ["rve-project/clip-decode"]
+# Opt-in SIMD assembly acceleration for rav1e AV1 encoding.
+av1-asm = ["rve-media/av1-asm", "rve-agent/av1-asm"]
+
+[target.'cfg(unix)'.dependencies]
+nix = { version = "0.31.3", default-features = false, features = ["fs"] }
+
+[dev-dependencies]
+rve-media-oracle = { version = "0.1.0", path = "../../tools/media-oracle" }
+shlex = "=2.0.1"
+rve-audio = { version = "0.1.0", path = "../../crates/audio", features = ["decode"] }
+
+[lints]
+workspace = true
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2 = { version = "0.6.3", default-features = false, features = ["std"] }
+objc2-foundation = { version = "0.3.2", default-features = false, features = ["std", "NSArray", "NSDictionary", "NSError", "NSValue", "NSObject", "NSString", "NSURL"] }
+objc2-av-foundation = { version = "0.3.2", default-features = false, features = ["std", "AVAssetWriter", "AVAssetWriterInput", "AVVideoSettings", "objc2-core-video", "AVMediaFormat", "objc2-core-media"] }
+objc2-core-media = { version = "0.3.2", default-features = false, features = ["std", "CMBase", "CMFormatDescription", "CMSampleBuffer", "CMTime", "objc2-core-video"] }
+objc2-core-video = { version = "0.3.2", default-features = false, features = ["std", "CVBase", "CVBuffer", "CVImageBuffer", "CVPixelBuffer", "CVReturn", "objc2-core-graphics"] }
+# Typed inspection uses existing locked Apple bindings; native color observation requires macOS 12+.
+objc2-core-foundation = { version = "0.3.2", default-features = false, features = ["std", "CFBase", "CFString", "CFNumber", "CFPropertyList", "CFData"] }

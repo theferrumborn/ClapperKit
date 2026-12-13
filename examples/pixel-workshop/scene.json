@@ -1,0 +1,4731 @@
+{
+  "schema_version": 35,
+  "name": "Signal crew / indexed field workshop",
+  "width": 1920,
+  "height": 1080,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "duration_frames": 300,
+  "seed": 2026103012,
+  "background": [
+    0.05490196,
+    0.08235294,
+    0.16862746,
+    1.0
+  ],
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "assets": [
+    {
+      "id": "rover-0-pose-0",
+      "path": "assets/scene-rover-0-pose-0.png",
+      "kind": "png"
+    },
+    {
+      "id": "rover-0-pose-1",
+      "path": "assets/scene-rover-0-pose-1.png",
+      "kind": "png"
+    },
+    {
+      "id": "rover-1-pose-0",
+      "path": "assets/scene-rover-1-pose-0.png",
+      "kind": "png"
+    },
+    {
+      "id": "rover-1-pose-1",
+      "path": "assets/scene-rover-1-pose-1.png",
+      "kind": "png"
+    },
+    {
+      "id": "rover-2-pose-0",
+      "path": "assets/scene-rover-2-pose-0.png",
+      "kind": "png"
+    },
+    {
+      "id": "rover-2-pose-1",
+      "path": "assets/scene-rover-2-pose-1.png",
+      "kind": "png"
+    }
+  ],
+  "layers": [
+    {
+      "id": "integer-enlargement",
+      "content": {
+        "type": "composition",
+        "composition": "native-field"
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale_x": 6.0,
+        "scale_y": 6.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null,
+      "sampling": {
+        "source": "nearest"
+      }
+    }
+  ],
+  "compositions": [
+    {
+      "id": "native-field",
+      "width": 320,
+      "height": 180,
+      "duration_frames": 300,
+      "seed": 0,
+      "background": [
+        0.05490196,
+        0.08235294,
+        0.16862746,
+        1.0
+      ],
+      "layers": [
+        {
+          "id": "title",
+          "content": {
+            "type": "text",
+            "text": "SIGNAL CREW / SOLAR FIELD",
+            "font": "sans",
+            "size": 9.0,
+            "max_width": 296.0
+          },
+          "color": [
+            0.972549,
+            0.9490196,
+            0.85490197,
+            1.0
+          ],
+          "transform": {
+            "x": 12.0,
+            "y": 8.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null,
+          "effects": [
+            {
+              "type": "palette_quantize",
+              "palette": {
+                "colors": [
+                  [
+                    248,
+                    242,
+                    218,
+                    255
+                  ]
+                ]
+              },
+              "alpha": {
+                "type": "binary",
+                "threshold": 0.25
+              }
+            }
+          ]
+        },
+        {
+          "id": "subtitle",
+          "content": {
+            "type": "text",
+            "text": "THREE ROVERS COLLECT FOUR CHARGE READINGS",
+            "font": "sans",
+            "size": 9.0,
+            "max_width": 296.0
+          },
+          "color": [
+            0.25882354,
+            0.827451,
+            0.8627451,
+            1.0
+          ],
+          "transform": {
+            "x": 12.0,
+            "y": 23.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null,
+          "effects": [
+            {
+              "type": "palette_quantize",
+              "palette": {
+                "colors": [
+                  [
+                    66,
+                    211,
+                    220,
+                    255
+                  ]
+                ]
+              },
+              "alpha": {
+                "type": "binary",
+                "threshold": 0.25
+              }
+            }
+          ]
+        },
+        {
+          "id": "stage",
+          "content": {
+            "type": "rect",
+            "width": 300.0,
+            "height": 73.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.14117648,
+            0.2,
+            0.29803923,
+            1.0
+          ],
+          "transform": {
+            "x": 10.0,
+            "y": 40.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "stage-label",
+          "content": {
+            "type": "text",
+            "text": "FIELD CREW / 6 HZ PALETTE",
+            "font": "sans",
+            "size": 9.0,
+            "max_width": 288.0
+          },
+          "color": [
+            0.972549,
+            0.9490196,
+            0.85490197,
+            1.0
+          ],
+          "transform": {
+            "x": 16.0,
+            "y": 44.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null,
+          "effects": [
+            {
+              "type": "palette_quantize",
+              "palette": {
+                "colors": [
+                  [
+                    248,
+                    242,
+                    218,
+                    255
+                  ]
+                ]
+              },
+              "alpha": {
+                "type": "binary",
+                "threshold": 0.25
+              }
+            }
+          ]
+        },
+        {
+          "id": "rover-0-drawing-0",
+          "content": {
+            "type": "indexed_image",
+            "asset": "rover-0-pose-0",
+            "width": 32.0,
+            "height": 32.0,
+            "palette": {
+              "type": "embedded",
+              "cycle": {
+                "start": 2,
+                "length": 4,
+                "rate_hz": {
+                  "numerator": 6,
+                  "denominator": 1
+                },
+                "phase_offset": 0,
+                "direction": "forward",
+                "clock": "owner"
+              }
+            }
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 18.0,
+            "y": 63.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 18.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 30.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 120,
+                  "value": 42.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 180,
+                  "value": 34.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 240,
+                  "value": 26.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value": 18.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 0,
+          "end_frame": 30,
+          "sampling": {
+            "source": "nearest"
+          }
+        },
+        {
+          "id": "rover-0-drawing-2",
+          "content": {
+            "type": "indexed_image",
+            "asset": "rover-0-pose-0",
+            "width": 32.0,
+            "height": 32.0,
+            "palette": {
+              "type": "embedded",
+              "cycle": {
+                "start": 2,
+                "length": 4,
+                "rate_hz": {
+                  "numerator": 6,
+                  "denominator": 1
+                },
+                "phase_offset": 0,
+                "direction": "forward",
+                "clock": "owner"
+              }
+            }
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 18.0,
+            "y": 63.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 18.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 30.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 120,
+                  "value": 42.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 180,
+                  "value": 34.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 240,
+                  "value": 26.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value": 18.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 60,
+          "end_frame": 90,
+          "sampling": {
+            "source": "nearest"
+          }
+        },
+        {
+          "id": "rover-0-drawing-4",
+          "content": {
+            "type": "indexed_image",
+            "asset": "rover-0-pose-0",
+            "width": 32.0,
+            "height": 32.0,
+            "palette": {
+              "type": "embedded",
+              "cycle": {
+                "start": 2,
+                "length": 4,
+                "rate_hz": {
+                  "numerator": 6,
+                  "denominator": 1
+                },
+                "phase_offset": 0,
+                "direction": "forward",
+                "clock": "owner"
+              }
+            }
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 18.0,
+            "y": 63.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 18.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 30.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 120,
+                  "value": 42.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 180,
+                  "value": 34.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 240,
+                  "value": 26.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value": 18.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 120,
+          "end_frame": 150,
+          "sampling": {
+            "source": "nearest"
+          }
+        },
+        {
+          "id": "rover-0-drawing-6",
+          "content": {
+            "type": "indexed_image",
+            "asset": "rover-0-pose-0",
+            "width": 32.0,
+            "height": 32.0,
+            "palette": {
+              "type": "embedded",
+              "cycle": {
+                "start": 2,
+                "length": 4,
+                "rate_hz": {
+                  "numerator": 6,
+                  "denominator": 1
+                },
+                "phase_offset": 0,
+                "direction": "forward",
+                "clock": "owner"
+              }
+            }
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 18.0,
+            "y": 63.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 18.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 30.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 120,
+                  "value": 42.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 180,
+                  "value": 34.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 240,
+                  "value": 26.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value": 18.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 180,
+          "end_frame": 210,
+          "sampling": {
+            "source": "nearest"
+          }
+        },
+        {
+          "id": "rover-0-drawing-8",
+          "content": {
+            "type": "indexed_image",
+            "asset": "rover-0-pose-0",
+            "width": 32.0,
+            "height": 32.0,
+            "palette": {
+              "type": "embedded",
+              "cycle": {
+                "start": 2,
+                "length": 4,
+                "rate_hz": {
+                  "numerator": 6,
+                  "denominator": 1
+                },
+                "phase_offset": 0,
+                "direction": "forward",
+                "clock": "owner"
+              }
+            }
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 18.0,
+            "y": 63.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 18.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 30.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 120,
+                  "value": 42.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 180,
+                  "value": 34.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 240,
+                  "value": 26.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value": 18.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 240,
+          "end_frame": 270,
+          "sampling": {
+            "source": "nearest"
+          }
+        },
+        {
+          "id": "rover-0-drawing-1",
+          "content": {
+            "type": "indexed_image",
+            "asset": "rover-0-pose-1",
+            "width": 32.0,
+            "height": 32.0,
+            "palette": {
+              "type": "embedded",
+              "cycle": {
+                "start": 2,
+                "length": 4,
+                "rate_hz": {
+                  "numerator": 6,
+                  "denominator": 1
+                },
+                "phase_offset": 0,
+                "direction": "forward",
+                "clock": "owner"
+              }
+            }
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 18.0,
+            "y": 63.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 18.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 30.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 120,
+                  "value": 42.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 180,
+                  "value": 34.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 240,
+                  "value": 26.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value": 18.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 30,
+          "end_frame": 60,
+          "sampling": {
+            "source": "nearest"
+          }
+        },
+        {
+          "id": "rover-0-drawing-3",
+          "content": {
+            "type": "indexed_image",
+            "asset": "rover-0-pose-1",
+            "width": 32.0,
+            "height": 32.0,
+            "palette": {
+              "type": "embedded",
+              "cycle": {
+                "start": 2,
+                "length": 4,
+                "rate_hz": {
+                  "numerator": 6,
+                  "denominator": 1
+                },
+                "phase_offset": 0,
+                "direction": "forward",
+                "clock": "owner"
+              }
+            }
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 18.0,
+            "y": 63.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 18.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 30.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 120,
+                  "value": 42.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 180,
+                  "value": 34.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 240,
+                  "value": 26.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value": 18.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 90,
+          "end_frame": 120,
+          "sampling": {
+            "source": "nearest"
+          }
+        },
+        {
+          "id": "rover-0-drawing-5",
+          "content": {
+            "type": "indexed_image",
+            "asset": "rover-0-pose-1",
+            "width": 32.0,
+            "height": 32.0,
+            "palette": {
+              "type": "embedded",
+              "cycle": {
+                "start": 2,
+                "length": 4,
+                "rate_hz": {
+                  "numerator": 6,
+                  "denominator": 1
+                },
+                "phase_offset": 0,
+                "direction": "forward",
+                "clock": "owner"
+              }
+            }
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 18.0,
+            "y": 63.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 18.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 30.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 120,
+                  "value": 42.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 180,
+                  "value": 34.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 240,
+                  "value": 26.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value": 18.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 150,
+          "end_frame": 180,
+          "sampling": {
+            "source": "nearest"
+          }
+        },
+        {
+          "id": "rover-0-drawing-7",
+          "content": {
+            "type": "indexed_image",
+            "asset": "rover-0-pose-1",
+            "width": 32.0,
+            "height": 32.0,
+            "palette": {
+              "type": "embedded",
+              "cycle": {
+                "start": 2,
+                "length": 4,
+                "rate_hz": {
+                  "numerator": 6,
+                  "denominator": 1
+                },
+                "phase_offset": 0,
+                "direction": "forward",
+                "clock": "owner"
+              }
+            }
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 18.0,
+            "y": 63.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 18.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 30.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 120,
+                  "value": 42.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 180,
+                  "value": 34.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 240,
+                  "value": 26.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value": 18.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 210,
+          "end_frame": 240,
+          "sampling": {
+            "source": "nearest"
+          }
+        },
+        {
+          "id": "rover-0-drawing-9",
+          "content": {
+            "type": "indexed_image",
+            "asset": "rover-0-pose-1",
+            "width": 32.0,
+            "height": 32.0,
+            "palette": {
+              "type": "embedded",
+              "cycle": {
+                "start": 2,
+                "length": 4,
+                "rate_hz": {
+                  "numerator": 6,
+                  "denominator": 1
+                },
+                "phase_offset": 0,
+                "direction": "forward",
+                "clock": "owner"
+              }
+            }
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 18.0,
+            "y": 63.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 18.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 30.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 120,
+                  "value": 42.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 180,
+                  "value": 34.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 240,
+                  "value": 26.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value": 18.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 270,
+          "end_frame": 300,
+          "sampling": {
+            "source": "nearest"
+          }
+        },
+        {
+          "id": "crew-label-0",
+          "content": {
+            "type": "text",
+            "text": "NODE 01",
+            "font": "sans",
+            "size": 9.0,
+            "max_width": 55.0
+          },
+          "color": [
+            0.972549,
+            0.9490196,
+            0.85490197,
+            1.0
+          ],
+          "transform": {
+            "x": 18.0,
+            "y": 100.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null,
+          "effects": [
+            {
+              "type": "palette_quantize",
+              "palette": {
+                "colors": [
+                  [
+                    248,
+                    242,
+                    218,
+                    255
+                  ]
+                ]
+              },
+              "alpha": {
+                "type": "binary",
+                "threshold": 0.25
+              }
+            }
+          ]
+        },
+        {
+          "id": "rover-1-drawing-1",
+          "content": {
+            "type": "indexed_image",
+            "asset": "rover-1-pose-0",
+            "width": 32.0,
+            "height": 32.0,
+            "palette": {
+              "type": "embedded",
+              "cycle": {
+                "start": 2,
+                "length": 4,
+                "rate_hz": {
+                  "numerator": 6,
+                  "denominator": 1
+                },
+                "phase_offset": 1,
+                "direction": "forward",
+                "clock": "owner"
+              }
+            }
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 108.0,
+            "y": 63.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 108.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 120.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 120,
+                  "value": 132.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 180,
+                  "value": 124.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 240,
+                  "value": 116.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value": 108.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 30,
+          "end_frame": 60,
+          "sampling": {
+            "source": "nearest"
+          }
+        },
+        {
+          "id": "rover-1-drawing-3",
+          "content": {
+            "type": "indexed_image",
+            "asset": "rover-1-pose-0",
+            "width": 32.0,
+            "height": 32.0,
+            "palette": {
+              "type": "embedded",
+              "cycle": {
+                "start": 2,
+                "length": 4,
+                "rate_hz": {
+                  "numerator": 6,
+                  "denominator": 1
+                },
+                "phase_offset": 1,
+                "direction": "forward",
+                "clock": "owner"
+              }
+            }
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 108.0,
+            "y": 63.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 108.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 120.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 120,
+                  "value": 132.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 180,
+                  "value": 124.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 240,
+                  "value": 116.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value": 108.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 90,
+          "end_frame": 120,
+          "sampling": {
+            "source": "nearest"
+          }
+        },
+        {
+          "id": "rover-1-drawing-5",
+          "content": {
+            "type": "indexed_image",
+            "asset": "rover-1-pose-0",
+            "width": 32.0,
+            "height": 32.0,
+            "palette": {
+              "type": "embedded",
+              "cycle": {
+                "start": 2,
+                "length": 4,
+                "rate_hz": {
+                  "numerator": 6,
+                  "denominator": 1
+                },
+                "phase_offset": 1,
+                "direction": "forward",
+                "clock": "owner"
+              }
+            }
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 108.0,
+            "y": 63.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 108.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 120.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 120,
+                  "value": 132.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 180,
+                  "value": 124.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 240,
+                  "value": 116.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value": 108.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 150,
+          "end_frame": 180,
+          "sampling": {
+            "source": "nearest"
+          }
+        },
+        {
+          "id": "rover-1-drawing-7",
+          "content": {
+            "type": "indexed_image",
+            "asset": "rover-1-pose-0",
+            "width": 32.0,
+            "height": 32.0,
+            "palette": {
+              "type": "embedded",
+              "cycle": {
+                "start": 2,
+                "length": 4,
+                "rate_hz": {
+                  "numerator": 6,
+                  "denominator": 1
+                },
+                "phase_offset": 1,
+                "direction": "forward",
+                "clock": "owner"
+              }
+            }
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 108.0,
+            "y": 63.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 108.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 120.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 120,
+                  "value": 132.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 180,
+                  "value": 124.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 240,
+                  "value": 116.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value": 108.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 210,
+          "end_frame": 240,
+          "sampling": {
+            "source": "nearest"
+          }
+        },
+        {
+          "id": "rover-1-drawing-9",
+          "content": {
+            "type": "indexed_image",
+            "asset": "rover-1-pose-0",
+            "width": 32.0,
+            "height": 32.0,
+            "palette": {
+              "type": "embedded",
+              "cycle": {
+                "start": 2,
+                "length": 4,
+                "rate_hz": {
+                  "numerator": 6,
+                  "denominator": 1
+                },
+                "phase_offset": 1,
+                "direction": "forward",
+                "clock": "owner"
+              }
+            }
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 108.0,
+            "y": 63.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 108.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 120.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 120,
+                  "value": 132.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 180,
+                  "value": 124.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 240,
+                  "value": 116.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value": 108.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 270,
+          "end_frame": 300,
+          "sampling": {
+            "source": "nearest"
+          }
+        },
+        {
+          "id": "rover-1-drawing-0",
+          "content": {
+            "type": "indexed_image",
+            "asset": "rover-1-pose-1",
+            "width": 32.0,
+            "height": 32.0,
+            "palette": {
+              "type": "embedded",
+              "cycle": {
+                "start": 2,
+                "length": 4,
+                "rate_hz": {
+                  "numerator": 6,
+                  "denominator": 1
+                },
+                "phase_offset": 1,
+                "direction": "forward",
+                "clock": "owner"
+              }
+            }
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 108.0,
+            "y": 63.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 108.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 120.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 120,
+                  "value": 132.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 180,
+                  "value": 124.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 240,
+                  "value": 116.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value": 108.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 0,
+          "end_frame": 30,
+          "sampling": {
+            "source": "nearest"
+          }
+        },
+        {
+          "id": "rover-1-drawing-2",
+          "content": {
+            "type": "indexed_image",
+            "asset": "rover-1-pose-1",
+            "width": 32.0,
+            "height": 32.0,
+            "palette": {
+              "type": "embedded",
+              "cycle": {
+                "start": 2,
+                "length": 4,
+                "rate_hz": {
+                  "numerator": 6,
+                  "denominator": 1
+                },
+                "phase_offset": 1,
+                "direction": "forward",
+                "clock": "owner"
+              }
+            }
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 108.0,
+            "y": 63.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 108.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 120.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 120,
+                  "value": 132.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 180,
+                  "value": 124.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 240,
+                  "value": 116.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value": 108.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 60,
+          "end_frame": 90,
+          "sampling": {
+            "source": "nearest"
+          }
+        },
+        {
+          "id": "rover-1-drawing-4",
+          "content": {
+            "type": "indexed_image",
+            "asset": "rover-1-pose-1",
+            "width": 32.0,
+            "height": 32.0,
+            "palette": {
+              "type": "embedded",
+              "cycle": {
+                "start": 2,
+                "length": 4,
+                "rate_hz": {
+                  "numerator": 6,
+                  "denominator": 1
+                },
+                "phase_offset": 1,
+                "direction": "forward",
+                "clock": "owner"
+              }
+            }
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 108.0,
+            "y": 63.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 108.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 120.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 120,
+                  "value": 132.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 180,
+                  "value": 124.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 240,
+                  "value": 116.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value": 108.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 120,
+          "end_frame": 150,
+          "sampling": {
+            "source": "nearest"
+          }
+        },
+        {
+          "id": "rover-1-drawing-6",
+          "content": {
+            "type": "indexed_image",
+            "asset": "rover-1-pose-1",
+            "width": 32.0,
+            "height": 32.0,
+            "palette": {
+              "type": "embedded",
+              "cycle": {
+                "start": 2,
+                "length": 4,
+                "rate_hz": {
+                  "numerator": 6,
+                  "denominator": 1
+                },
+                "phase_offset": 1,
+                "direction": "forward",
+                "clock": "owner"
+              }
+            }
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 108.0,
+            "y": 63.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 108.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 120.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 120,
+                  "value": 132.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 180,
+                  "value": 124.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 240,
+                  "value": 116.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value": 108.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 180,
+          "end_frame": 210,
+          "sampling": {
+            "source": "nearest"
+          }
+        },
+        {
+          "id": "rover-1-drawing-8",
+          "content": {
+            "type": "indexed_image",
+            "asset": "rover-1-pose-1",
+            "width": 32.0,
+            "height": 32.0,
+            "palette": {
+              "type": "embedded",
+              "cycle": {
+                "start": 2,
+                "length": 4,
+                "rate_hz": {
+                  "numerator": 6,
+                  "denominator": 1
+                },
+                "phase_offset": 1,
+                "direction": "forward",
+                "clock": "owner"
+              }
+            }
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 108.0,
+            "y": 63.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 108.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 120.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 120,
+                  "value": 132.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 180,
+                  "value": 124.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 240,
+                  "value": 116.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value": 108.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 240,
+          "end_frame": 270,
+          "sampling": {
+            "source": "nearest"
+          }
+        },
+        {
+          "id": "crew-label-1",
+          "content": {
+            "type": "text",
+            "text": "NODE 02",
+            "font": "sans",
+            "size": 9.0,
+            "max_width": 55.0
+          },
+          "color": [
+            0.972549,
+            0.9490196,
+            0.85490197,
+            1.0
+          ],
+          "transform": {
+            "x": 108.0,
+            "y": 100.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null,
+          "effects": [
+            {
+              "type": "palette_quantize",
+              "palette": {
+                "colors": [
+                  [
+                    248,
+                    242,
+                    218,
+                    255
+                  ]
+                ]
+              },
+              "alpha": {
+                "type": "binary",
+                "threshold": 0.25
+              }
+            }
+          ]
+        },
+        {
+          "id": "rover-2-drawing-0",
+          "content": {
+            "type": "indexed_image",
+            "asset": "rover-2-pose-0",
+            "width": 32.0,
+            "height": 32.0,
+            "palette": {
+              "type": "embedded",
+              "cycle": {
+                "start": 2,
+                "length": 4,
+                "rate_hz": {
+                  "numerator": 6,
+                  "denominator": 1
+                },
+                "phase_offset": 2,
+                "direction": "forward",
+                "clock": "owner"
+              }
+            }
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 199.0,
+            "y": 63.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 199.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 211.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 120,
+                  "value": 223.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 180,
+                  "value": 215.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 240,
+                  "value": 207.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value": 199.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 0,
+          "end_frame": 30,
+          "sampling": {
+            "source": "nearest"
+          }
+        },
+        {
+          "id": "rover-2-drawing-2",
+          "content": {
+            "type": "indexed_image",
+            "asset": "rover-2-pose-0",
+            "width": 32.0,
+            "height": 32.0,
+            "palette": {
+              "type": "embedded",
+              "cycle": {
+                "start": 2,
+                "length": 4,
+                "rate_hz": {
+                  "numerator": 6,
+                  "denominator": 1
+                },
+                "phase_offset": 2,
+                "direction": "forward",
+                "clock": "owner"
+              }
+            }
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 199.0,
+            "y": 63.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 199.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 211.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 120,
+                  "value": 223.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 180,
+                  "value": 215.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 240,
+                  "value": 207.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value": 199.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 60,
+          "end_frame": 90,
+          "sampling": {
+            "source": "nearest"
+          }
+        },
+        {
+          "id": "rover-2-drawing-4",
+          "content": {
+            "type": "indexed_image",
+            "asset": "rover-2-pose-0",
+            "width": 32.0,
+            "height": 32.0,
+            "palette": {
+              "type": "embedded",
+              "cycle": {
+                "start": 2,
+                "length": 4,
+                "rate_hz": {
+                  "numerator": 6,
+                  "denominator": 1
+                },
+                "phase_offset": 2,
+                "direction": "forward",
+                "clock": "owner"
+              }
+            }
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 199.0,
+            "y": 63.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 199.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 211.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 120,
+                  "value": 223.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 180,
+                  "value": 215.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 240,
+                  "value": 207.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value": 199.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 120,
+          "end_frame": 150,
+          "sampling": {
+            "source": "nearest"
+          }
+        },
+        {
+          "id": "rover-2-drawing-6",
+          "content": {
+            "type": "indexed_image",
+            "asset": "rover-2-pose-0",
+            "width": 32.0,
+            "height": 32.0,
+            "palette": {
+              "type": "embedded",
+              "cycle": {
+                "start": 2,
+                "length": 4,
+                "rate_hz": {
+                  "numerator": 6,
+                  "denominator": 1
+                },
+                "phase_offset": 2,
+                "direction": "forward",
+                "clock": "owner"
+              }
+            }
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 199.0,
+            "y": 63.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 199.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 211.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 120,
+                  "value": 223.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 180,
+                  "value": 215.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 240,
+                  "value": 207.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value": 199.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 180,
+          "end_frame": 210,
+          "sampling": {
+            "source": "nearest"
+          }
+        },
+        {
+          "id": "rover-2-drawing-8",
+          "content": {
+            "type": "indexed_image",
+            "asset": "rover-2-pose-0",
+            "width": 32.0,
+            "height": 32.0,
+            "palette": {
+              "type": "embedded",
+              "cycle": {
+                "start": 2,
+                "length": 4,
+                "rate_hz": {
+                  "numerator": 6,
+                  "denominator": 1
+                },
+                "phase_offset": 2,
+                "direction": "forward",
+                "clock": "owner"
+              }
+            }
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 199.0,
+            "y": 63.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 199.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 211.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 120,
+                  "value": 223.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 180,
+                  "value": 215.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 240,
+                  "value": 207.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value": 199.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 240,
+          "end_frame": 270,
+          "sampling": {
+            "source": "nearest"
+          }
+        },
+        {
+          "id": "rover-2-drawing-1",
+          "content": {
+            "type": "indexed_image",
+            "asset": "rover-2-pose-1",
+            "width": 32.0,
+            "height": 32.0,
+            "palette": {
+              "type": "embedded",
+              "cycle": {
+                "start": 2,
+                "length": 4,
+                "rate_hz": {
+                  "numerator": 6,
+                  "denominator": 1
+                },
+                "phase_offset": 2,
+                "direction": "forward",
+                "clock": "owner"
+              }
+            }
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 199.0,
+            "y": 63.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 199.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 211.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 120,
+                  "value": 223.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 180,
+                  "value": 215.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 240,
+                  "value": 207.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value": 199.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 30,
+          "end_frame": 60,
+          "sampling": {
+            "source": "nearest"
+          }
+        },
+        {
+          "id": "rover-2-drawing-3",
+          "content": {
+            "type": "indexed_image",
+            "asset": "rover-2-pose-1",
+            "width": 32.0,
+            "height": 32.0,
+            "palette": {
+              "type": "embedded",
+              "cycle": {
+                "start": 2,
+                "length": 4,
+                "rate_hz": {
+                  "numerator": 6,
+                  "denominator": 1
+                },
+                "phase_offset": 2,
+                "direction": "forward",
+                "clock": "owner"
+              }
+            }
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 199.0,
+            "y": 63.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 199.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 211.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 120,
+                  "value": 223.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 180,
+                  "value": 215.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 240,
+                  "value": 207.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value": 199.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 90,
+          "end_frame": 120,
+          "sampling": {
+            "source": "nearest"
+          }
+        },
+        {
+          "id": "rover-2-drawing-5",
+          "content": {
+            "type": "indexed_image",
+            "asset": "rover-2-pose-1",
+            "width": 32.0,
+            "height": 32.0,
+            "palette": {
+              "type": "embedded",
+              "cycle": {
+                "start": 2,
+                "length": 4,
+                "rate_hz": {
+                  "numerator": 6,
+                  "denominator": 1
+                },
+                "phase_offset": 2,
+                "direction": "forward",
+                "clock": "owner"
+              }
+            }
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 199.0,
+            "y": 63.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 199.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 211.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 120,
+                  "value": 223.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 180,
+                  "value": 215.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 240,
+                  "value": 207.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value": 199.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 150,
+          "end_frame": 180,
+          "sampling": {
+            "source": "nearest"
+          }
+        },
+        {
+          "id": "rover-2-drawing-7",
+          "content": {
+            "type": "indexed_image",
+            "asset": "rover-2-pose-1",
+            "width": 32.0,
+            "height": 32.0,
+            "palette": {
+              "type": "embedded",
+              "cycle": {
+                "start": 2,
+                "length": 4,
+                "rate_hz": {
+                  "numerator": 6,
+                  "denominator": 1
+                },
+                "phase_offset": 2,
+                "direction": "forward",
+                "clock": "owner"
+              }
+            }
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 199.0,
+            "y": 63.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 199.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 211.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 120,
+                  "value": 223.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 180,
+                  "value": 215.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 240,
+                  "value": 207.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value": 199.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 210,
+          "end_frame": 240,
+          "sampling": {
+            "source": "nearest"
+          }
+        },
+        {
+          "id": "rover-2-drawing-9",
+          "content": {
+            "type": "indexed_image",
+            "asset": "rover-2-pose-1",
+            "width": 32.0,
+            "height": 32.0,
+            "palette": {
+              "type": "embedded",
+              "cycle": {
+                "start": 2,
+                "length": 4,
+                "rate_hz": {
+                  "numerator": 6,
+                  "denominator": 1
+                },
+                "phase_offset": 2,
+                "direction": "forward",
+                "clock": "owner"
+              }
+            }
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 199.0,
+            "y": 63.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 199.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 211.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 120,
+                  "value": 223.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 180,
+                  "value": 215.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 240,
+                  "value": 207.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value": 199.0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 270,
+          "end_frame": 300,
+          "sampling": {
+            "source": "nearest"
+          }
+        },
+        {
+          "id": "crew-label-2",
+          "content": {
+            "type": "text",
+            "text": "NODE 03",
+            "font": "sans",
+            "size": 9.0,
+            "max_width": 55.0
+          },
+          "color": [
+            0.972549,
+            0.9490196,
+            0.85490197,
+            1.0
+          ],
+          "transform": {
+            "x": 199.0,
+            "y": 100.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null,
+          "effects": [
+            {
+              "type": "palette_quantize",
+              "palette": {
+                "colors": [
+                  [
+                    248,
+                    242,
+                    218,
+                    255
+                  ]
+                ]
+              },
+              "alpha": {
+                "type": "binary",
+                "threshold": 0.25
+              }
+            }
+          ]
+        },
+        {
+          "id": "chapter-0",
+          "content": {
+            "type": "text",
+            "text": "01 / BOOT THE CREW",
+            "font": "sans",
+            "size": 9.0,
+            "max_width": 142.0
+          },
+          "color": [
+            0.972549,
+            0.9490196,
+            0.85490197,
+            1.0
+          ],
+          "transform": {
+            "x": 12.0,
+            "y": 123.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": 60,
+          "effects": [
+            {
+              "type": "palette_quantize",
+              "palette": {
+                "colors": [
+                  [
+                    248,
+                    242,
+                    218,
+                    255
+                  ]
+                ]
+              },
+              "alpha": {
+                "type": "binary",
+                "threshold": 0.25
+              }
+            }
+          ]
+        },
+        {
+          "id": "chapter-1",
+          "content": {
+            "type": "text",
+            "text": "02 / MOVE THE CELLS",
+            "font": "sans",
+            "size": 9.0,
+            "max_width": 142.0
+          },
+          "color": [
+            0.972549,
+            0.9490196,
+            0.85490197,
+            1.0
+          ],
+          "transform": {
+            "x": 12.0,
+            "y": 123.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 60,
+          "end_frame": 150,
+          "effects": [
+            {
+              "type": "palette_quantize",
+              "palette": {
+                "colors": [
+                  [
+                    248,
+                    242,
+                    218,
+                    255
+                  ]
+                ]
+              },
+              "alpha": {
+                "type": "binary",
+                "threshold": 0.25
+              }
+            }
+          ]
+        },
+        {
+          "id": "chapter-2",
+          "content": {
+            "type": "text",
+            "text": "03 / READ THE FIELD",
+            "font": "sans",
+            "size": 9.0,
+            "max_width": 142.0
+          },
+          "color": [
+            0.972549,
+            0.9490196,
+            0.85490197,
+            1.0
+          ],
+          "transform": {
+            "x": 12.0,
+            "y": 123.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 150,
+          "end_frame": 240,
+          "effects": [
+            {
+              "type": "palette_quantize",
+              "palette": {
+                "colors": [
+                  [
+                    248,
+                    242,
+                    218,
+                    255
+                  ]
+                ]
+              },
+              "alpha": {
+                "type": "binary",
+                "threshold": 0.25
+              }
+            }
+          ]
+        },
+        {
+          "id": "chapter-3",
+          "content": {
+            "type": "text",
+            "text": "04 / COLORS RETURN",
+            "font": "sans",
+            "size": 9.0,
+            "max_width": 142.0
+          },
+          "color": [
+            0.972549,
+            0.9490196,
+            0.85490197,
+            1.0
+          ],
+          "transform": {
+            "x": 12.0,
+            "y": 123.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 240,
+          "end_frame": 300,
+          "effects": [
+            {
+              "type": "palette_quantize",
+              "palette": {
+                "colors": [
+                  [
+                    248,
+                    242,
+                    218,
+                    255
+                  ]
+                ]
+              },
+              "alpha": {
+                "type": "binary",
+                "threshold": 0.25
+              }
+            }
+          ]
+        },
+        {
+          "id": "chart-heading",
+          "content": {
+            "type": "text",
+            "text": "CHARGE / TILE UNITS",
+            "font": "sans",
+            "size": 9.0,
+            "max_width": 146.0
+          },
+          "color": [
+            0.25882354,
+            0.827451,
+            0.8627451,
+            1.0
+          ],
+          "transform": {
+            "x": 166.0,
+            "y": 119.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null,
+          "effects": [
+            {
+              "type": "palette_quantize",
+              "palette": {
+                "colors": [
+                  [
+                    66,
+                    211,
+                    220,
+                    255
+                  ]
+                ]
+              },
+              "alpha": {
+                "type": "binary",
+                "threshold": 0.25
+              }
+            }
+          ]
+        },
+        {
+          "id": "reading-0-unit-0",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.25882354,
+            0.827451,
+            0.8627451,
+            1.0
+          ],
+          "transform": {
+            "x": 166.0,
+            "y": 160.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 90,
+          "end_frame": null
+        },
+        {
+          "id": "reading-0-unit-1",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.25882354,
+            0.827451,
+            0.8627451,
+            1.0
+          ],
+          "transform": {
+            "x": 166.0,
+            "y": 158.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 93,
+          "end_frame": null
+        },
+        {
+          "id": "reading-0-unit-2",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.25882354,
+            0.827451,
+            0.8627451,
+            1.0
+          ],
+          "transform": {
+            "x": 166.0,
+            "y": 156.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 96,
+          "end_frame": null
+        },
+        {
+          "id": "reading-0-unit-3",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.25882354,
+            0.827451,
+            0.8627451,
+            1.0
+          ],
+          "transform": {
+            "x": 166.0,
+            "y": 154.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 99,
+          "end_frame": null
+        },
+        {
+          "id": "reading-label-0",
+          "content": {
+            "type": "text",
+            "text": "N1",
+            "font": "sans",
+            "size": 9.0,
+            "max_width": 35.5
+          },
+          "color": [
+            0.972549,
+            0.9490196,
+            0.85490197,
+            1.0
+          ],
+          "transform": {
+            "x": 166.0,
+            "y": 164.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null,
+          "effects": [
+            {
+              "type": "palette_quantize",
+              "palette": {
+                "colors": [
+                  [
+                    248,
+                    242,
+                    218,
+                    255
+                  ]
+                ]
+              },
+              "alpha": {
+                "type": "binary",
+                "threshold": 0.25
+              }
+            }
+          ]
+        },
+        {
+          "id": "reading-number-0",
+          "content": {
+            "type": "text",
+            "text": "4",
+            "font": "sans",
+            "size": 9.0,
+            "max_width": 35.5
+          },
+          "color": [
+            0.972549,
+            0.9490196,
+            0.85490197,
+            1.0
+          ],
+          "transform": {
+            "x": 166.0,
+            "y": 128.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 210,
+          "end_frame": null,
+          "effects": [
+            {
+              "type": "palette_quantize",
+              "palette": {
+                "colors": [
+                  [
+                    248,
+                    242,
+                    218,
+                    255
+                  ]
+                ]
+              },
+              "alpha": {
+                "type": "binary",
+                "threshold": 0.25
+              }
+            }
+          ]
+        },
+        {
+          "id": "reading-1-unit-0",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.4627451,
+            0.8745098,
+            0.5176471,
+            1.0
+          ],
+          "transform": {
+            "x": 201.0,
+            "y": 160.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 102,
+          "end_frame": null
+        },
+        {
+          "id": "reading-1-unit-1",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.4627451,
+            0.8745098,
+            0.5176471,
+            1.0
+          ],
+          "transform": {
+            "x": 201.0,
+            "y": 158.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 105,
+          "end_frame": null
+        },
+        {
+          "id": "reading-1-unit-2",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.4627451,
+            0.8745098,
+            0.5176471,
+            1.0
+          ],
+          "transform": {
+            "x": 201.0,
+            "y": 156.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 108,
+          "end_frame": null
+        },
+        {
+          "id": "reading-1-unit-3",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.4627451,
+            0.8745098,
+            0.5176471,
+            1.0
+          ],
+          "transform": {
+            "x": 201.0,
+            "y": 154.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 111,
+          "end_frame": null
+        },
+        {
+          "id": "reading-1-unit-4",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.4627451,
+            0.8745098,
+            0.5176471,
+            1.0
+          ],
+          "transform": {
+            "x": 201.0,
+            "y": 152.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 114,
+          "end_frame": null
+        },
+        {
+          "id": "reading-1-unit-5",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.4627451,
+            0.8745098,
+            0.5176471,
+            1.0
+          ],
+          "transform": {
+            "x": 201.0,
+            "y": 150.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 117,
+          "end_frame": null
+        },
+        {
+          "id": "reading-1-unit-6",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.4627451,
+            0.8745098,
+            0.5176471,
+            1.0
+          ],
+          "transform": {
+            "x": 201.0,
+            "y": 148.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 120,
+          "end_frame": null
+        },
+        {
+          "id": "reading-label-1",
+          "content": {
+            "type": "text",
+            "text": "N2",
+            "font": "sans",
+            "size": 9.0,
+            "max_width": 35.5
+          },
+          "color": [
+            0.972549,
+            0.9490196,
+            0.85490197,
+            1.0
+          ],
+          "transform": {
+            "x": 201.0,
+            "y": 164.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null,
+          "effects": [
+            {
+              "type": "palette_quantize",
+              "palette": {
+                "colors": [
+                  [
+                    248,
+                    242,
+                    218,
+                    255
+                  ]
+                ]
+              },
+              "alpha": {
+                "type": "binary",
+                "threshold": 0.25
+              }
+            }
+          ]
+        },
+        {
+          "id": "reading-number-1",
+          "content": {
+            "type": "text",
+            "text": "7",
+            "font": "sans",
+            "size": 9.0,
+            "max_width": 35.5
+          },
+          "color": [
+            0.972549,
+            0.9490196,
+            0.85490197,
+            1.0
+          ],
+          "transform": {
+            "x": 201.0,
+            "y": 128.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 210,
+          "end_frame": null,
+          "effects": [
+            {
+              "type": "palette_quantize",
+              "palette": {
+                "colors": [
+                  [
+                    248,
+                    242,
+                    218,
+                    255
+                  ]
+                ]
+              },
+              "alpha": {
+                "type": "binary",
+                "threshold": 0.25
+              }
+            }
+          ]
+        },
+        {
+          "id": "reading-2-unit-0",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            1.0,
+            0.7882353,
+            0.3137255,
+            1.0
+          ],
+          "transform": {
+            "x": 237.0,
+            "y": 160.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 114,
+          "end_frame": null
+        },
+        {
+          "id": "reading-2-unit-1",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            1.0,
+            0.7882353,
+            0.3137255,
+            1.0
+          ],
+          "transform": {
+            "x": 237.0,
+            "y": 158.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 117,
+          "end_frame": null
+        },
+        {
+          "id": "reading-2-unit-2",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            1.0,
+            0.7882353,
+            0.3137255,
+            1.0
+          ],
+          "transform": {
+            "x": 237.0,
+            "y": 156.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 120,
+          "end_frame": null
+        },
+        {
+          "id": "reading-2-unit-3",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            1.0,
+            0.7882353,
+            0.3137255,
+            1.0
+          ],
+          "transform": {
+            "x": 237.0,
+            "y": 154.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 123,
+          "end_frame": null
+        },
+        {
+          "id": "reading-2-unit-4",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            1.0,
+            0.7882353,
+            0.3137255,
+            1.0
+          ],
+          "transform": {
+            "x": 237.0,
+            "y": 152.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 126,
+          "end_frame": null
+        },
+        {
+          "id": "reading-2-unit-5",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            1.0,
+            0.7882353,
+            0.3137255,
+            1.0
+          ],
+          "transform": {
+            "x": 237.0,
+            "y": 150.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 129,
+          "end_frame": null
+        },
+        {
+          "id": "reading-2-unit-6",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            1.0,
+            0.7882353,
+            0.3137255,
+            1.0
+          ],
+          "transform": {
+            "x": 237.0,
+            "y": 148.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 132,
+          "end_frame": null
+        },
+        {
+          "id": "reading-2-unit-7",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            1.0,
+            0.7882353,
+            0.3137255,
+            1.0
+          ],
+          "transform": {
+            "x": 237.0,
+            "y": 146.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 135,
+          "end_frame": null
+        },
+        {
+          "id": "reading-2-unit-8",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            1.0,
+            0.7882353,
+            0.3137255,
+            1.0
+          ],
+          "transform": {
+            "x": 237.0,
+            "y": 144.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 138,
+          "end_frame": null
+        },
+        {
+          "id": "reading-label-2",
+          "content": {
+            "type": "text",
+            "text": "N3",
+            "font": "sans",
+            "size": 9.0,
+            "max_width": 35.5
+          },
+          "color": [
+            0.972549,
+            0.9490196,
+            0.85490197,
+            1.0
+          ],
+          "transform": {
+            "x": 237.0,
+            "y": 164.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null,
+          "effects": [
+            {
+              "type": "palette_quantize",
+              "palette": {
+                "colors": [
+                  [
+                    248,
+                    242,
+                    218,
+                    255
+                  ]
+                ]
+              },
+              "alpha": {
+                "type": "binary",
+                "threshold": 0.25
+              }
+            }
+          ]
+        },
+        {
+          "id": "reading-number-2",
+          "content": {
+            "type": "text",
+            "text": "9",
+            "font": "sans",
+            "size": 9.0,
+            "max_width": 35.5
+          },
+          "color": [
+            0.972549,
+            0.9490196,
+            0.85490197,
+            1.0
+          ],
+          "transform": {
+            "x": 237.0,
+            "y": 128.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 210,
+          "end_frame": null,
+          "effects": [
+            {
+              "type": "palette_quantize",
+              "palette": {
+                "colors": [
+                  [
+                    248,
+                    242,
+                    218,
+                    255
+                  ]
+                ]
+              },
+              "alpha": {
+                "type": "binary",
+                "threshold": 0.25
+              }
+            }
+          ]
+        },
+        {
+          "id": "reading-3-unit-0",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.972549,
+            0.42745098,
+            0.44705883,
+            1.0
+          ],
+          "transform": {
+            "x": 272.0,
+            "y": 160.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 126,
+          "end_frame": null
+        },
+        {
+          "id": "reading-3-unit-1",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.972549,
+            0.42745098,
+            0.44705883,
+            1.0
+          ],
+          "transform": {
+            "x": 272.0,
+            "y": 158.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 129,
+          "end_frame": null
+        },
+        {
+          "id": "reading-3-unit-2",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.972549,
+            0.42745098,
+            0.44705883,
+            1.0
+          ],
+          "transform": {
+            "x": 272.0,
+            "y": 156.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 132,
+          "end_frame": null
+        },
+        {
+          "id": "reading-3-unit-3",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.972549,
+            0.42745098,
+            0.44705883,
+            1.0
+          ],
+          "transform": {
+            "x": 272.0,
+            "y": 154.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 135,
+          "end_frame": null
+        },
+        {
+          "id": "reading-3-unit-4",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.972549,
+            0.42745098,
+            0.44705883,
+            1.0
+          ],
+          "transform": {
+            "x": 272.0,
+            "y": 152.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 138,
+          "end_frame": null
+        },
+        {
+          "id": "reading-3-unit-5",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.972549,
+            0.42745098,
+            0.44705883,
+            1.0
+          ],
+          "transform": {
+            "x": 272.0,
+            "y": 150.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 141,
+          "end_frame": null
+        },
+        {
+          "id": "reading-3-unit-6",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.972549,
+            0.42745098,
+            0.44705883,
+            1.0
+          ],
+          "transform": {
+            "x": 272.0,
+            "y": 148.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 144,
+          "end_frame": null
+        },
+        {
+          "id": "reading-3-unit-7",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.972549,
+            0.42745098,
+            0.44705883,
+            1.0
+          ],
+          "transform": {
+            "x": 272.0,
+            "y": 146.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 147,
+          "end_frame": null
+        },
+        {
+          "id": "reading-3-unit-8",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.972549,
+            0.42745098,
+            0.44705883,
+            1.0
+          ],
+          "transform": {
+            "x": 272.0,
+            "y": 144.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 150,
+          "end_frame": null
+        },
+        {
+          "id": "reading-3-unit-9",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.972549,
+            0.42745098,
+            0.44705883,
+            1.0
+          ],
+          "transform": {
+            "x": 272.0,
+            "y": 142.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 153,
+          "end_frame": null
+        },
+        {
+          "id": "reading-3-unit-10",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.972549,
+            0.42745098,
+            0.44705883,
+            1.0
+          ],
+          "transform": {
+            "x": 272.0,
+            "y": 140.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 156,
+          "end_frame": null
+        },
+        {
+          "id": "reading-3-unit-11",
+          "content": {
+            "type": "rect",
+            "width": 31.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.972549,
+            0.42745098,
+            0.44705883,
+            1.0
+          ],
+          "transform": {
+            "x": 272.0,
+            "y": 138.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 159,
+          "end_frame": null
+        },
+        {
+          "id": "reading-label-3",
+          "content": {
+            "type": "text",
+            "text": "N4",
+            "font": "sans",
+            "size": 9.0,
+            "max_width": 35.5
+          },
+          "color": [
+            0.972549,
+            0.9490196,
+            0.85490197,
+            1.0
+          ],
+          "transform": {
+            "x": 272.0,
+            "y": 164.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null,
+          "effects": [
+            {
+              "type": "palette_quantize",
+              "palette": {
+                "colors": [
+                  [
+                    248,
+                    242,
+                    218,
+                    255
+                  ]
+                ]
+              },
+              "alpha": {
+                "type": "binary",
+                "threshold": 0.25
+              }
+            }
+          ]
+        },
+        {
+          "id": "reading-number-3",
+          "content": {
+            "type": "text",
+            "text": "12",
+            "font": "sans",
+            "size": 9.0,
+            "max_width": 35.5
+          },
+          "color": [
+            0.972549,
+            0.9490196,
+            0.85490197,
+            1.0
+          ],
+          "transform": {
+            "x": 272.0,
+            "y": 128.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 210,
+          "end_frame": null,
+          "effects": [
+            {
+              "type": "palette_quantize",
+              "palette": {
+                "colors": [
+                  [
+                    248,
+                    242,
+                    218,
+                    255
+                  ]
+                ]
+              },
+              "alpha": {
+                "type": "binary",
+                "threshold": 0.25
+              }
+            }
+          ]
+        },
+        {
+          "id": "footer",
+          "content": {
+            "type": "text",
+            "text": "ONE TILE / ONE UNIT",
+            "font": "sans",
+            "size": 9.0,
+            "max_width": 296.0
+          },
+          "color": [
+            0.73333335,
+            0.6156863,
+            0.92941177,
+            1.0
+          ],
+          "transform": {
+            "x": 12.0,
+            "y": 170.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null,
+          "effects": [
+            {
+              "type": "palette_quantize",
+              "palette": {
+                "colors": [
+                  [
+                    187,
+                    157,
+                    237,
+                    255
+                  ]
+                ]
+              },
+              "alpha": {
+                "type": "binary",
+                "threshold": 0.25
+              }
+            }
+          ]
+        }
+      ],
+      "pixel_canvas": {
+        "cell_px": [
+          1,
+          1
+        ],
+        "palette": {
+          "colors": [
+            [
+              14,
+              21,
+              43,
+              255
+            ],
+            [
+              66,
+              211,
+              220,
+              255
+            ],
+            [
+              118,
+              223,
+              132,
+              255
+            ],
+            [
+              255,
+              201,
+              80,
+              255
+            ],
+            [
+              248,
+              109,
+              114,
+              255
+            ],
+            [
+              248,
+              242,
+              218,
+              255
+            ],
+            [
+              187,
+              157,
+              237,
+              255
+            ],
+            [
+              36,
+              51,
+              76,
+              255
+            ]
+          ]
+        },
+        "alpha_threshold": 0.5
+      }
+    }
+  ],
+  "output": {
+    "pixel_canvas": {
+      "cell_px": [
+        1,
+        1
+      ],
+      "palette": {
+        "colors": [
+          [
+            14,
+            21,
+            43,
+            255
+          ],
+          [
+            66,
+            211,
+            220,
+            255
+          ],
+          [
+            118,
+            223,
+            132,
+            255
+          ],
+          [
+            255,
+            201,
+            80,
+            255
+          ],
+          [
+            248,
+            109,
+            114,
+            255
+          ],
+          [
+            248,
+            242,
+            218,
+            255
+          ],
+          [
+            187,
+            157,
+            237,
+            255
+          ],
+          [
+            36,
+            51,
+            76,
+            255
+          ]
+        ]
+      },
+      "alpha_threshold": 0.5
+    }
+  }
+}

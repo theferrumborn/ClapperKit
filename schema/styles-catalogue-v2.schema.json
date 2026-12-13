@@ -1,0 +1,515 @@
+{
+  "$defs": {
+    "AspectRatio": {
+      "enum": [
+        "landscape_16_9",
+        "portrait_9_16",
+        "square_1_1"
+      ],
+      "type": "string"
+    },
+    "AspectRatioSupport": {
+      "additionalProperties": false,
+      "properties": {
+        "intended": {
+          "items": {
+            "$ref": "#/$defs/AspectRatio"
+          },
+          "type": "array"
+        },
+        "verified": {
+          "items": {
+            "$ref": "#/$defs/AspectRatio"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "intended",
+        "verified"
+      ],
+      "type": "object"
+    },
+    "Availability": {
+      "enum": [
+        "planned",
+        "blocked",
+        "implemented"
+      ],
+      "type": "string"
+    },
+    "Capability": {
+      "enum": [
+        "shapes",
+        "vectors",
+        "text",
+        "cluster_motion",
+        "karaoke",
+        "nested_composition",
+        "camera2d5",
+        "rigs",
+        "particles",
+        "materials",
+        "liquid_fields",
+        "temporal_exposure",
+        "color_tokens",
+        "content_substitution",
+        "data_charts",
+        "transform_tracks",
+        "images",
+        "svg",
+        "line_boil",
+        "brush_paint",
+        "alpha_outline",
+        "pixel_sampling",
+        "palette_cycle",
+        "audio_envelope_driver",
+        "glyph_distance_field",
+        "native3d",
+        "procedural_texture"
+      ],
+      "type": "string"
+    },
+    "CapabilityRecord": {
+      "additionalProperties": false,
+      "properties": {
+        "availability": {
+          "$ref": "#/$defs/Availability"
+        },
+        "compiler_available": {
+          "type": "boolean"
+        },
+        "id": {
+          "$ref": "#/$defs/Capability"
+        }
+      },
+      "required": [
+        "id",
+        "availability",
+        "compiler_available"
+      ],
+      "type": "object"
+    },
+    "CatalogueParameter": {
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "properties": {
+            "default": {
+              "format": "double",
+              "type": "number"
+            },
+            "description": {
+              "type": "string"
+            },
+            "id": {
+              "type": "string"
+            },
+            "maximum": {
+              "format": "double",
+              "type": "number"
+            },
+            "minimum": {
+              "format": "double",
+              "type": "number"
+            },
+            "type": {
+              "const": "number",
+              "type": "string"
+            }
+          },
+          "required": [
+            "type",
+            "id",
+            "description",
+            "minimum",
+            "maximum",
+            "default"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "default": {
+              "format": "int64",
+              "type": "integer"
+            },
+            "description": {
+              "type": "string"
+            },
+            "id": {
+              "type": "string"
+            },
+            "maximum": {
+              "format": "int64",
+              "type": "integer"
+            },
+            "minimum": {
+              "format": "int64",
+              "type": "integer"
+            },
+            "type": {
+              "const": "integer",
+              "type": "string"
+            }
+          },
+          "required": [
+            "type",
+            "id",
+            "description",
+            "minimum",
+            "maximum",
+            "default"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "default": {
+              "type": "boolean"
+            },
+            "description": {
+              "type": "string"
+            },
+            "id": {
+              "type": "string"
+            },
+            "type": {
+              "const": "boolean",
+              "type": "string"
+            }
+          },
+          "required": [
+            "type",
+            "id",
+            "description",
+            "default"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "default": {
+              "type": "string"
+            },
+            "description": {
+              "type": "string"
+            },
+            "id": {
+              "type": "string"
+            },
+            "type": {
+              "const": "choice",
+              "type": "string"
+            },
+            "values": {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            }
+          },
+          "required": [
+            "type",
+            "id",
+            "description",
+            "values",
+            "default"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "CatalogueScope": {
+      "enum": [
+        "mg_styles_15",
+        "master_family"
+      ],
+      "type": "string"
+    },
+    "InputRole": {
+      "enum": [
+        "text",
+        "font",
+        "image_asset",
+        "svg_asset",
+        "numeric_series",
+        "character",
+        "word_cues",
+        "audio_track"
+      ],
+      "type": "string"
+    },
+    "RecipeSummary": {
+      "additionalProperties": false,
+      "properties": {
+        "compiler_version": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "parameters": {
+          "items": {
+            "$ref": "#/$defs/CatalogueParameter"
+          },
+          "type": "array"
+        },
+        "revision": {
+          "format": "uint32",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "source_hash": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "revision",
+        "source_hash",
+        "compiler_version",
+        "parameters"
+      ],
+      "type": "object"
+    },
+    "ReferenceFamily": {
+      "enum": [
+        "awesome-opus5-5-videos",
+        "lemo-opuscar",
+        "pdoom-video",
+        "PDoomVideo",
+        "mg-styles-15",
+        "ClaudeAnimationBase",
+        "awesome-claude-5-5-videos",
+        "opus-video-prompts"
+      ],
+      "type": "string"
+    },
+    "ReferenceIdentity": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/ReferenceFamily"
+        },
+        "repository": {
+          "type": "string"
+        },
+        "rights_scope": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "repository",
+        "rights_scope"
+      ],
+      "type": "object"
+    },
+    "StyleCatalogueEntry": {
+      "additionalProperties": false,
+      "properties": {
+        "aspect_ratios": {
+          "$ref": "#/$defs/AspectRatioSupport"
+        },
+        "description": {
+          "type": "string"
+        },
+        "gaps": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "id": {
+          "type": "string"
+        },
+        "input_roles": {
+          "items": {
+            "$ref": "#/$defs/InputRole"
+          },
+          "type": "array"
+        },
+        "lineage": {
+          "items": {
+            "$ref": "#/$defs/ReferenceFamily"
+          },
+          "type": "array"
+        },
+        "minimum_scene_version": {
+          "format": "uint32",
+          "minimum": 0,
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "missing_capabilities": {
+          "items": {
+            "$ref": "#/$defs/Capability"
+          },
+          "type": "array"
+        },
+        "name": {
+          "type": "string"
+        },
+        "recipe": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/RecipeSummary"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "required_capabilities": {
+          "items": {
+            "$ref": "#/$defs/Capability"
+          },
+          "type": "array"
+        },
+        "revision": {
+          "format": "uint32",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "scope": {
+          "$ref": "#/$defs/CatalogueScope"
+        },
+        "status": {
+          "$ref": "#/$defs/StyleStatus"
+        }
+      },
+      "required": [
+        "id",
+        "revision",
+        "name",
+        "scope",
+        "description",
+        "required_capabilities",
+        "missing_capabilities",
+        "input_roles",
+        "aspect_ratios",
+        "status",
+        "lineage",
+        "gaps"
+      ],
+      "type": "object"
+    },
+    "StyleStatus": {
+      "additionalProperties": false,
+      "properties": {
+        "availability": {
+          "$ref": "#/$defs/Availability"
+        },
+        "benchmarked": {
+          "$ref": "#/$defs/Verification"
+        },
+        "human_reviewed": {
+          "$ref": "#/$defs/Verification"
+        },
+        "runtime_verified": {
+          "$ref": "#/$defs/Verification"
+        }
+      },
+      "required": [
+        "availability",
+        "runtime_verified",
+        "benchmarked",
+        "human_reviewed"
+      ],
+      "type": "object"
+    },
+    "Verification": {
+      "additionalProperties": false,
+      "properties": {
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/VerificationEvidence"
+          },
+          "type": "array"
+        },
+        "state": {
+          "$ref": "#/$defs/VerificationState"
+        }
+      },
+      "required": [
+        "state",
+        "evidence"
+      ],
+      "type": "object"
+    },
+    "VerificationEvidence": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "type": "string"
+        },
+        "scope": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "scope"
+      ],
+      "type": "object"
+    },
+    "VerificationState": {
+      "enum": [
+        "pending",
+        "passed",
+        "failed"
+      ],
+      "type": "string"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "capabilities": {
+      "items": {
+        "$ref": "#/$defs/CapabilityRecord"
+      },
+      "type": "array"
+    },
+    "catalogue_version": {
+      "format": "uint32",
+      "maximum": 2,
+      "minimum": 2,
+      "type": "integer"
+    },
+    "references": {
+      "items": {
+        "$ref": "#/$defs/ReferenceIdentity"
+      },
+      "type": "array"
+    },
+    "revision": {
+      "type": "string"
+    },
+    "scope_notice": {
+      "type": "string"
+    },
+    "styles": {
+      "items": {
+        "$ref": "#/$defs/StyleCatalogueEntry"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "catalogue_version",
+    "revision",
+    "scope_notice",
+    "capabilities",
+    "references",
+    "styles"
+  ],
+  "title": "StyleCatalogue",
+  "type": "object"
+}

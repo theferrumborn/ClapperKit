@@ -1,0 +1,89 @@
+{
+  "authoring_version": 1,
+  "recipe": {
+    "id": "focus-switch",
+    "revision": 1
+  },
+  "instance_id": "pace",
+  "name": "pace focus switch",
+  "canvas": {
+    "width": 320,
+    "height": 180,
+    "fps": {
+      "numerator": 30,
+      "denominator": 1
+    }
+  },
+  "timeline": {
+    "duration_frames": 48,
+    "events": {
+      "on_start": 3,
+      "on_settle": 12,
+      "off_start": 29,
+      "off_settle": 40
+    }
+  },
+  "content": {
+    "text": {
+      "eyebrow": "FOCUS / PACE",
+      "title": "Switch pace",
+      "detail": "A clear pause for the next idea.",
+      "idle": "Resting",
+      "active": "Creating"
+    }
+  },
+  "theme": {
+    "background": [
+      0.95,
+      0.91,
+      0.84,
+      1
+    ],
+    "panel": [
+      1,
+      0.98,
+      0.93,
+      1
+    ],
+    "ink": [
+      0.18,
+      0.16,
+      0.23,
+      1
+    ],
+    "muted_ink": [
+      0.48,
+      0.42,
+      0.49,
+      1
+    ],
+    "track": [
+      0.78,
+      0.72,
+      0.71,
+      1
+    ],
+    "accent": [
+      0.8,
+      0.32,
+      0.28,
+      1
+    ],
+    "knob": [
+      1,
+      0.98,
+      0.93,
+      1
+    ]
+  },
+  "parameters": {},
+  "seed": 17,
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "assets": []
+}

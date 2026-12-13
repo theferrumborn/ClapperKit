@@ -1,0 +1,176 @@
+{
+  "schema_version": 35,
+  "name": "Original fractional flash and click study",
+  "width": 320,
+  "height": 180,
+  "fps": {
+    "numerator": 30000,
+    "denominator": 1001
+  },
+  "duration_frames": 300,
+  "seed": 20261030,
+  "background": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "fonts": [],
+  "audio": {
+    "sample_rate": 48000,
+    "channels": 1,
+    "assets": [
+      {
+        "id": "clicks",
+        "path": "assets/clicks.wav"
+      }
+    ],
+    "tracks": [
+      {
+        "id": "synchronized-clicks",
+        "asset": "clicks",
+        "start_frame": 0,
+        "end_frame": 300,
+        "source_start_sample": 0,
+        "source_end_sample": 480480,
+        "gain": 1.0,
+        "fade_in_samples": 0,
+        "fade_out_samples": 0,
+        "loop": false,
+        "channel_map": [
+          [
+            1.0
+          ]
+        ]
+      }
+    ],
+    "word_cues": [
+      {
+        "text": "ışık",
+        "start_sample": 27227,
+        "end_sample": 27231
+      },
+      {
+        "text": "ritim",
+        "start_sample": 96096,
+        "end_sample": 96100
+      },
+      {
+        "text": "eşleşme",
+        "start_sample": 240240,
+        "end_sample": 240244
+      },
+      {
+        "text": "bitiş",
+        "start_sample": 478878,
+        "end_sample": 478882
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "flash-17",
+      "content": {
+        "type": "rect",
+        "width": 320.0,
+        "height": 180.0,
+        "radius": 0.0
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 17,
+      "end_frame": 18
+    },
+    {
+      "id": "flash-60",
+      "content": {
+        "type": "rect",
+        "width": 320.0,
+        "height": 180.0,
+        "radius": 0.0
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 60,
+      "end_frame": 61
+    },
+    {
+      "id": "flash-150",
+      "content": {
+        "type": "rect",
+        "width": 320.0,
+        "height": 180.0,
+        "radius": 0.0
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 150,
+      "end_frame": 151
+    },
+    {
+      "id": "flash-299",
+      "content": {
+        "type": "rect",
+        "width": 320.0,
+        "height": 180.0,
+        "radius": 0.0
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 299,
+      "end_frame": 300
+    }
+  ]
+}

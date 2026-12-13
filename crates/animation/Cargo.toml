@@ -1,0 +1,18 @@
+[package]
+name = "rve-animation"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+rve-core = { version = "0.1.0", path = "../core" }
+serde.workspace = true
+schemars.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

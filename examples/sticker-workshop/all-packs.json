@@ -1,0 +1,327 @@
+{
+  "pixel": [
+    {
+      "id": "scene",
+      "name": "Signal crew / indexed field workshop",
+      "title": "SIGNAL CREW / SOLAR FIELD",
+      "subtitle": "Three rovers collect four charge readings",
+      "chart_title": "CHARGE / TILE UNITS",
+      "captions": [
+        "01 / BOOT THE CREW",
+        "02 / MOVE THE CELLS",
+        "03 / READ THE FIELD",
+        "04 / COLORS RETURN"
+      ],
+      "native": [
+        320,
+        180
+      ],
+      "enlargement": 6,
+      "actors": 3,
+      "seed": 2026103012,
+      "palette": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          14,
+          21,
+          43,
+          255
+        ],
+        [
+          66,
+          211,
+          220,
+          255
+        ],
+        [
+          118,
+          223,
+          132,
+          255
+        ],
+        [
+          255,
+          201,
+          80,
+          255
+        ],
+        [
+          248,
+          109,
+          114,
+          255
+        ],
+        [
+          248,
+          242,
+          218,
+          255
+        ],
+        [
+          187,
+          157,
+          237,
+          255
+        ],
+        [
+          36,
+          51,
+          76,
+          255
+        ]
+      ],
+      "labels": [
+        "N1",
+        "N2",
+        "N3",
+        "N4"
+      ],
+      "values": [
+        4,
+        7,
+        9,
+        12
+      ]
+    },
+    {
+      "id": "alternate",
+      "name": "Marsh relay / indexed field workshop",
+      "title": "MARSH RELAY / REED BEDS",
+      "subtitle": "Two rovers collect five water readings",
+      "chart_title": "WATER / TILE UNITS",
+      "captions": [
+        "01 / WAKE THE RELAY",
+        "02 / CROSS THE GRID",
+        "03 / COUNT THE TILES",
+        "04 / SIGNALS REPEAT"
+      ],
+      "native": [
+        240,
+        180
+      ],
+      "enlargement": 4,
+      "actors": 2,
+      "seed": 2026110207,
+      "palette": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          23,
+          33,
+          42,
+          255
+        ],
+        [
+          117,
+          221,
+          185,
+          255
+        ],
+        [
+          114,
+          183,
+          239,
+          255
+        ],
+        [
+          246,
+          211,
+          117,
+          255
+        ],
+        [
+          243,
+          145,
+          123,
+          255
+        ],
+        [
+          245,
+          244,
+          216,
+          255
+        ],
+        [
+          214,
+          167,
+          224,
+          255
+        ],
+        [
+          41,
+          65,
+          68,
+          255
+        ]
+      ],
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "values": [
+        2,
+        5,
+        8,
+        10,
+        11
+      ]
+    }
+  ],
+  "sticker": [
+    {
+      "id": "scene",
+      "name": "Open optics / original cutout field notes",
+      "title": "OPEN OPTICS / FIELD NOTES",
+      "subtitle": "Two original aperture cuts. Four invented link readings.",
+      "captions": [
+        "01 / CUT THE APERTURE",
+        "02 / KEEP THE LIGHT EDGE",
+        "03 / COMPARE THE READINGS",
+        "04 / READY FOR THE FIELD"
+      ],
+      "size": [
+        1920,
+        1080
+      ],
+      "cutouts": [
+        "Lens carrier / open bore",
+        "Leaf sampler / clear slot"
+      ],
+      "seed": 2026103041,
+      "background": [
+        19,
+        35,
+        48,
+        255
+      ],
+      "ink": [
+        250,
+        241,
+        217,
+        255
+      ],
+      "muted": [
+        172,
+        192,
+        195,
+        255
+      ],
+      "accent": [
+        251,
+        168,
+        81,
+        255
+      ],
+      "secondary": [
+        77,
+        188,
+        181,
+        255
+      ],
+      "outline": [
+        255,
+        252,
+        241,
+        255
+      ],
+      "labels": [
+        "Dawn",
+        "Noon",
+        "Dusk",
+        "Night"
+      ],
+      "values": [
+        38,
+        56,
+        73,
+        88
+      ],
+      "unit": "LINK RELIABILITY / FICTIONAL TEST (%)"
+    },
+    {
+      "id": "alternate",
+      "name": "Reed nursery / original portrait survey",
+      "title": "REED NURSERY / SURVEY",
+      "subtitle": "Three original cuts. Five invented nursery readings.",
+      "captions": [
+        "01 / OPEN THE SEED CASE",
+        "02 / FOLLOW THE CUT EDGE",
+        "03 / READ FIVE SEED BEDS",
+        "04 / KEEP THE GROWTH RECORD"
+      ],
+      "size": [
+        720,
+        960
+      ],
+      "cutouts": [
+        "Open seed case",
+        "Reed window",
+        "Water marker"
+      ],
+      "seed": 2026110219,
+      "background": [
+        239,
+        245,
+        229,
+        255
+      ],
+      "ink": [
+        24,
+        56,
+        48,
+        255
+      ],
+      "muted": [
+        90,
+        116,
+        102,
+        255
+      ],
+      "accent": [
+        55,
+        143,
+        117,
+        255
+      ],
+      "secondary": [
+        232,
+        171,
+        89,
+        255
+      ],
+      "outline": [
+        24,
+        56,
+        48,
+        255
+      ],
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "values": [
+        26,
+        48,
+        67,
+        79,
+        91
+      ],
+      "unit": "GERMINATION / FICTIONAL SURVEY (%)"
+    }
+  ]
+}

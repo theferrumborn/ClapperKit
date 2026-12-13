@@ -1,0 +1,54 @@
+--- .cargo/registry/src/index.crates.io-1949cf8c6b5b557f/half-2.7.1/src/binary16/arch.rs	2006-07-24 04:21:28
++++ vendor/half/src/binary16/arch.rs	2026-10-30 02:57:52
+@@ -5,7 +5,8 @@
+ #[cfg(any(target_arch = "x86", target_arch = "x86_64"))]
+ mod x86;
+ 
+-#[cfg(target_arch = "aarch64")]
++// RVE: retain upstream source for audit, but never compile its hand-written assembly.
++#[cfg(any())]
+ mod aarch64;
+ 
+ #[cfg(all(feature = "nightly", target_arch = "loongarch64"))]
+@@ -17,8 +18,12 @@
+     else if loongarch64_feature("lsx") { $loongarch64:expr }
+     else { $fallback:expr }) => {
+         cfg_if::cfg_if! {
++            // RVE: AArch64 always uses existing portable Rust conversion and arithmetic.
++            if #[cfg(target_arch = "aarch64")] {
++                $fallback
++            }
+             // Use intrinsics directly when a compile target or using no_std
+-            if #[cfg(all(
++            else if #[cfg(all(
+                 any(target_arch = "x86", target_arch = "x86_64"),
+                 target_feature = "f16c"
+             ))] {
+@@ -370,8 +375,12 @@
+     (if aarch64_feature("fp16") { $aarch64:expr }
+     else { $fallback:expr }) => {
+         cfg_if::cfg_if! {
++            // RVE: AArch64 always uses existing portable Rust conversion and arithmetic.
++            if #[cfg(target_arch = "aarch64")] {
++                $fallback
++            }
+             // Use intrinsics directly when a compile target or using no_std
+-            if #[cfg(all(
++            else if #[cfg(all(
+                 target_arch = "aarch64",
+                 target_feature = "fp16"
+             ))] {
+@@ -615,11 +624,10 @@
+ 
+ #[inline]
+ pub(crate) const fn f64_to_f16_fallback(value: f64) -> u16 {
+-    // Convert to raw bytes, truncating the last 32-bits of mantissa; that precision will always
+-    // be lost on half-precision.
++    // RVE: preserve discarded mantissa bits as sticky information for ties-to-even rounding.
+     // TODO: Replace mem::transmute with to_bits() once to_bits is const-stabilized
+     let val: u64 = unsafe { mem::transmute::<f64, u64>(value) };
+-    let x = (val >> 32) as u32;
++    let x = (val >> 32) as u32 | if val as u32 != 0 { 1 } else { 0 };
+ 
+     // Extract IEEE754 components
+     let sign = x & 0x8000_0000u32;

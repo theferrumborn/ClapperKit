@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "track": "voice",
+  "cues": [{"text": "hello", "start_sample": 1000, "end_sample": 1200}]
+}

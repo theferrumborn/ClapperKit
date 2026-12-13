@@ -1,0 +1,619 @@
+{
+  "authoring_version": 1,
+  "id": "isometric-extrusion",
+  "revision": 1,
+  "name": "Isometric Extrusion",
+  "description": "Original bounded three-face isometric blocks with a timed lifted top.",
+  "parameters": {},
+  "required_capabilities": [
+    "vectors",
+    "color_tokens",
+    "transform_tracks"
+  ],
+  "background": {
+    "type": "token",
+    "name": "paper"
+  },
+  "nodes": [
+    {
+      "type": "layer",
+      "layer": {
+        "role": "block-0-left",
+        "content": {
+          "type": "vector",
+          "shape": {
+            "source": {
+              "type": "inline",
+              "path": {
+                "commands": [
+                  {
+                    "type": "move",
+                    "to": [
+                      145.0,
+                      140.0
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      300.0,
+                      217.5
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      300.0,
+                      305.5
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      145.0,
+                      228.0
+                    ]
+                  },
+                  {
+                    "type": "close"
+                  }
+                ],
+                "fill_rule": "non_zero"
+              }
+            },
+            "fill": true
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "left"
+        },
+        "transform": {
+          "x": {
+            "type": "literal",
+            "value": 0.0
+          },
+          "y": {
+            "type": "literal",
+            "value": 0.0
+          },
+          "rotation": {
+            "type": "literal",
+            "value": 0.0
+          },
+          "scale_x": {
+            "type": "literal",
+            "value": 1.0
+          },
+          "scale_y": {
+            "type": "literal",
+            "value": 1.0
+          },
+          "opacity": {
+            "type": "literal",
+            "value": 1.0
+          }
+        },
+        "window": {
+          "start": {
+            "type": "frame",
+            "frame": 0
+          }
+        },
+        "animations": [],
+        "effects": []
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "block-0-right",
+        "content": {
+          "type": "vector",
+          "shape": {
+            "source": {
+              "type": "inline",
+              "path": {
+                "commands": [
+                  {
+                    "type": "move",
+                    "to": [
+                      300.0,
+                      217.5
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      390.0,
+                      172.5
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      390.0,
+                      260.5
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      300.0,
+                      305.5
+                    ]
+                  },
+                  {
+                    "type": "close"
+                  }
+                ],
+                "fill_rule": "non_zero"
+              }
+            },
+            "fill": true
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "right"
+        },
+        "transform": {
+          "x": {
+            "type": "literal",
+            "value": 0.0
+          },
+          "y": {
+            "type": "literal",
+            "value": 0.0
+          },
+          "rotation": {
+            "type": "literal",
+            "value": 0.0
+          },
+          "scale_x": {
+            "type": "literal",
+            "value": 1.0
+          },
+          "scale_y": {
+            "type": "literal",
+            "value": 1.0
+          },
+          "opacity": {
+            "type": "literal",
+            "value": 1.0
+          }
+        },
+        "window": {
+          "start": {
+            "type": "frame",
+            "frame": 0
+          }
+        },
+        "animations": [],
+        "effects": []
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "block-0-top",
+        "content": {
+          "type": "vector",
+          "shape": {
+            "source": {
+              "type": "inline",
+              "path": {
+                "commands": [
+                  {
+                    "type": "move",
+                    "to": [
+                      235.0,
+                      95.0
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      390.0,
+                      172.5
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      300.0,
+                      217.5
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      145.0,
+                      140.0
+                    ]
+                  },
+                  {
+                    "type": "close"
+                  }
+                ],
+                "fill_rule": "non_zero"
+              }
+            },
+            "fill": true
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "top"
+        },
+        "transform": {
+          "x": {
+            "type": "literal",
+            "value": 0.0
+          },
+          "y": {
+            "type": "literal",
+            "value": 0.0
+          },
+          "rotation": {
+            "type": "literal",
+            "value": 0.0
+          },
+          "scale_x": {
+            "type": "literal",
+            "value": 1.0
+          },
+          "scale_y": {
+            "type": "literal",
+            "value": 1.0
+          },
+          "opacity": {
+            "type": "literal",
+            "value": 1.0
+          }
+        },
+        "window": {
+          "start": {
+            "type": "frame",
+            "frame": 0
+          }
+        },
+        "animations": [
+          {
+            "property": "y",
+            "keyframes": [
+              {
+                "at": {
+                  "type": "frame",
+                  "frame": 0
+                },
+                "value": {
+                  "type": "literal",
+                  "value": -45.0
+                },
+                "easing": {
+                  "type": "linear"
+                }
+              },
+              {
+                "at": {
+                  "type": "event",
+                  "name": "settle",
+                  "offset": 0
+                },
+                "value": {
+                  "type": "literal",
+                  "value": 0.0
+                },
+                "easing": {
+                  "type": "linear"
+                }
+              }
+            ]
+          }
+        ],
+        "effects": []
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "block-1-left",
+        "content": {
+          "type": "vector",
+          "shape": {
+            "source": {
+              "type": "inline",
+              "path": {
+                "commands": [
+                  {
+                    "type": "move",
+                    "to": [
+                      370.0,
+                      175.0
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      460.0,
+                      220.0
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      460.0,
+                      268.0
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      370.0,
+                      223.0
+                    ]
+                  },
+                  {
+                    "type": "close"
+                  }
+                ],
+                "fill_rule": "non_zero"
+              }
+            },
+            "fill": true
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "left"
+        },
+        "transform": {
+          "x": {
+            "type": "literal",
+            "value": 0.0
+          },
+          "y": {
+            "type": "literal",
+            "value": 0.0
+          },
+          "rotation": {
+            "type": "literal",
+            "value": 0.0
+          },
+          "scale_x": {
+            "type": "literal",
+            "value": 1.0
+          },
+          "scale_y": {
+            "type": "literal",
+            "value": 1.0
+          },
+          "opacity": {
+            "type": "literal",
+            "value": 1.0
+          }
+        },
+        "window": {
+          "start": {
+            "type": "frame",
+            "frame": 0
+          }
+        },
+        "animations": [],
+        "effects": []
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "block-1-right",
+        "content": {
+          "type": "vector",
+          "shape": {
+            "source": {
+              "type": "inline",
+              "path": {
+                "commands": [
+                  {
+                    "type": "move",
+                    "to": [
+                      460.0,
+                      220.0
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      520.0,
+                      190.0
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      520.0,
+                      238.0
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      460.0,
+                      268.0
+                    ]
+                  },
+                  {
+                    "type": "close"
+                  }
+                ],
+                "fill_rule": "non_zero"
+              }
+            },
+            "fill": true
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "right"
+        },
+        "transform": {
+          "x": {
+            "type": "literal",
+            "value": 0.0
+          },
+          "y": {
+            "type": "literal",
+            "value": 0.0
+          },
+          "rotation": {
+            "type": "literal",
+            "value": 0.0
+          },
+          "scale_x": {
+            "type": "literal",
+            "value": 1.0
+          },
+          "scale_y": {
+            "type": "literal",
+            "value": 1.0
+          },
+          "opacity": {
+            "type": "literal",
+            "value": 1.0
+          }
+        },
+        "window": {
+          "start": {
+            "type": "frame",
+            "frame": 0
+          }
+        },
+        "animations": [],
+        "effects": []
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "block-1-top",
+        "content": {
+          "type": "vector",
+          "shape": {
+            "source": {
+              "type": "inline",
+              "path": {
+                "commands": [
+                  {
+                    "type": "move",
+                    "to": [
+                      430.0,
+                      145.0
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      520.0,
+                      190.0
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      460.0,
+                      220.0
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      370.0,
+                      175.0
+                    ]
+                  },
+                  {
+                    "type": "close"
+                  }
+                ],
+                "fill_rule": "non_zero"
+              }
+            },
+            "fill": true
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "top"
+        },
+        "transform": {
+          "x": {
+            "type": "literal",
+            "value": 0.0
+          },
+          "y": {
+            "type": "literal",
+            "value": 0.0
+          },
+          "rotation": {
+            "type": "literal",
+            "value": 0.0
+          },
+          "scale_x": {
+            "type": "literal",
+            "value": 1.0
+          },
+          "scale_y": {
+            "type": "literal",
+            "value": 1.0
+          },
+          "opacity": {
+            "type": "literal",
+            "value": 1.0
+          }
+        },
+        "window": {
+          "start": {
+            "type": "frame",
+            "frame": 0
+          }
+        },
+        "animations": [
+          {
+            "property": "y",
+            "keyframes": [
+              {
+                "at": {
+                  "type": "frame",
+                  "frame": 0
+                },
+                "value": {
+                  "type": "literal",
+                  "value": -25.0
+                },
+                "easing": {
+                  "type": "linear"
+                }
+              },
+              {
+                "at": {
+                  "type": "event",
+                  "name": "settle",
+                  "offset": 0
+                },
+                "value": {
+                  "type": "literal",
+                  "value": 0.0
+                },
+                "easing": {
+                  "type": "linear"
+                }
+              }
+            ]
+          }
+        ],
+        "effects": []
+      }
+    }
+  ]
+}

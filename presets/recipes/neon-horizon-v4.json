@@ -1,0 +1,6286 @@
+{
+  "authoring_version": 1,
+  "id": "neon-horizon",
+  "revision": 4,
+  "name": "Neon Horizon with Tape Tracking",
+  "description": "A retro horizon with animated grid, RGB separation, held horizontal tracking and signal dropout.",
+  "parameters": {},
+  "required_capabilities": [
+    "shapes",
+    "vectors",
+    "text",
+    "materials",
+    "color_tokens",
+    "content_substitution",
+    "transform_tracks",
+    "nested_composition"
+  ],
+  "background": {
+    "type": "token",
+    "name": "background"
+  },
+  "nodes": [
+    {
+      "type": "layer",
+      "layer": {
+        "role": "grain-field",
+        "content": {
+          "type": "rect",
+          "width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 1
+          },
+          "height": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 1
+          },
+          "radius": {
+            "type": "literal",
+            "value": 0
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "background"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0
+          }
+        },
+        "animations": [],
+        "effects": [
+          {
+            "type": "grain",
+            "amount": 0.012,
+            "hold_frames": 3,
+            "seed": 1985,
+            "chromatic": false
+          }
+        ]
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "sun",
+        "content": {
+          "type": "circle",
+          "radius": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.22
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "sun"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.5
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.42
+          }
+        },
+        "animations": [
+          {
+            "property": "y",
+            "keyframes": [
+              {
+                "at": {
+                  "type": "frame",
+                  "frame": 0
+                },
+                "value": {
+                  "type": "canvas",
+                  "axis": "height",
+                  "fraction": 0.54
+                }
+              },
+              {
+                "at": {
+                  "type": "event",
+                  "name": "sun_settle"
+                },
+                "value": {
+                  "type": "canvas",
+                  "axis": "height",
+                  "fraction": 0.42
+                }
+              }
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "type": "glow",
+            "sigma": 7,
+            "color": [
+              1,
+              0.08,
+              0.4,
+              0.9
+            ],
+            "intensity": 0.55
+          }
+        ]
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "scan-0",
+        "content": {
+          "type": "rect",
+          "width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.17
+          },
+          "height": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.009
+          },
+          "radius": {
+            "type": "literal",
+            "value": 0
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "background"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.415
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.405
+          }
+        },
+        "animations": []
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "scan-1",
+        "content": {
+          "type": "rect",
+          "width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.196
+          },
+          "height": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.011
+          },
+          "radius": {
+            "type": "literal",
+            "value": 0
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "background"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.402
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.438
+          }
+        },
+        "animations": []
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "scan-2",
+        "content": {
+          "type": "rect",
+          "width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.21
+          },
+          "height": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.014
+          },
+          "radius": {
+            "type": "literal",
+            "value": 0
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "background"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.395
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.475
+          }
+        },
+        "animations": []
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "scan-3",
+        "content": {
+          "type": "rect",
+          "width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.2
+          },
+          "height": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.018
+          },
+          "radius": {
+            "type": "literal",
+            "value": 0
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "background"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.4
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.515
+          }
+        },
+        "animations": []
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "scan-4",
+        "content": {
+          "type": "rect",
+          "width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.16
+          },
+          "height": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.022
+          },
+          "radius": {
+            "type": "literal",
+            "value": 0
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "background"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.42
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.56
+          }
+        },
+        "animations": []
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "mountains",
+        "content": {
+          "type": "vector",
+          "shape": {
+            "source": {
+              "type": "inline",
+              "path": {
+                "commands": [
+                  {
+                    "type": "move",
+                    "to": [
+                      0,
+                      230
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      90,
+                      160
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      170,
+                      225
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      250,
+                      175
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      330,
+                      230
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      410,
+                      165
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      500,
+                      230
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      565,
+                      175
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      640,
+                      230
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      640,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      0,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "close"
+                  }
+                ]
+              }
+            },
+            "fill": true
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "mountain"
+        },
+        "transform": {
+          "x": {
+            "type": "literal",
+            "value": 0
+          },
+          "y": {
+            "type": "literal",
+            "value": 0
+          },
+          "scale_x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.0015625
+          },
+          "scale_y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.002777777777777778
+          }
+        },
+        "animations": []
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "grid",
+        "content": {
+          "type": "vector",
+          "shape": {
+            "source": {
+              "type": "inline",
+              "path": {
+                "commands": [
+                  {
+                    "type": "move",
+                    "to": [
+                      320,
+                      220
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      -200,
+                      360
+                    ]
+                  },
+                  {
+                    "type": "move",
+                    "to": [
+                      320,
+                      220
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      -100,
+                      360
+                    ]
+                  },
+                  {
+                    "type": "move",
+                    "to": [
+                      320,
+                      220
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      0,
+                      360
+                    ]
+                  },
+                  {
+                    "type": "move",
+                    "to": [
+                      320,
+                      220
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      100,
+                      360
+                    ]
+                  },
+                  {
+                    "type": "move",
+                    "to": [
+                      320,
+                      220
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      200,
+                      360
+                    ]
+                  },
+                  {
+                    "type": "move",
+                    "to": [
+                      320,
+                      220
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      320,
+                      360
+                    ]
+                  },
+                  {
+                    "type": "move",
+                    "to": [
+                      320,
+                      220
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      440,
+                      360
+                    ]
+                  },
+                  {
+                    "type": "move",
+                    "to": [
+                      320,
+                      220
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      540,
+                      360
+                    ]
+                  },
+                  {
+                    "type": "move",
+                    "to": [
+                      320,
+                      220
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      640,
+                      360
+                    ]
+                  },
+                  {
+                    "type": "move",
+                    "to": [
+                      320,
+                      220
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      740,
+                      360
+                    ]
+                  },
+                  {
+                    "type": "move",
+                    "to": [
+                      320,
+                      220
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      840,
+                      360
+                    ]
+                  }
+                ]
+              }
+            },
+            "fill": false,
+            "stroke": {
+              "width": 1.4,
+              "line_cap": "round",
+              "line_join": "round"
+            }
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "grid"
+        },
+        "transform": {
+          "x": {
+            "type": "literal",
+            "value": 0
+          },
+          "y": {
+            "type": "literal",
+            "value": 0
+          },
+          "scale_x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.0015625
+          },
+          "scale_y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.002777777777777778
+          }
+        },
+        "animations": [
+          {
+            "property": "opacity",
+            "keyframes": [
+              {
+                "at": {
+                  "type": "frame",
+                  "frame": 0
+                },
+                "value": {
+                  "type": "literal",
+                  "value": 0
+                }
+              },
+              {
+                "at": {
+                  "type": "event",
+                  "name": "grid_in"
+                },
+                "value": {
+                  "type": "literal",
+                  "value": 1
+                }
+              }
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "type": "kernel",
+            "kernel": "rgb-split-linear-v1",
+            "parameters": [
+              2
+            ]
+          },
+          {
+            "type": "kernel",
+            "kernel": "tape-tracking-v1",
+            "parameters": [
+              5,
+              8,
+              8,
+              32
+            ],
+            "seed": 1987,
+            "hold_frames": 3
+          }
+        ]
+      }
+    },
+    {
+      "type": "group",
+      "role": "moving-grid",
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "at": {
+                "type": "frame",
+                "frame": 0
+              },
+              "value": {
+                "type": "literal",
+                "value": 0
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "grid_in"
+              },
+              "value": {
+                "type": "literal",
+                "value": 1
+              }
+            }
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "type": "layer",
+          "layer": {
+            "role": "line-0",
+            "content": {
+              "type": "rect",
+              "width": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 1
+              },
+              "height": {
+                "type": "canvas",
+                "axis": "height",
+                "fraction": 0.003
+              },
+              "radius": {
+                "type": "literal",
+                "value": 0
+              }
+            },
+            "color": {
+              "type": "token",
+              "name": "grid"
+            },
+            "transform": {
+              "x": {
+                "type": "literal",
+                "value": 0
+              },
+              "y": {
+                "type": "canvas",
+                "axis": "height",
+                "fraction": 0.622
+              }
+            },
+            "animations": [
+              {
+                "property": "y",
+                "keyframes": [
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 0
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.622
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 5
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.624105225
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 10
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.631343575
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 15
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.644341344
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 20
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.663469383
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 25
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.689001434
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 30
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.721157092
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 35
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.760120893
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 40
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.806052645
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 45
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.859093685
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 50
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.919370985
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 55
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.987
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 60
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.622
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 65
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.624105225
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 70
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.631343575
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 75
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.644341344
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 80
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.663469383
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 85
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.689001434
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 90
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.721157092
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 95
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.760120893
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 100
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.806052645
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 105
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.859093685
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 110
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.919370985
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 115
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.987
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 120
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.622
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 125
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.624105225
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 130
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.631343575
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 135
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.644341344
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 140
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.663469383
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 145
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.689001434
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 150
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.721157092
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 155
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.760120893
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 160
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.806052645
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 165
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.859093685
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 170
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.919370985
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 175
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.987
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 180
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.622
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 185
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.624105225
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 190
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.631343575
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 195
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.644341344
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 200
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.663469383
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 205
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.689001434
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 210
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.721157092
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 215
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.760120893
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 220
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.806052645
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 225
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.859093685
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 230
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.919370985
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 235
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.987
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 240
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.622
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 245
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.624105225
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 250
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.631343575
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 255
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.644341344
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 260
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.663469383
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 265
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.689001434
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 270
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.721157092
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 275
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.760120893
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 280
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.806052645
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 285
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.859093685
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 290
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.919370985
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 295
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.987
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 299
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 1.046467953
+                    }
+                  }
+                ]
+              },
+              {
+                "property": "opacity",
+                "keyframes": [
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 0
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 5
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 10
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 15
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 20
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 25
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 30
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 35
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 40
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 45
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 50
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 55
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 60
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 65
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 70
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 75
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 80
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 85
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 90
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 95
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 100
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 105
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 110
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 115
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 120
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 125
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 130
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 135
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 140
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 145
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 150
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 155
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 160
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 165
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 170
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 175
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 180
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 185
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 190
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 195
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 200
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 205
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 210
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 215
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 220
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 225
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 230
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 235
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 240
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 245
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 250
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 255
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 260
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 265
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 270
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 275
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 280
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 285
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 290
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 295
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 299
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "layer",
+          "layer": {
+            "role": "line-1",
+            "content": {
+              "type": "rect",
+              "width": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 1
+              },
+              "height": {
+                "type": "canvas",
+                "axis": "height",
+                "fraction": 0.003
+              },
+              "radius": {
+                "type": "literal",
+                "value": 0
+              }
+            },
+            "color": {
+              "type": "token",
+              "name": "grid"
+            },
+            "transform": {
+              "x": {
+                "type": "literal",
+                "value": 0
+              },
+              "y": {
+                "type": "canvas",
+                "axis": "height",
+                "fraction": 0.622
+              }
+            },
+            "animations": [
+              {
+                "property": "y",
+                "keyframes": [
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 0
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.644341344
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 5
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.663469383
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 10
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.689001434
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 15
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.721157092
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 20
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.760120893
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 25
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.806052645
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 30
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.859093685
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 35
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.919370985
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 40
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.987
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 45
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.622
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 50
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.624105225
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 55
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.631343575
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 60
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.644341344
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 65
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.663469383
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 70
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.689001434
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 75
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.721157092
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 80
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.760120893
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 85
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.806052645
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 90
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.859093685
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 95
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.919370985
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 100
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.987
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 105
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.622
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 110
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.624105225
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 115
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.631343575
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 120
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.644341344
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 125
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.663469383
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 130
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.689001434
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 135
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.721157092
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 140
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.760120893
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 145
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.806052645
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 150
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.859093685
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 155
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.919370985
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 160
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.987
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 165
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.622
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 170
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.624105225
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 175
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.631343575
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 180
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.644341344
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 185
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.663469383
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 190
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.689001434
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 195
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.721157092
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 200
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.760120893
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 205
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.806052645
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 210
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.859093685
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 215
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.919370985
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 220
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.987
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 225
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.622
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 230
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.624105225
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 235
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.631343575
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 240
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.644341344
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 245
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.663469383
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 250
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.689001434
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 255
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.721157092
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 260
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.760120893
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 265
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.806052645
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 270
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.859093685
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 275
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.919370985
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 280
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.987
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 285
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.622
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 290
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.624105225
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 295
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.631343575
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 299
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.641261423
+                    }
+                  }
+                ]
+              },
+              {
+                "property": "opacity",
+                "keyframes": [
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 0
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 5
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 10
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 15
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 20
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 25
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 30
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 35
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 40
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 45
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 50
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 55
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 60
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 65
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 70
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 75
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 80
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 85
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 90
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 95
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 100
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 105
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 110
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 115
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 120
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 125
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 130
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 135
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 140
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 145
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 150
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 155
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 160
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 165
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 170
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 175
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 180
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 185
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 190
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 195
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 200
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 205
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 210
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 215
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 220
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 225
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 230
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 235
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 240
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 245
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 250
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 255
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 260
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 265
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 270
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 275
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 280
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 285
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 290
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 295
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 299
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "layer",
+          "layer": {
+            "role": "line-2",
+            "content": {
+              "type": "rect",
+              "width": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 1
+              },
+              "height": {
+                "type": "canvas",
+                "axis": "height",
+                "fraction": 0.003
+              },
+              "radius": {
+                "type": "literal",
+                "value": 0
+              }
+            },
+            "color": {
+              "type": "token",
+              "name": "grid"
+            },
+            "transform": {
+              "x": {
+                "type": "literal",
+                "value": 0
+              },
+              "y": {
+                "type": "canvas",
+                "axis": "height",
+                "fraction": 0.622
+              }
+            },
+            "animations": [
+              {
+                "property": "y",
+                "keyframes": [
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 0
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.721157092
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 5
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.760120893
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 10
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.806052645
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 15
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.859093685
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 20
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.919370985
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 25
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.987
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 30
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.622
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 35
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.624105225
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 40
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.631343575
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 45
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.644341344
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 50
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.663469383
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 55
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.689001434
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 60
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.721157092
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 65
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.760120893
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 70
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.806052645
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 75
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.859093685
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 80
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.919370985
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 85
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.987
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 90
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.622
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 95
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.624105225
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 100
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.631343575
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 105
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.644341344
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 110
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.663469383
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 115
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.689001434
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 120
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.721157092
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 125
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.760120893
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 130
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.806052645
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 135
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.859093685
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 140
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.919370985
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 145
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.987
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 150
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.622
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 155
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.624105225
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 160
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.631343575
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 165
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.644341344
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 170
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.663469383
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 175
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.689001434
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 180
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.721157092
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 185
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.760120893
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 190
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.806052645
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 195
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.859093685
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 200
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.919370985
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 205
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.987
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 210
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.622
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 215
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.624105225
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 220
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.631343575
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 225
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.644341344
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 230
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.663469383
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 235
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.689001434
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 240
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.721157092
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 245
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.760120893
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 250
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.806052645
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 255
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.859093685
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 260
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.919370985
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 265
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.987
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 270
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.622
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 275
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.624105225
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 280
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.631343575
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 285
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.644341344
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 290
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.663469383
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 295
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.689001434
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 299
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.714186808
+                    }
+                  }
+                ]
+              },
+              {
+                "property": "opacity",
+                "keyframes": [
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 0
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 5
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 10
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 15
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 20
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 25
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 30
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 35
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 40
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 45
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 50
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 55
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 60
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 65
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 70
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 75
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 80
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 85
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 90
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 95
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 100
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 105
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 110
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 115
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 120
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 125
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 130
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 135
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 140
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 145
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 150
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 155
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 160
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 165
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 170
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 175
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 180
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 185
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 190
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 195
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 200
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 205
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 210
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 215
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 220
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 225
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 230
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 235
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 240
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 245
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 250
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 255
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 260
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 265
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 270
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 275
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 280
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 285
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 290
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 295
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 299
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "layer",
+          "layer": {
+            "role": "line-3",
+            "content": {
+              "type": "rect",
+              "width": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 1
+              },
+              "height": {
+                "type": "canvas",
+                "axis": "height",
+                "fraction": 0.003
+              },
+              "radius": {
+                "type": "literal",
+                "value": 0
+              }
+            },
+            "color": {
+              "type": "token",
+              "name": "grid"
+            },
+            "transform": {
+              "x": {
+                "type": "literal",
+                "value": 0
+              },
+              "y": {
+                "type": "canvas",
+                "axis": "height",
+                "fraction": 0.622
+              }
+            },
+            "animations": [
+              {
+                "property": "y",
+                "keyframes": [
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 0
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.859093685
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 5
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.919370985
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 10
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.987
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 15
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.622
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 20
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.624105225
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 25
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.631343575
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 30
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.644341344
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 35
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.663469383
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 40
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.689001434
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 45
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.721157092
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 50
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.760120893
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 55
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.806052645
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 60
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.859093685
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 65
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.919370985
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 70
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.987
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 75
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.622
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 80
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.624105225
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 85
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.631343575
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 90
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.644341344
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 95
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.663469383
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 100
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.689001434
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 105
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.721157092
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 110
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.760120893
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 115
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.806052645
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 120
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.859093685
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 125
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.919370985
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 130
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.987
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 135
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.622
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 140
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.624105225
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 145
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.631343575
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 150
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.644341344
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 155
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.663469383
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 160
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.689001434
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 165
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.721157092
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 170
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.760120893
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 175
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.806052645
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 180
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.859093685
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 185
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.919370985
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 190
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.987
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 195
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.622
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 200
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.624105225
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 205
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.631343575
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 210
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.644341344
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 215
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.663469383
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 220
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.689001434
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 225
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.721157092
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 230
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.760120893
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 235
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.806052645
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 240
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.859093685
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 245
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.919370985
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 250
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.987
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 255
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.622
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 260
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.624105225
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 265
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.631343575
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 270
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.644341344
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 275
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.663469383
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 280
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.689001434
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 285
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.721157092
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 290
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.760120893
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 295
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.806052645
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 299
+                    },
+                    "value": {
+                      "type": "canvas",
+                      "axis": "height",
+                      "fraction": 0.847910458
+                    }
+                  }
+                ]
+              },
+              {
+                "property": "opacity",
+                "keyframes": [
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 0
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 5
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 10
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 15
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 20
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 25
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 30
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 35
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 40
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 45
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 50
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 55
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 60
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 65
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 70
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 75
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 80
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 85
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 90
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 95
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 100
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 105
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 110
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 115
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 120
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 125
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 130
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 135
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 140
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 145
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 150
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 155
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 160
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 165
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 170
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 175
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 180
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 185
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 190
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 195
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 200
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 205
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 210
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 215
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 220
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 225
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 230
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 235
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 240
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 245
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 250
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 255
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 260
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 265
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 270
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 275
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 280
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 285
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 290
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 295
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 299
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "eyebrow",
+        "content": {
+          "type": "text",
+          "text": {
+            "type": "slot",
+            "name": "eyebrow"
+          },
+          "font": "sans",
+          "size": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.035
+          },
+          "max_width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.88
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "muted"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.065
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.075
+          }
+        },
+        "animations": []
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "title-panel",
+        "content": {
+          "type": "rect",
+          "width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.56
+          },
+          "height": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.17
+          },
+          "radius": {
+            "type": "literal",
+            "value": 0
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "background"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.045
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.775
+          }
+        },
+        "animations": []
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "title",
+        "content": {
+          "type": "text",
+          "text": {
+            "type": "slot",
+            "name": "title"
+          },
+          "font": "sans",
+          "size": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.075
+          },
+          "max_width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.88
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "primary"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.065
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.79
+          }
+        },
+        "animations": [
+          {
+            "property": "opacity",
+            "keyframes": [
+              {
+                "at": {
+                  "type": "frame",
+                  "frame": 0
+                },
+                "value": {
+                  "type": "literal",
+                  "value": 0
+                }
+              },
+              {
+                "at": {
+                  "type": "event",
+                  "name": "title_in"
+                },
+                "value": {
+                  "type": "literal",
+                  "value": 1
+                }
+              }
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "type": "kernel",
+            "kernel": "rgb-split-linear-v1",
+            "parameters": [
+              3
+            ]
+          },
+          {
+            "type": "kernel",
+            "kernel": "tape-tracking-v1",
+            "parameters": [
+              3,
+              4,
+              10,
+              24
+            ],
+            "seed": 1986,
+            "hold_frames": 2
+          }
+        ]
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "footer",
+        "content": {
+          "type": "text",
+          "text": {
+            "type": "slot",
+            "name": "footer"
+          },
+          "font": "sans",
+          "size": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.028
+          },
+          "max_width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.88
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "muted"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.065
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.905
+          }
+        },
+        "animations": []
+      }
+    }
+  ]
+}

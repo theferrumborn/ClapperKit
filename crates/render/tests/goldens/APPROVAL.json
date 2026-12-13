@@ -1,0 +1,27 @@
+{
+  "files": [
+    {
+      "file": "paint-lab-frame-000.png",
+      "png_blake3": "9745adf59b172ff817e73406a4d3d94ea16de96583f9aba91caf47d1709dfdd1"
+    },
+    {
+      "file": "paint-lab-frame-006.png",
+      "png_blake3": "f34ff952fe9de8a9332d717a9ee00d0693556e16cde8d5c10c90e81848393bf3"
+    },
+    {
+      "file": "paint-lab-frame-011.png",
+      "png_blake3": "1e2277e7cea2abcabd55313849d8347617470e1c05686903498e0dc19814f001"
+    },
+    {
+      "file": "multilingual-frame-006.png",
+      "png_blake3": "93b36500546faa0d7d9e1cb1fe96bb33f848dcd3d6ceb85b9724c8a745abf34a"
+    }
+  ],
+  "numeric_validation": "explicit renderer tests confirmed by RVE_RENDER_NUMERIC_VALIDATED=1",
+  "regression_baselines_are_independent_algorithm_proof": false,
+  "review": "technical AI visual inspection via view_image; engineering regression-baseline approval confirmed by RVE_VISUAL_REVIEWED=1",
+  "reviewed_on": "2026-10-30",
+  "reviewer": "root Codex AI agent: direct technical re-inspection via view_image after shared curve and convex-area correction, all four current candidate frames",
+  "external_human_review": "not recorded; pending separate project requirement",
+  "scope": "four original fixture frames; not human review, full Unicode conformance or independent algorithm proof"
+}

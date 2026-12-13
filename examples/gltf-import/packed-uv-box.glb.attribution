@@ -1,0 +1,8 @@
+asset: packed-uv-box.glb
+title: Textured box with independent metallic and roughness data
+author: RustVideo project
+source: original RustVideo cube geometry, UVs, base-color PNG and packed data PNG
+license: MIT OR Apache-2.0
+license-file: ../../LICENSE-MIT, ../../LICENSE-APACHE
+generator: ./dev/cargo-ssd run -p rve-compose --example gltf_fixtures -- NEW_DIRECTORY
+notes: The 2x2 data PNG varies roughness in green and metalness in blue. Its bottom-left texel retains both channels at alpha zero. The base-color and data PNGs use the same clamp-to-edge linear sampler and TEXCOORD_0.

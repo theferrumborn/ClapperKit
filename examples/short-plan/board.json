@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "segments": [
+    {
+      "id": "opening",
+      "location": "otobüs durağı",
+      "shots": [
+        { "id": "door", "purpose": "action" },
+        { "id": "bus", "purpose": "reaction" }
+      ]
+    }
+  ]
+}

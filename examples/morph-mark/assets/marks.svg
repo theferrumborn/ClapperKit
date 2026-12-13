@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150">
+  <!-- Both original paths have two contours with four cubic segments each. -->
+  <path id="ring" fill-rule="evenodd" d="M75 13 C109.242 13 137 40.758 137 75 C137 109.242 109.242 137 75 137 C40.758 137 13 109.242 13 75 C13 40.758 40.758 13 75 13 Z M75 51 C88.255 51 99 61.745 99 75 C99 88.255 88.255 99 75 99 C61.745 99 51 88.255 51 75 C51 61.745 61.745 51 75 51 Z"/>
+  <path id="kite" fill-rule="evenodd" d="M75 4 C81 4 146 69 146 75 C146 81 81 146 75 146 C69 146 4 81 4 75 C4 69 69 4 75 4 Z M75 55 C79 55 95 71 95 75 C95 79 79 95 75 95 C71 95 55 79 55 75 C55 71 71 55 75 55 Z"/>
+  <path id="triangle" d="M75 4 L146 146 L4 146 Z"/>
+</svg>

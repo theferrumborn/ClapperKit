@@ -1,0 +1,1370 @@
+{
+  "schema_version": 35,
+  "name": "Material / light study",
+  "width": 960,
+  "height": 540,
+  "fps": {
+    "numerator": 60,
+    "denominator": 1
+  },
+  "duration_frames": 240,
+  "seed": 903,
+  "background": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "layers": [
+    {
+      "id": "background",
+      "content": {
+        "type": "rect",
+        "width": 960.0,
+        "height": 540.0,
+        "radius": 0.0
+      },
+      "color": [
+        0.91,
+        0.95,
+        0.96,
+        1.0
+      ],
+      "transform": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null,
+      "gradient": {
+        "type": "linear",
+        "start": [
+          0.0,
+          0.0
+        ],
+        "end": [
+          960.0,
+          540.0
+        ],
+        "stops": [
+          {
+            "offset": 0.0,
+            "color": [
+              0.025,
+              0.07,
+              0.12,
+              1.0
+            ]
+          },
+          {
+            "offset": 1.0,
+            "color": [
+              0.09,
+              0.14,
+              0.18,
+              1.0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "issue",
+      "content": {
+        "type": "text",
+        "text": "STUDIES IN LIGHT / 009",
+        "font": "sans",
+        "size": 13.0,
+        "max_width": 500.0
+      },
+      "color": [
+        0.29,
+        0.94,
+        0.76,
+        1.0
+      ],
+      "transform": {
+        "x": 44.0,
+        "y": 25.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "title",
+      "content": {
+        "type": "text",
+        "text": "Material intelligence",
+        "font": "sans",
+        "size": 42.0,
+        "max_width": 760.0
+      },
+      "color": [
+        0.91,
+        0.95,
+        0.96,
+        1.0
+      ],
+      "transform": {
+        "x": 41.0,
+        "y": 48.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "subtitle",
+      "content": {
+        "type": "text",
+        "text": "Liquid fields, refracted light and a little texture.",
+        "font": "sans",
+        "size": 16.0,
+        "max_width": 800.0
+      },
+      "color": [
+        0.48,
+        0.62,
+        0.68,
+        1.0
+      ],
+      "transform": {
+        "x": 44.0,
+        "y": 107.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "mint-under-glass",
+      "content": {
+        "type": "circle",
+        "radius": 98.0
+      },
+      "color": [
+        0.07,
+        0.7,
+        0.54,
+        1.0
+      ],
+      "transform": {
+        "x": 146.0,
+        "y": 276.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 146.0,
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.4,
+                "y1": 0.0,
+                "x2": 0.6,
+                "y2": 1.0
+              }
+            },
+            {
+              "frame": 120,
+              "value": 281.0,
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.4,
+                "y1": 0.0,
+                "x2": 0.6,
+                "y2": 1.0
+              }
+            },
+            {
+              "frame": 239,
+              "value": 146.0,
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.4,
+                "y1": 0.0,
+                "x2": 0.6,
+                "y2": 1.0
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "blue-under-glass",
+      "content": {
+        "type": "circle",
+        "radius": 102.0
+      },
+      "color": [
+        0.12,
+        0.26,
+        0.75,
+        1.0
+      ],
+      "transform": {
+        "x": 433.0,
+        "y": 342.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 433.0,
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.4,
+                "y1": 0.0,
+                "x2": 0.6,
+                "y2": 1.0
+              }
+            },
+            {
+              "frame": 120,
+              "value": 353.0,
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.4,
+                "y1": 0.0,
+                "x2": 0.6,
+                "y2": 1.0
+              }
+            },
+            {
+              "frame": 239,
+              "value": 433.0,
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.4,
+                "y1": 0.0,
+                "x2": 0.6,
+                "y2": 1.0
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "coral-under-glass",
+      "content": {
+        "type": "circle",
+        "radius": 55.0
+      },
+      "color": [
+        0.95,
+        0.35,
+        0.29,
+        1.0
+      ],
+      "transform": {
+        "x": 387.0,
+        "y": 205.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 387.0,
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.4,
+                "y1": 0.0,
+                "x2": 0.6,
+                "y2": 1.0
+              }
+            },
+            {
+              "frame": 120,
+              "value": 297.0,
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.4,
+                "y1": 0.0,
+                "x2": 0.6,
+                "y2": 1.0
+              }
+            },
+            {
+              "frame": 239,
+              "value": 387.0,
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.4,
+                "y1": 0.0,
+                "x2": 0.6,
+                "y2": 1.0
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "refraction-line-0",
+      "content": {
+        "type": "rect",
+        "width": 478.0,
+        "height": 2.0,
+        "radius": 0.0
+      },
+      "color": [
+        0.42,
+        0.73,
+        0.79,
+        0.24
+      ],
+      "transform": {
+        "x": 60.0,
+        "y": 183.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "refraction-line-1",
+      "content": {
+        "type": "rect",
+        "width": 478.0,
+        "height": 2.0,
+        "radius": 0.0
+      },
+      "color": [
+        0.42,
+        0.73,
+        0.79,
+        0.24
+      ],
+      "transform": {
+        "x": 60.0,
+        "y": 203.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "refraction-line-2",
+      "content": {
+        "type": "rect",
+        "width": 478.0,
+        "height": 2.0,
+        "radius": 0.0
+      },
+      "color": [
+        0.42,
+        0.73,
+        0.79,
+        0.24
+      ],
+      "transform": {
+        "x": 60.0,
+        "y": 223.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "refraction-line-3",
+      "content": {
+        "type": "rect",
+        "width": 478.0,
+        "height": 2.0,
+        "radius": 0.0
+      },
+      "color": [
+        0.42,
+        0.73,
+        0.79,
+        0.24
+      ],
+      "transform": {
+        "x": 60.0,
+        "y": 243.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "refraction-line-4",
+      "content": {
+        "type": "rect",
+        "width": 478.0,
+        "height": 2.0,
+        "radius": 0.0
+      },
+      "color": [
+        0.42,
+        0.73,
+        0.79,
+        0.24
+      ],
+      "transform": {
+        "x": 60.0,
+        "y": 263.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "refraction-line-5",
+      "content": {
+        "type": "rect",
+        "width": 478.0,
+        "height": 2.0,
+        "radius": 0.0
+      },
+      "color": [
+        0.42,
+        0.73,
+        0.79,
+        0.24
+      ],
+      "transform": {
+        "x": 60.0,
+        "y": 283.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "refraction-line-6",
+      "content": {
+        "type": "rect",
+        "width": 478.0,
+        "height": 2.0,
+        "radius": 0.0
+      },
+      "color": [
+        0.42,
+        0.73,
+        0.79,
+        0.24
+      ],
+      "transform": {
+        "x": 60.0,
+        "y": 303.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "refraction-line-7",
+      "content": {
+        "type": "rect",
+        "width": 478.0,
+        "height": 2.0,
+        "radius": 0.0
+      },
+      "color": [
+        0.42,
+        0.73,
+        0.79,
+        0.24
+      ],
+      "transform": {
+        "x": 60.0,
+        "y": 323.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "refraction-line-8",
+      "content": {
+        "type": "rect",
+        "width": 478.0,
+        "height": 2.0,
+        "radius": 0.0
+      },
+      "color": [
+        0.42,
+        0.73,
+        0.79,
+        0.24
+      ],
+      "transform": {
+        "x": 60.0,
+        "y": 343.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "refraction-line-9",
+      "content": {
+        "type": "rect",
+        "width": 478.0,
+        "height": 2.0,
+        "radius": 0.0
+      },
+      "color": [
+        0.42,
+        0.73,
+        0.79,
+        0.24
+      ],
+      "transform": {
+        "x": 60.0,
+        "y": 363.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "refraction-line-10",
+      "content": {
+        "type": "rect",
+        "width": 478.0,
+        "height": 2.0,
+        "radius": 0.0
+      },
+      "color": [
+        0.42,
+        0.73,
+        0.79,
+        0.24
+      ],
+      "transform": {
+        "x": 60.0,
+        "y": 383.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "glass-card",
+      "content": {
+        "type": "rect",
+        "width": 522.0,
+        "height": 290.0,
+        "radius": 24.0
+      },
+      "color": [
+        0.91,
+        0.95,
+        0.96,
+        1.0
+      ],
+      "transform": {
+        "x": 40.0,
+        "y": 152.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null,
+      "backdrop": {
+        "sigma": 7.0,
+        "tint": [
+          0.29,
+          0.46,
+          0.54,
+          0.12
+        ],
+        "refraction": {
+          "amplitude_px": [
+            5.0,
+            3.0
+          ],
+          "cell_size_px": 60.0,
+          "seed": 11,
+          "hold_frames": 4,
+          "clock": "owner",
+          "edge": "clamp"
+        }
+      }
+    },
+    {
+      "id": "glass-caption",
+      "content": {
+        "type": "text",
+        "text": "01 / LIQUID LIGHT",
+        "font": "sans",
+        "size": 12.0,
+        "max_width": 450.0
+      },
+      "color": [
+        0.91,
+        0.95,
+        0.96,
+        1.0
+      ],
+      "transform": {
+        "x": 63.0,
+        "y": 168.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "liquid-specimen",
+      "content": {
+        "type": "liquid_field",
+        "field": {
+          "blobs": [
+            {
+              "center": [
+                204.0,
+                303.0
+              ],
+              "radius": 60.0,
+              "animations": [
+                {
+                  "property": "x",
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 204.0,
+                      "easing": {
+                        "type": "cubic_bezier",
+                        "x1": 0.4,
+                        "y1": 0.0,
+                        "x2": 0.6,
+                        "y2": 1.0
+                      }
+                    },
+                    {
+                      "frame": 100,
+                      "value": 276.0,
+                      "easing": {
+                        "type": "cubic_bezier",
+                        "x1": 0.4,
+                        "y1": 0.0,
+                        "x2": 0.6,
+                        "y2": 1.0
+                      }
+                    },
+                    {
+                      "frame": 150,
+                      "value": 276.0,
+                      "easing": {
+                        "type": "cubic_bezier",
+                        "x1": 0.4,
+                        "y1": 0.0,
+                        "x2": 0.6,
+                        "y2": 1.0
+                      }
+                    },
+                    {
+                      "frame": 239,
+                      "value": 204.0,
+                      "easing": {
+                        "type": "cubic_bezier",
+                        "x1": 0.4,
+                        "y1": 0.0,
+                        "x2": 0.6,
+                        "y2": 1.0
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "center": [
+                378.0,
+                303.0
+              ],
+              "radius": 72.0,
+              "animations": [
+                {
+                  "property": "x",
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 378.0,
+                      "easing": {
+                        "type": "cubic_bezier",
+                        "x1": 0.4,
+                        "y1": 0.0,
+                        "x2": 0.6,
+                        "y2": 1.0
+                      }
+                    },
+                    {
+                      "frame": 100,
+                      "value": 323.0,
+                      "easing": {
+                        "type": "cubic_bezier",
+                        "x1": 0.4,
+                        "y1": 0.0,
+                        "x2": 0.6,
+                        "y2": 1.0
+                      }
+                    },
+                    {
+                      "frame": 150,
+                      "value": 323.0,
+                      "easing": {
+                        "type": "cubic_bezier",
+                        "x1": 0.4,
+                        "y1": 0.0,
+                        "x2": 0.6,
+                        "y2": 1.0
+                      }
+                    },
+                    {
+                      "frame": 239,
+                      "value": 378.0,
+                      "easing": {
+                        "type": "cubic_bezier",
+                        "x1": 0.4,
+                        "y1": 0.0,
+                        "x2": 0.6,
+                        "y2": 1.0
+                      }
+                    }
+                  ]
+                },
+                {
+                  "property": "y",
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 303.0,
+                      "easing": {
+                        "type": "cubic_bezier",
+                        "x1": 0.4,
+                        "y1": 0.0,
+                        "x2": 0.6,
+                        "y2": 1.0
+                      }
+                    },
+                    {
+                      "frame": 120,
+                      "value": 322.0,
+                      "easing": {
+                        "type": "cubic_bezier",
+                        "x1": 0.4,
+                        "y1": 0.0,
+                        "x2": 0.6,
+                        "y2": 1.0
+                      }
+                    },
+                    {
+                      "frame": 239,
+                      "value": 303.0,
+                      "easing": {
+                        "type": "cubic_bezier",
+                        "x1": 0.4,
+                        "y1": 0.0,
+                        "x2": 0.6,
+                        "y2": 1.0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "smoothness": 27.0,
+          "soft_edge": 1.2
+        }
+      },
+      "color": [
+        0.29,
+        0.94,
+        0.76,
+        1.0
+      ],
+      "transform": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null,
+      "gradient": {
+        "type": "linear",
+        "start": [
+          140.0,
+          235.0
+        ],
+        "end": [
+          440.0,
+          365.0
+        ],
+        "stops": [
+          {
+            "offset": 0.0,
+            "color": [
+              0.65,
+              1.0,
+              0.87,
+              1.0
+            ]
+          },
+          {
+            "offset": 1.0,
+            "color": [
+              0.05,
+              0.59,
+              0.64,
+              1.0
+            ]
+          }
+        ]
+      },
+      "effects": [
+        {
+          "type": "drop_shadow",
+          "offset": [
+            0.0,
+            9.0
+          ],
+          "sigma": 5.0,
+          "color": [
+            0.0,
+            0.03,
+            0.05,
+            0.65
+          ]
+        },
+        {
+          "type": "bloom",
+          "threshold": 0.4,
+          "knee": 0.22,
+          "sigma": 7.0,
+          "intensity": 0.55
+        }
+      ]
+    },
+    {
+      "id": "liquid-note",
+      "content": {
+        "type": "text",
+        "text": "MERGE / HOLD / RELEASE",
+        "font": "sans",
+        "size": 12.0,
+        "max_width": 450.0
+      },
+      "color": [
+        0.91,
+        0.95,
+        0.96,
+        1.0
+      ],
+      "transform": {
+        "x": 63.0,
+        "y": 405.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "quantized-panel",
+      "content": {
+        "type": "rect",
+        "width": 322.0,
+        "height": 136.0,
+        "radius": 18.0
+      },
+      "color": [
+        0.045,
+        0.075,
+        0.11,
+        1.0
+      ],
+      "transform": {
+        "x": 598.0,
+        "y": 152.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "quantized-caption",
+      "content": {
+        "type": "text",
+        "text": "02 / LIGHT IN STEPS",
+        "font": "sans",
+        "size": 12.0,
+        "max_width": 285.0
+      },
+      "color": [
+        0.91,
+        0.95,
+        0.96,
+        1.0
+      ],
+      "transform": {
+        "x": 617.0,
+        "y": 165.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "posterized-spectrum",
+      "content": {
+        "type": "rect",
+        "width": 284.0,
+        "height": 47.0,
+        "radius": 6.0
+      },
+      "color": [
+        0.91,
+        0.95,
+        0.96,
+        1.0
+      ],
+      "transform": {
+        "x": 617.0,
+        "y": 201.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null,
+      "gradient": {
+        "type": "linear",
+        "start": [
+          0.0,
+          0.0
+        ],
+        "end": [
+          284.0,
+          0.0
+        ],
+        "stops": [
+          {
+            "offset": 0.0,
+            "color": [
+              0.06,
+              0.15,
+              0.4,
+              1.0
+            ]
+          },
+          {
+            "offset": 1.0,
+            "color": [
+              0.97,
+              0.8,
+              0.44,
+              1.0
+            ]
+          }
+        ]
+      },
+      "effects": [
+        {
+          "type": "kernel",
+          "kernel": "posterize-linear-v1",
+          "parameters": [
+            7.0
+          ],
+          "seed": 0,
+          "hold_frames": 1,
+          "clock": "owner"
+        }
+      ]
+    },
+    {
+      "id": "steps-note",
+      "content": {
+        "type": "text",
+        "text": "7 levels / straight linear RGB",
+        "font": "sans",
+        "size": 11.0,
+        "max_width": 285.0
+      },
+      "color": [
+        0.48,
+        0.62,
+        0.68,
+        1.0
+      ],
+      "transform": {
+        "x": 617.0,
+        "y": 260.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "grain-panel",
+      "content": {
+        "type": "rect",
+        "width": 322.0,
+        "height": 136.0,
+        "radius": 18.0
+      },
+      "color": [
+        0.045,
+        0.075,
+        0.11,
+        1.0
+      ],
+      "transform": {
+        "x": 598.0,
+        "y": 306.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "grain-caption",
+      "content": {
+        "type": "text",
+        "text": "03 / SIGNAL & TEXTURE",
+        "font": "sans",
+        "size": 12.0,
+        "max_width": 285.0
+      },
+      "color": [
+        0.91,
+        0.95,
+        0.96,
+        1.0
+      ],
+      "transform": {
+        "x": 617.0,
+        "y": 320.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "distorted-signal",
+      "content": {
+        "type": "rect",
+        "width": 284.0,
+        "height": 45.0,
+        "radius": 6.0
+      },
+      "color": [
+        0.91,
+        0.95,
+        0.96,
+        1.0
+      ],
+      "transform": {
+        "x": 617.0,
+        "y": 357.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null,
+      "gradient": {
+        "type": "linear",
+        "start": [
+          0.0,
+          0.0
+        ],
+        "end": [
+          284.0,
+          0.0
+        ],
+        "stops": [
+          {
+            "offset": 0.0,
+            "color": [
+              0.22,
+              0.9,
+              0.71,
+              1.0
+            ]
+          },
+          {
+            "offset": 1.0,
+            "color": [
+              0.16,
+              0.36,
+              0.8,
+              1.0
+            ]
+          }
+        ]
+      },
+      "effects": [
+        {
+          "type": "grain",
+          "amount": 0.16,
+          "seed": 823,
+          "hold_frames": 6,
+          "clock": "owner",
+          "chromatic": false
+        },
+        {
+          "type": "displacement",
+          "amplitude_px": [
+            2.0,
+            5.0
+          ],
+          "cell_size_px": 22.0,
+          "seed": 29,
+          "hold_frames": 3,
+          "clock": "owner",
+          "edge": "transparent"
+        }
+      ]
+    },
+    {
+      "id": "texture-note",
+      "content": {
+        "type": "text",
+        "text": "Held noise / bounded refraction",
+        "font": "sans",
+        "size": 11.0,
+        "max_width": 285.0
+      },
+      "color": [
+        0.48,
+        0.62,
+        0.68,
+        1.0
+      ],
+      "transform": {
+        "x": 617.0,
+        "y": 414.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "footer-rule",
+      "content": {
+        "type": "rect",
+        "width": 872.0,
+        "height": 1.0,
+        "radius": 0.0
+      },
+      "color": [
+        0.24,
+        0.36,
+        0.42,
+        1.0
+      ],
+      "transform": {
+        "x": 44.0,
+        "y": 473.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "footer-left",
+      "content": {
+        "type": "text",
+        "text": "RUST VIDEO ENGINE",
+        "font": "sans",
+        "size": 12.0,
+        "max_width": 390.0
+      },
+      "color": [
+        0.91,
+        0.95,
+        0.96,
+        1.0
+      ],
+      "transform": {
+        "x": 44.0,
+        "y": 491.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "footer-right",
+      "content": {
+        "type": "text",
+        "text": "SDR / 60 FPS / ORDERED DITHER",
+        "font": "sans",
+        "size": 12.0,
+        "max_width": 310.0
+      },
+      "color": [
+        0.48,
+        0.62,
+        0.68,
+        1.0
+      ],
+      "transform": {
+        "x": 610.0,
+        "y": 491.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    }
+  ],
+  "output": {
+    "dither": {
+      "type": "ordered_bayer8"
+    }
+  }
+}

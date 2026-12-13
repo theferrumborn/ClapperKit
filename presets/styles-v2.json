@@ -1,0 +1,1290 @@
+{
+  "catalogue_version": 2,
+  "revision": "2026-10-31.1",
+  "scope_notice": "This catalogue tracks all fifteen required mg-styles categories and nine additional Master families. Implemented compiler/runtime primitives do not establish complete recipes, runtime sequence verification, benchmarks or human review. Planned and blocked entries are not callable recipes. Legacy three-palette responses remain a separate unchanged contract.",
+  "styles": [
+    {
+      "id": "line-boil",
+      "revision": 2,
+      "name": "Frame-by-Frame / Line Boil",
+      "scope": "mg_styles_15",
+      "description": "Held drawing cadence with independently moving original actors and perturbed path control points.",
+      "required_capabilities": [
+        "vectors",
+        "rigs",
+        "transform_tracks",
+        "line_boil"
+      ],
+      "missing_capabilities": [],
+      "input_roles": [
+        "character",
+        "text",
+        "font"
+      ],
+      "minimum_scene_version": 11,
+      "aspect_ratios": {
+        "intended": [
+          "landscape_16_9",
+          "portrait_9_16",
+          "square_1_1"
+        ],
+        "verified": []
+      },
+      "recipe": null,
+      "status": {
+        "availability": "planned",
+        "runtime_verified": {
+          "state": "pending",
+          "evidence": []
+        },
+        "benchmarked": {
+          "state": "pending",
+          "evidence": []
+        },
+        "human_reviewed": {
+          "state": "pending",
+          "evidence": []
+        }
+      },
+      "lineage": [
+        "mg-styles-15",
+        "ClaudeAnimationBase",
+        "PDoomVideo"
+      ],
+      "gaps": [
+        "Scene11 provides stable seeded control-point boil and rational drawing cadence; the four-second workshop is a functional primitive fixture, not a completed style recipe.",
+        "Author reusable acting and drawing recipes, then verify complete sequences and human readability."
+      ]
+    },
+    {
+      "id": "isometric-2d5",
+      "revision": 1,
+      "name": "Isometric 2.5D",
+      "scope": "mg_styles_15",
+      "description": "Projected modular assemblies with editable labels, exploded views and occlusion.",
+      "required_capabilities": [
+        "vectors",
+        "camera2d5",
+        "nested_composition",
+        "text",
+        "content_substitution"
+      ],
+      "missing_capabilities": [],
+      "input_roles": [
+        "text",
+        "font",
+        "numeric_series"
+      ],
+      "minimum_scene_version": 10,
+      "aspect_ratios": {
+        "intended": [
+          "landscape_16_9",
+          "portrait_9_16",
+          "square_1_1"
+        ],
+        "verified": []
+      },
+      "recipe": null,
+      "status": {
+        "availability": "planned",
+        "runtime_verified": {
+          "state": "pending",
+          "evidence": []
+        },
+        "benchmarked": {
+          "state": "pending",
+          "evidence": []
+        },
+        "human_reviewed": {
+          "state": "pending",
+          "evidence": []
+        }
+      },
+      "lineage": [
+        "mg-styles-15",
+        "awesome-opus5-5-videos",
+        "lemo-opuscar"
+      ],
+      "gaps": [
+        "Implement a reusable extrusion/layout grammar and label-safe framing.",
+        "Existing billboard projection is 2.5D; it does not establish native mesh rendering or a complete style benchmark."
+      ]
+    },
+    {
+      "id": "flat-vector",
+      "revision": 1,
+      "name": "Flat Vector",
+      "scope": "mg_styles_15",
+      "description": "Content-led geometric product and explainer direction with editable typography and paced transitions.",
+      "required_capabilities": [
+        "shapes",
+        "text",
+        "transform_tracks",
+        "color_tokens",
+        "content_substitution"
+      ],
+      "missing_capabilities": [],
+      "input_roles": [
+        "text",
+        "font",
+        "numeric_series"
+      ],
+      "minimum_scene_version": 10,
+      "aspect_ratios": {
+        "intended": [
+          "landscape_16_9",
+          "portrait_9_16",
+          "square_1_1"
+        ],
+        "verified": []
+      },
+      "recipe": null,
+      "status": {
+        "availability": "planned",
+        "runtime_verified": {
+          "state": "pending",
+          "evidence": []
+        },
+        "benchmarked": {
+          "state": "pending",
+          "evidence": []
+        },
+        "human_reviewed": {
+          "state": "pending",
+          "evidence": []
+        }
+      },
+      "lineage": [
+        "mg-styles-15",
+        "lemo-opuscar",
+        "awesome-claude-5-5-videos"
+      ],
+      "gaps": [
+        "Replace palette-only behavior with a reusable content/theme/timeline recipe.",
+        "Verify multiple content substitutions and an original complete sequence with numeric, video and human review."
+      ]
+    },
+    {
+      "id": "line-art",
+      "revision": 1,
+      "name": "Line Art",
+      "scope": "mg_styles_15",
+      "description": "Editable vector diagrams revealed by path length with timed annotations.",
+      "required_capabilities": [
+        "vectors",
+        "text",
+        "transform_tracks",
+        "content_substitution"
+      ],
+      "missing_capabilities": [],
+      "input_roles": [
+        "text",
+        "font",
+        "numeric_series"
+      ],
+      "minimum_scene_version": 10,
+      "aspect_ratios": {
+        "intended": [
+          "landscape_16_9",
+          "portrait_9_16",
+          "square_1_1"
+        ],
+        "verified": []
+      },
+      "recipe": null,
+      "status": {
+        "availability": "planned",
+        "runtime_verified": {
+          "state": "pending",
+          "evidence": []
+        },
+        "benchmarked": {
+          "state": "pending",
+          "evidence": []
+        },
+        "human_reviewed": {
+          "state": "pending",
+          "evidence": []
+        }
+      },
+      "lineage": [
+        "mg-styles-15",
+        "pdoom-video"
+      ],
+      "gaps": [
+        "Author generic diagrams and explicit cue-linked reveal schedules.",
+        "Verify complete sequence pacing and readability; existing stroke/reveal primitives are narrower evidence."
+      ]
+    },
+    {
+      "id": "native-3d",
+      "revision": 2,
+      "name": "3D Render",
+      "scope": "mg_styles_15",
+      "description": "A real mesh assembly with full camera orientation, materials, lighting, depth and ground shadow.",
+      "required_capabilities": [
+        "native3d",
+        "text",
+        "transform_tracks",
+        "temporal_exposure"
+      ],
+      "missing_capabilities": [],
+      "input_roles": [
+        "text",
+        "font",
+        "numeric_series"
+      ],
+      "minimum_scene_version": null,
+      "aspect_ratios": {
+        "intended": [
+          "landscape_16_9",
+          "portrait_9_16",
+          "square_1_1"
+        ],
+        "verified": []
+      },
+      "recipe": null,
+      "status": {
+        "availability": "planned",
+        "runtime_verified": {
+          "state": "pending",
+          "evidence": []
+        },
+        "benchmarked": {
+          "state": "pending",
+          "evidence": []
+        },
+        "human_reviewed": {
+          "state": "pending",
+          "evidence": []
+        }
+      },
+      "lineage": [
+        "mg-styles-15",
+        "awesome-opus5-5-videos",
+        "awesome-claude-5-5-videos"
+      ],
+      "gaps": [
+        "Build a reusable native 3D style recipe, including scene composition, camera and shadow direction.",
+        "Validate encoded quality, broader performance and external human review; small native geometry studies are narrower evidence."
+      ]
+    },
+    {
+      "id": "shape-morph",
+      "revision": 1,
+      "name": "Shape Morph",
+      "scope": "mg_styles_15",
+      "description": "Compatible-topology symbol transitions with preserved winding and editable timing.",
+      "required_capabilities": [
+        "vectors",
+        "transform_tracks",
+        "content_substitution",
+        "color_tokens"
+      ],
+      "missing_capabilities": [],
+      "input_roles": [
+        "text",
+        "font"
+      ],
+      "minimum_scene_version": 10,
+      "aspect_ratios": {
+        "intended": [
+          "landscape_16_9",
+          "portrait_9_16",
+          "square_1_1"
+        ],
+        "verified": []
+      },
+      "recipe": null,
+      "status": {
+        "availability": "planned",
+        "runtime_verified": {
+          "state": "pending",
+          "evidence": []
+        },
+        "benchmarked": {
+          "state": "pending",
+          "evidence": []
+        },
+        "human_reviewed": {
+          "state": "pending",
+          "evidence": []
+        }
+      },
+      "lineage": [
+        "mg-styles-15",
+        "awesome-opus5-5-videos"
+      ],
+      "gaps": [
+        "Author a reusable topology/content grammar and meaningful multi-shot sequence.",
+        "Verify holes, intermediate coverage, substitutions and human interpretation beyond existing morph endpoints."
+      ]
+    },
+    {
+      "id": "sticker-explainer",
+      "revision": 2,
+      "name": "Sticker Explainer",
+      "scope": "mg_styles_15",
+      "description": "Original image cutouts with alpha outlines, charts and motivated camera framing.",
+      "required_capabilities": [
+        "images",
+        "text",
+        "data_charts",
+        "camera2d5",
+        "alpha_outline"
+      ],
+      "missing_capabilities": [],
+      "input_roles": [
+        "text",
+        "font",
+        "image_asset",
+        "numeric_series"
+      ],
+      "minimum_scene_version": null,
+      "aspect_ratios": {
+        "intended": [
+          "landscape_16_9",
+          "portrait_9_16",
+          "square_1_1"
+        ],
+        "verified": []
+      },
+      "recipe": null,
+      "status": {
+        "availability": "planned",
+        "runtime_verified": {
+          "state": "pending",
+          "evidence": []
+        },
+        "benchmarked": {
+          "state": "pending",
+          "evidence": []
+        },
+        "human_reviewed": {
+          "state": "pending",
+          "evidence": []
+        }
+      },
+      "lineage": [
+        "mg-styles-15",
+        "awesome-claude-5-5-videos",
+        "lemo-opuscar"
+      ],
+      "gaps": [
+        "Compile the Scene12 bounded alpha-outline primitive through a complete versioned style recipe.",
+        "Author reusable chart/cutout layouts and cleared original assets, then verify complete sequences."
+      ]
+    },
+    {
+      "id": "cyberpunk-hud",
+      "revision": 1,
+      "name": "Cyberpunk HUD / FUI",
+      "scope": "mg_styles_15",
+      "description": "Data-driven rings, ticks, trend traces and scan indicators with restrained emissive treatment.",
+      "required_capabilities": [
+        "vectors",
+        "materials",
+        "data_charts",
+        "text",
+        "procedural_texture"
+      ],
+      "missing_capabilities": [
+        "procedural_texture"
+      ],
+      "input_roles": [
+        "text",
+        "font",
+        "numeric_series"
+      ],
+      "minimum_scene_version": null,
+      "aspect_ratios": {
+        "intended": [
+          "landscape_16_9",
+          "portrait_9_16",
+          "square_1_1"
+        ],
+        "verified": []
+      },
+      "recipe": null,
+      "status": {
+        "availability": "blocked",
+        "runtime_verified": {
+          "state": "pending",
+          "evidence": []
+        },
+        "benchmarked": {
+          "state": "pending",
+          "evidence": []
+        },
+        "human_reviewed": {
+          "state": "pending",
+          "evidence": []
+        }
+      },
+      "lineage": [
+        "mg-styles-15",
+        "awesome-opus5-5-videos"
+      ],
+      "gaps": [
+        "Author reusable widgets whose geometry and labels correspond to input values.",
+        "Implement explicit scan/texture fields and validate a complete legible original HUD sequence."
+      ]
+    },
+    {
+      "id": "collage-cutout",
+      "revision": 1,
+      "name": "Collage / Cut-out",
+      "scope": "mg_styles_15",
+      "description": "Layered original paper cutouts with independent pivots, held poses and textured reveals.",
+      "required_capabilities": [
+        "images",
+        "nested_composition",
+        "transform_tracks",
+        "procedural_texture"
+      ],
+      "missing_capabilities": [
+        "procedural_texture"
+      ],
+      "input_roles": [
+        "text",
+        "font",
+        "image_asset",
+        "character"
+      ],
+      "minimum_scene_version": null,
+      "aspect_ratios": {
+        "intended": [
+          "landscape_16_9",
+          "portrait_9_16",
+          "square_1_1"
+        ],
+        "verified": []
+      },
+      "recipe": null,
+      "status": {
+        "availability": "blocked",
+        "runtime_verified": {
+          "state": "pending",
+          "evidence": []
+        },
+        "benchmarked": {
+          "state": "pending",
+          "evidence": []
+        },
+        "human_reviewed": {
+          "state": "pending",
+          "evidence": []
+        }
+      },
+      "lineage": [
+        "mg-styles-15",
+        "PDoomVideo"
+      ],
+      "gaps": [
+        "Implement bounded paper texture and reusable pivot/cadence/layout direction.",
+        "Create cleared original cutouts and verify substitution, shot timing and human consistency."
+      ]
+    },
+    {
+      "id": "aurora-glass",
+      "revision": 2,
+      "name": "Aurora & Glassmorphism",
+      "scope": "mg_styles_15",
+      "description": "Moving color fields behind owner-local glass, readable information and audio-envelope accents.",
+      "required_capabilities": [
+        "liquid_fields",
+        "materials",
+        "text",
+        "audio_envelope_driver"
+      ],
+      "missing_capabilities": [],
+      "input_roles": [
+        "text",
+        "font",
+        "numeric_series",
+        "audio_track"
+      ],
+      "minimum_scene_version": null,
+      "aspect_ratios": {
+        "intended": [
+          "landscape_16_9",
+          "portrait_9_16",
+          "square_1_1"
+        ],
+        "verified": []
+      },
+      "recipe": null,
+      "status": {
+        "availability": "planned",
+        "runtime_verified": {
+          "state": "pending",
+          "evidence": []
+        },
+        "benchmarked": {
+          "state": "pending",
+          "evidence": []
+        },
+        "human_reviewed": {
+          "state": "pending",
+          "evidence": []
+        }
+      },
+      "lineage": [
+        "mg-styles-15",
+        "lemo-opuscar",
+        "pdoom-video"
+      ],
+      "gaps": [
+        "Build a reusable aurora/layout grammar using the bounded root-audio transform driver.",
+        "V9 materials and V10 exposure are primitive evidence, not a complete aurora/audio/style benchmark."
+      ]
+    },
+    {
+      "id": "bauhaus",
+      "revision": 1,
+      "name": "Geometric Bauhaus",
+      "scope": "mg_styles_15",
+      "description": "Modular geometric layouts with a restricted palette and explicit rhythmic arrangements.",
+      "required_capabilities": [
+        "shapes",
+        "vectors",
+        "text",
+        "color_tokens",
+        "transform_tracks"
+      ],
+      "missing_capabilities": [],
+      "input_roles": [
+        "text",
+        "font",
+        "numeric_series"
+      ],
+      "minimum_scene_version": 10,
+      "aspect_ratios": {
+        "intended": [
+          "landscape_16_9",
+          "portrait_9_16",
+          "square_1_1"
+        ],
+        "verified": []
+      },
+      "recipe": null,
+      "status": {
+        "availability": "planned",
+        "runtime_verified": {
+          "state": "pending",
+          "evidence": []
+        },
+        "benchmarked": {
+          "state": "pending",
+          "evidence": []
+        },
+        "human_reviewed": {
+          "state": "pending",
+          "evidence": []
+        }
+      },
+      "lineage": [
+        "mg-styles-15",
+        "lemo-opuscar",
+        "opus-video-prompts"
+      ],
+      "gaps": [
+        "Implement reusable grid/beat constraints and content-aware paced typography.",
+        "The existing three-color palette does not establish this style's animation grammar or human review."
+      ]
+    },
+    {
+      "id": "synthwave-vhs",
+      "revision": 1,
+      "name": "80s Synthwave / VHS",
+      "scope": "mg_styles_15",
+      "description": "A parameterized perspective grid, emissive motifs and bounded scan/channel artifacts.",
+      "required_capabilities": [
+        "vectors",
+        "materials",
+        "text",
+        "procedural_texture"
+      ],
+      "missing_capabilities": [
+        "procedural_texture"
+      ],
+      "input_roles": [
+        "text",
+        "font",
+        "numeric_series"
+      ],
+      "minimum_scene_version": null,
+      "aspect_ratios": {
+        "intended": [
+          "landscape_16_9",
+          "portrait_9_16",
+          "square_1_1"
+        ],
+        "verified": []
+      },
+      "recipe": null,
+      "status": {
+        "availability": "blocked",
+        "runtime_verified": {
+          "state": "pending",
+          "evidence": []
+        },
+        "benchmarked": {
+          "state": "pending",
+          "evidence": []
+        },
+        "human_reviewed": {
+          "state": "pending",
+          "evidence": []
+        }
+      },
+      "lineage": [
+        "mg-styles-15",
+        "awesome-opus5-5-videos"
+      ],
+      "gaps": [
+        "Implement reusable perspective-grid direction and explicit scan/chromatic material fields.",
+        "Verify clipping, palette/contrast and a complete original sequence with encoded quality and human review."
+      ]
+    },
+    {
+      "id": "pixel-art",
+      "revision": 2,
+      "name": "Pixel Art",
+      "scope": "mg_styles_15",
+      "description": "An indexed native pixel canvas with integer nearest enlargement, sprite cadence and held palette cycling.",
+      "required_capabilities": [
+        "images",
+        "pixel_sampling",
+        "palette_cycle",
+        "transform_tracks"
+      ],
+      "missing_capabilities": [],
+      "input_roles": [
+        "text",
+        "image_asset"
+      ],
+      "minimum_scene_version": null,
+      "aspect_ratios": {
+        "intended": [
+          "landscape_16_9",
+          "portrait_9_16",
+          "square_1_1"
+        ],
+        "verified": []
+      },
+      "recipe": null,
+      "status": {
+        "availability": "planned",
+        "runtime_verified": {
+          "state": "pending",
+          "evidence": []
+        },
+        "benchmarked": {
+          "state": "pending",
+          "evidence": []
+        },
+        "human_reviewed": {
+          "state": "pending",
+          "evidence": []
+        }
+      },
+      "lineage": [
+        "mg-styles-15",
+        "opus-video-prompts"
+      ],
+      "gaps": [
+        "Compile the Scene12 nearest/indexed palette and bounded integer-grid primitives through a complete versioned style recipe.",
+        "Verify full recipe substitutions, original sequences, encoded quality and human assessment beyond functional runtime fixtures."
+      ]
+    },
+    {
+      "id": "liquid-motion",
+      "revision": 2,
+      "name": "Liquid Motion",
+      "scope": "mg_styles_15",
+      "description": "Parameterized merge/separate flows that interact with shaped text-distance geometry.",
+      "required_capabilities": [
+        "liquid_fields",
+        "glyph_distance_field",
+        "text",
+        "transform_tracks"
+      ],
+      "missing_capabilities": [],
+      "input_roles": [
+        "text",
+        "font",
+        "numeric_series"
+      ],
+      "minimum_scene_version": null,
+      "aspect_ratios": {
+        "intended": [
+          "landscape_16_9",
+          "portrait_9_16",
+          "square_1_1"
+        ],
+        "verified": []
+      },
+      "recipe": null,
+      "status": {
+        "availability": "planned",
+        "runtime_verified": {
+          "state": "pending",
+          "evidence": []
+        },
+        "benchmarked": {
+          "state": "pending",
+          "evidence": []
+        },
+        "human_reviewed": {
+          "state": "pending",
+          "evidence": []
+        }
+      },
+      "lineage": [
+        "mg-styles-15",
+        "awesome-opus5-5-videos"
+      ],
+      "gaps": [
+        "Compile the Scene14 sampled-mask glyph distance and bounded circle interaction into a complete versioned liquid-motion recipe.",
+        "Verify original merge/separate sequences, content and theme substitutions, encoded quality and human assessment beyond functional runtime fixtures."
+      ]
+    },
+    {
+      "id": "variety-captions",
+      "revision": 1,
+      "name": "Variety Captions",
+      "scope": "mg_styles_15",
+      "description": "Portrait captions with cluster emphasis, spring callouts, timed changes and explicit safe areas.",
+      "required_capabilities": [
+        "text",
+        "cluster_motion",
+        "karaoke",
+        "transform_tracks",
+        "content_substitution"
+      ],
+      "missing_capabilities": [],
+      "input_roles": [
+        "text",
+        "font",
+        "word_cues",
+        "audio_track"
+      ],
+      "minimum_scene_version": 10,
+      "aspect_ratios": {
+        "intended": [
+          "portrait_9_16",
+          "landscape_16_9"
+        ],
+        "verified": []
+      },
+      "recipe": null,
+      "status": {
+        "availability": "planned",
+        "runtime_verified": {
+          "state": "pending",
+          "evidence": []
+        },
+        "benchmarked": {
+          "state": "pending",
+          "evidence": []
+        },
+        "human_reviewed": {
+          "state": "pending",
+          "evidence": []
+        }
+      },
+      "lineage": [
+        "mg-styles-15",
+        "pdoom-video",
+        "opus-video-prompts"
+      ],
+      "gaps": [
+        "Implement reusable safe-area/text-fit/reading-time direction with multiple content packs.",
+        "Verify full caption sequences and human readability; portrait layout does not imply East Asian vertical writing."
+      ]
+    },
+    {
+      "id": "kinetic-type",
+      "revision": 1,
+      "name": "Kinetic Typography",
+      "scope": "master_family",
+      "description": "Shaped-cluster type direction with reusable reveal, emphasis and transition schedules.",
+      "required_capabilities": [
+        "text",
+        "cluster_motion",
+        "transform_tracks",
+        "color_tokens",
+        "content_substitution"
+      ],
+      "missing_capabilities": [],
+      "input_roles": [
+        "text",
+        "font"
+      ],
+      "minimum_scene_version": 10,
+      "aspect_ratios": {
+        "intended": [
+          "landscape_16_9",
+          "portrait_9_16",
+          "square_1_1"
+        ],
+        "verified": []
+      },
+      "recipe": null,
+      "status": {
+        "availability": "planned",
+        "runtime_verified": {
+          "state": "pending",
+          "evidence": []
+        },
+        "benchmarked": {
+          "state": "pending",
+          "evidence": []
+        },
+        "human_reviewed": {
+          "state": "pending",
+          "evidence": []
+        }
+      },
+      "lineage": [
+        "lemo-opuscar",
+        "awesome-opus5-5-videos",
+        "pdoom-video"
+      ],
+      "gaps": [
+        "Author and verify reusable complete typography sequences with content substitutions.",
+        "Existing cluster primitives and a palette record do not establish full kinetic direction or human readability."
+      ]
+    },
+    {
+      "id": "advertisements",
+      "revision": 1,
+      "name": "Advertisements",
+      "scope": "master_family",
+      "description": "Editable product/story/value/call-to-action direction with separate content, theme and timing.",
+      "required_capabilities": [
+        "shapes",
+        "images",
+        "text",
+        "transform_tracks",
+        "content_substitution"
+      ],
+      "missing_capabilities": [],
+      "input_roles": [
+        "text",
+        "font",
+        "image_asset",
+        "numeric_series"
+      ],
+      "minimum_scene_version": 10,
+      "aspect_ratios": {
+        "intended": [
+          "landscape_16_9",
+          "portrait_9_16",
+          "square_1_1"
+        ],
+        "verified": []
+      },
+      "recipe": null,
+      "status": {
+        "availability": "planned",
+        "runtime_verified": {
+          "state": "pending",
+          "evidence": []
+        },
+        "benchmarked": {
+          "state": "pending",
+          "evidence": []
+        },
+        "human_reviewed": {
+          "state": "pending",
+          "evidence": []
+        }
+      },
+      "lineage": [
+        "lemo-opuscar",
+        "awesome-claude-5-5-videos",
+        "awesome-opus5-5-videos"
+      ],
+      "gaps": [
+        "Author a generic multi-shot product direction and original cleared content packs.",
+        "Verify legibility, pacing, aspect-ratio substitution and actual full-sequence export quality."
+      ]
+    },
+    {
+      "id": "karaoke",
+      "revision": 2,
+      "name": "Karaoke / Music Videos",
+      "scope": "master_family",
+      "description": "Original music and manual lyric timing integrated with recurring motifs, shot transitions and shutter.",
+      "required_capabilities": [
+        "text",
+        "karaoke",
+        "cluster_motion",
+        "temporal_exposure",
+        "audio_envelope_driver"
+      ],
+      "missing_capabilities": [],
+      "input_roles": [
+        "text",
+        "font",
+        "word_cues",
+        "audio_track"
+      ],
+      "minimum_scene_version": null,
+      "aspect_ratios": {
+        "intended": [
+          "landscape_16_9",
+          "portrait_9_16",
+          "square_1_1"
+        ],
+        "verified": []
+      },
+      "recipe": null,
+      "status": {
+        "availability": "planned",
+        "runtime_verified": {
+          "state": "pending",
+          "evidence": []
+        },
+        "benchmarked": {
+          "state": "pending",
+          "evidence": []
+        },
+        "human_reviewed": {
+          "state": "pending",
+          "evidence": []
+        }
+      },
+      "lineage": [
+        "pdoom-video",
+        "PDoomVideo"
+      ],
+      "gaps": [
+        "Build reusable music-video story direction using the bounded root-audio transform driver.",
+        "Verify full video/WAV sample clocks and human lyric readability; short primitive sync fixtures are narrower proof."
+      ]
+    },
+    {
+      "id": "ui-motion",
+      "revision": 1,
+      "name": "UI Motion",
+      "scope": "master_family",
+      "description": "Reusable spring widgets and state transitions driven by explicit finite events.",
+      "required_capabilities": [
+        "shapes",
+        "text",
+        "transform_tracks",
+        "content_substitution"
+      ],
+      "missing_capabilities": [],
+      "input_roles": [
+        "text",
+        "font",
+        "numeric_series"
+      ],
+      "minimum_scene_version": 10,
+      "aspect_ratios": {
+        "intended": [
+          "landscape_16_9",
+          "portrait_9_16",
+          "square_1_1"
+        ],
+        "verified": []
+      },
+      "recipe": null,
+      "status": {
+        "availability": "planned",
+        "runtime_verified": {
+          "state": "pending",
+          "evidence": []
+        },
+        "benchmarked": {
+          "state": "pending",
+          "evidence": []
+        },
+        "human_reviewed": {
+          "state": "pending",
+          "evidence": []
+        }
+      },
+      "lineage": [
+        "opus-video-prompts",
+        "lemo-opuscar",
+        "awesome-opus5-5-videos"
+      ],
+      "gaps": [
+        "Implement finite-event spring/snap composition and content-aware widget direction.",
+        "Verify endpoint pose/velocity, shuffled seeking and complete loop readability."
+      ]
+    },
+    {
+      "id": "explainers",
+      "revision": 1,
+      "name": "Explainers",
+      "scope": "master_family",
+      "description": "Data-led diagrams, labels and charts that explain an original process across shots.",
+      "required_capabilities": [
+        "shapes",
+        "vectors",
+        "text",
+        "data_charts",
+        "content_substitution"
+      ],
+      "missing_capabilities": [],
+      "input_roles": [
+        "text",
+        "font",
+        "numeric_series",
+        "svg_asset"
+      ],
+      "minimum_scene_version": 10,
+      "aspect_ratios": {
+        "intended": [
+          "landscape_16_9",
+          "portrait_9_16",
+          "square_1_1"
+        ],
+        "verified": []
+      },
+      "recipe": null,
+      "status": {
+        "availability": "planned",
+        "runtime_verified": {
+          "state": "pending",
+          "evidence": []
+        },
+        "benchmarked": {
+          "state": "pending",
+          "evidence": []
+        },
+        "human_reviewed": {
+          "state": "pending",
+          "evidence": []
+        }
+      },
+      "lineage": [
+        "lemo-opuscar",
+        "awesome-claude-5-5-videos",
+        "awesome-opus5-5-videos"
+      ],
+      "gaps": [
+        "Author generic data-to-geometry and shot-direction recipes with independent chart oracles.",
+        "Verify complete original explainer sequences and human comprehension across content substitutions."
+      ]
+    },
+    {
+      "id": "particle-effects",
+      "revision": 1,
+      "name": "Particle Effects",
+      "scope": "master_family",
+      "description": "Deterministic particle direction with editable emitters, semantic accents and composition.",
+      "required_capabilities": [
+        "particles",
+        "materials",
+        "transform_tracks",
+        "color_tokens"
+      ],
+      "missing_capabilities": [],
+      "input_roles": [
+        "text",
+        "font",
+        "numeric_series"
+      ],
+      "minimum_scene_version": 10,
+      "aspect_ratios": {
+        "intended": [
+          "landscape_16_9",
+          "portrait_9_16",
+          "square_1_1"
+        ],
+        "verified": []
+      },
+      "recipe": null,
+      "status": {
+        "availability": "planned",
+        "runtime_verified": {
+          "state": "pending",
+          "evidence": []
+        },
+        "benchmarked": {
+          "state": "pending",
+          "evidence": []
+        },
+        "human_reviewed": {
+          "state": "pending",
+          "evidence": []
+        }
+      },
+      "lineage": [
+        "awesome-opus5-5-videos",
+        "mg-styles-15"
+      ],
+      "gaps": [
+        "Author reusable particle transitions and meaningful original sequences.",
+        "Verify substitutions, seek identity and actual render/export/quality scope rather than emitter presence alone."
+      ]
+    },
+    {
+      "id": "painterly-animation",
+      "revision": 3,
+      "name": "Painterly Animation",
+      "scope": "master_family",
+      "description": "Original brush-pigment storytelling with expressive actors and motivated chapter transitions.",
+      "required_capabilities": [
+        "vectors",
+        "rigs",
+        "brush_paint",
+        "line_boil",
+        "transform_tracks"
+      ],
+      "missing_capabilities": [],
+      "input_roles": [
+        "text",
+        "font",
+        "character"
+      ],
+      "minimum_scene_version": null,
+      "aspect_ratios": {
+        "intended": [
+          "landscape_16_9",
+          "portrait_9_16",
+          "square_1_1"
+        ],
+        "verified": []
+      },
+      "recipe": null,
+      "status": {
+        "availability": "planned",
+        "runtime_verified": {
+          "state": "pending",
+          "evidence": []
+        },
+        "benchmarked": {
+          "state": "pending",
+          "evidence": []
+        },
+        "human_reviewed": {
+          "state": "pending",
+          "evidence": []
+        }
+      },
+      "lineage": [
+        "PDoomVideo",
+        "ClaudeAnimationBase"
+      ],
+      "gaps": [
+        "Compile the Scene13 bounded ordered brush-dab/pigment primitive and separate held line-boil geometry through a complete versioned style recipe.",
+        "Author original multi-shot acting; retain five-view and 31-expression coverage as distinct character evidence."
+      ]
+    },
+    {
+      "id": "cinematics-2d5",
+      "revision": 1,
+      "name": "2.5D Cinematics",
+      "scope": "master_family",
+      "description": "Layered original cinematics with parallax, motivated camera moves and root exposure.",
+      "required_capabilities": [
+        "camera2d5",
+        "nested_composition",
+        "images",
+        "transform_tracks",
+        "temporal_exposure"
+      ],
+      "missing_capabilities": [],
+      "input_roles": [
+        "text",
+        "font",
+        "image_asset",
+        "character"
+      ],
+      "minimum_scene_version": 10,
+      "aspect_ratios": {
+        "intended": [
+          "landscape_16_9",
+          "portrait_9_16",
+          "square_1_1"
+        ],
+        "verified": []
+      },
+      "recipe": null,
+      "status": {
+        "availability": "planned",
+        "runtime_verified": {
+          "state": "pending",
+          "evidence": []
+        },
+        "benchmarked": {
+          "state": "pending",
+          "evidence": []
+        },
+        "human_reviewed": {
+          "state": "pending",
+          "evidence": []
+        }
+      },
+      "lineage": [
+        "awesome-opus5-5-videos",
+        "lemo-opuscar",
+        "awesome-claude-5-5-videos"
+      ],
+      "gaps": [
+        "Author reusable camera/shot direction and original layered content substitutions.",
+        "Verify full sequence framing and timing; 2.5D evidence does not imply true 3D geometry."
+      ]
+    },
+    {
+      "id": "glassmorphism",
+      "revision": 1,
+      "name": "Glassmorphism",
+      "scope": "master_family",
+      "description": "Content-aware frosted information layouts over original moving linear-light fields.",
+      "required_capabilities": [
+        "materials",
+        "liquid_fields",
+        "text",
+        "content_substitution"
+      ],
+      "missing_capabilities": [],
+      "input_roles": [
+        "text",
+        "font",
+        "numeric_series"
+      ],
+      "minimum_scene_version": 10,
+      "aspect_ratios": {
+        "intended": [
+          "landscape_16_9",
+          "portrait_9_16",
+          "square_1_1"
+        ],
+        "verified": []
+      },
+      "recipe": null,
+      "status": {
+        "availability": "planned",
+        "runtime_verified": {
+          "state": "pending",
+          "evidence": []
+        },
+        "benchmarked": {
+          "state": "pending",
+          "evidence": []
+        },
+        "human_reviewed": {
+          "state": "pending",
+          "evidence": []
+        }
+      },
+      "lineage": [
+        "lemo-opuscar",
+        "mg-styles-15"
+      ],
+      "gaps": [
+        "Author reusable glass/layout direction with contrast and safe-area constraints.",
+        "Verify multiple content packs, full sequence encoded quality and human legibility beyond material primitive studies."
+      ]
+    }
+  ]
+}

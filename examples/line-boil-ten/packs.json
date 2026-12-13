@@ -1,0 +1,186 @@
+[
+  {
+    "id": "scene",
+    "name": "Harbor notes / held drawing",
+    "title": "Harbor marks. Moving water.",
+    "subtitle": "A ten-second cadence study.",
+    "width": 640,
+    "height": 360,
+    "fps": {
+      "numerator": 30,
+      "denominator": 1
+    },
+    "duration_frames": 300,
+    "seed": 91001,
+    "source_rate": {
+      "numerator": 9,
+      "denominator": 1
+    },
+    "mask_rate": {
+      "numerator": 13,
+      "denominator": 2
+    },
+    "amplitude": 4.0,
+    "source_loop_frames": 75,
+    "motion": [
+      {
+        "frame": 0,
+        "bob_y": 6.0,
+        "rotation": -4.0,
+        "travel_x": -8.0
+      },
+      {
+        "frame": 65,
+        "bob_y": -7.0,
+        "rotation": 5.0,
+        "travel_x": 12.0
+      },
+      {
+        "frame": 145,
+        "bob_y": 4.0,
+        "rotation": -3.0,
+        "travel_x": -4.0
+      },
+      {
+        "frame": 225,
+        "bob_y": -5.0,
+        "rotation": 4.0,
+        "travel_x": 8.0
+      },
+      {
+        "frame": 299,
+        "bob_y": 6.0,
+        "rotation": -4.0,
+        "travel_x": 0.0
+      }
+    ],
+    "background": [
+      0.025,
+      0.06,
+      0.09,
+      1.0
+    ],
+    "panel": [
+      0.055,
+      0.105,
+      0.15,
+      1.0
+    ],
+    "primary": [
+      0.25,
+      0.95,
+      0.78,
+      1.0
+    ],
+    "accent": [
+      0.98,
+      0.58,
+      0.32,
+      1.0
+    ],
+    "ink": [
+      0.92,
+      0.95,
+      0.94,
+      1.0
+    ],
+    "muted": [
+      0.48,
+      0.64,
+      0.7,
+      1.0
+    ]
+  },
+  {
+    "id": "scene-alternate",
+    "name": "Storm notes / held drawing",
+    "title": "Storm notes. Steady buoy.",
+    "subtitle": "A second canvas and a different drawing clock.",
+    "width": 600,
+    "height": 400,
+    "fps": {
+      "numerator": 30,
+      "denominator": 1
+    },
+    "duration_frames": 300,
+    "seed": 92003,
+    "source_rate": {
+      "numerator": 13,
+      "denominator": 2
+    },
+    "mask_rate": {
+      "numerator": 9,
+      "denominator": 1
+    },
+    "amplitude": 5.5,
+    "source_loop_frames": 100,
+    "motion": [
+      {
+        "frame": 0,
+        "bob_y": -4.0,
+        "rotation": 3.0,
+        "travel_x": 6.0
+      },
+      {
+        "frame": 65,
+        "bob_y": 6.0,
+        "rotation": -5.0,
+        "travel_x": -8.0
+      },
+      {
+        "frame": 145,
+        "bob_y": -6.0,
+        "rotation": 4.0,
+        "travel_x": 10.0
+      },
+      {
+        "frame": 225,
+        "bob_y": 5.0,
+        "rotation": -3.0,
+        "travel_x": -4.0
+      },
+      {
+        "frame": 299,
+        "bob_y": -4.0,
+        "rotation": 3.0,
+        "travel_x": 0.0
+      }
+    ],
+    "background": [
+      0.96,
+      0.93,
+      0.86,
+      1.0
+    ],
+    "panel": [
+      0.89,
+      0.86,
+      0.77,
+      1.0
+    ],
+    "primary": [
+      0.1,
+      0.35,
+      0.56,
+      1.0
+    ],
+    "accent": [
+      0.91,
+      0.29,
+      0.17,
+      1.0
+    ],
+    "ink": [
+      0.08,
+      0.16,
+      0.23,
+      1.0
+    ],
+    "muted": [
+      0.33,
+      0.4,
+      0.43,
+      1.0
+    ]
+  }
+]

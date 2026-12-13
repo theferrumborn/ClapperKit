@@ -1,0 +1,578 @@
+{
+  "nodes": [
+    {
+      "name": "Receiver housing",
+      "mesh": 0,
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        2.44,
+        1.3,
+        0.48
+      ]
+    },
+    {
+      "name": "Recessed bezel",
+      "mesh": 3,
+      "translation": [
+        -0.2,
+        0.1,
+        0.25
+      ],
+      "scale": [
+        1.8,
+        0.96,
+        0.08
+      ]
+    },
+    {
+      "name": "Frequency dial",
+      "mesh": 1,
+      "translation": [
+        -0.2,
+        0.1,
+        0.29
+      ],
+      "scale": [
+        1.72,
+        0.86,
+        0.012
+      ]
+    },
+    {
+      "name": "Speaker slot 1",
+      "mesh": 3,
+      "translation": [
+        0.91,
+        -0.38,
+        0.28
+      ],
+      "scale": [
+        0.35,
+        0.042,
+        0.025
+      ]
+    },
+    {
+      "name": "Speaker slot 2",
+      "mesh": 3,
+      "translation": [
+        0.91,
+        -0.28,
+        0.28
+      ],
+      "scale": [
+        0.35,
+        0.042,
+        0.025
+      ]
+    },
+    {
+      "name": "Speaker slot 3",
+      "mesh": 3,
+      "translation": [
+        0.91,
+        -0.18,
+        0.28
+      ],
+      "scale": [
+        0.35,
+        0.042,
+        0.025
+      ]
+    },
+    {
+      "name": "Speaker slot 4",
+      "mesh": 3,
+      "translation": [
+        0.91,
+        -0.07999999999999996,
+        0.28
+      ],
+      "scale": [
+        0.35,
+        0.042,
+        0.025
+      ]
+    },
+    {
+      "name": "Speaker slot 5",
+      "mesh": 3,
+      "translation": [
+        0.91,
+        0.020000000000000018,
+        0.28
+      ],
+      "scale": [
+        0.35,
+        0.042,
+        0.025
+      ]
+    },
+    {
+      "name": "Speaker slot 6",
+      "mesh": 3,
+      "translation": [
+        0.91,
+        0.12,
+        0.28
+      ],
+      "scale": [
+        0.35,
+        0.042,
+        0.025
+      ]
+    },
+    {
+      "name": "Speaker slot 7",
+      "mesh": 3,
+      "translation": [
+        0.91,
+        0.22000000000000008,
+        0.28
+      ],
+      "scale": [
+        0.35,
+        0.042,
+        0.025
+      ]
+    },
+    {
+      "name": "Speaker slot 8",
+      "mesh": 3,
+      "translation": [
+        0.91,
+        0.32000000000000006,
+        0.28
+      ],
+      "scale": [
+        0.35,
+        0.042,
+        0.025
+      ]
+    },
+    {
+      "name": "Mount 11",
+      "mesh": 2,
+      "translation": [
+        -1.12,
+        -0.55,
+        0.25
+      ],
+      "scale": [
+        0.07,
+        0.07,
+        0.035
+      ]
+    },
+    {
+      "name": "Fastener slot 12",
+      "mesh": 3,
+      "translation": [
+        -1.12,
+        -0.55,
+        0.27
+      ],
+      "scale": [
+        0.044,
+        0.009,
+        0.007
+      ]
+    },
+    {
+      "name": "Mount 13",
+      "mesh": 2,
+      "translation": [
+        -1.12,
+        0.55,
+        0.25
+      ],
+      "scale": [
+        0.07,
+        0.07,
+        0.035
+      ]
+    },
+    {
+      "name": "Fastener slot 14",
+      "mesh": 3,
+      "translation": [
+        -1.12,
+        0.55,
+        0.27
+      ],
+      "scale": [
+        0.044,
+        0.009,
+        0.007
+      ]
+    },
+    {
+      "name": "Mount 15",
+      "mesh": 2,
+      "translation": [
+        1.12,
+        -0.55,
+        0.25
+      ],
+      "scale": [
+        0.07,
+        0.07,
+        0.035
+      ]
+    },
+    {
+      "name": "Fastener slot 16",
+      "mesh": 3,
+      "translation": [
+        1.12,
+        -0.55,
+        0.27
+      ],
+      "scale": [
+        0.044,
+        0.009,
+        0.007
+      ]
+    },
+    {
+      "name": "Mount 17",
+      "mesh": 2,
+      "translation": [
+        1.12,
+        0.55,
+        0.25
+      ],
+      "scale": [
+        0.07,
+        0.07,
+        0.035
+      ]
+    },
+    {
+      "name": "Fastener slot 18",
+      "mesh": 3,
+      "translation": [
+        1.12,
+        0.55,
+        0.27
+      ],
+      "scale": [
+        0.044,
+        0.009,
+        0.007
+      ]
+    },
+    {
+      "name": "Preset 19",
+      "mesh": 2,
+      "translation": [
+        -0.71,
+        -0.5,
+        0.25
+      ],
+      "scale": [
+        0.19,
+        0.075,
+        0.065
+      ]
+    },
+    {
+      "name": "Preset 20",
+      "mesh": 2,
+      "translation": [
+        -0.41,
+        -0.5,
+        0.25
+      ],
+      "scale": [
+        0.19,
+        0.075,
+        0.065
+      ]
+    },
+    {
+      "name": "Preset 21",
+      "mesh": 2,
+      "translation": [
+        -0.11,
+        -0.5,
+        0.25
+      ],
+      "scale": [
+        0.19,
+        0.075,
+        0.065
+      ]
+    },
+    {
+      "name": "Preset 22",
+      "mesh": 2,
+      "translation": [
+        0.19,
+        -0.5,
+        0.25
+      ],
+      "scale": [
+        0.19,
+        0.075,
+        0.065
+      ]
+    },
+    {
+      "name": "Preset 23",
+      "mesh": 2,
+      "translation": [
+        0.49,
+        -0.5,
+        0.25
+      ],
+      "scale": [
+        0.19,
+        0.075,
+        0.065
+      ]
+    },
+    {
+      "name": "Tuning rocker",
+      "mesh": 2,
+      "translation": [
+        0.9,
+        0.46,
+        0.25
+      ],
+      "scale": [
+        0.3,
+        0.18,
+        0.14
+      ]
+    },
+    {
+      "name": "Chevron grip",
+      "mesh": 4,
+      "translation": [
+        0.91,
+        -0.01,
+        0.265
+      ],
+      "scale": [
+        0.36,
+        0.99,
+        0.01
+      ]
+    },
+    {
+      "name": "Warm bench key",
+      "translation": [
+        -2.0,
+        2.4,
+        3.2
+      ],
+      "extensions": {
+        "KHR_lights_punctual": {
+          "light": 0
+        }
+      }
+    },
+    {
+      "name": "Cool fill",
+      "translation": [
+        2.6,
+        0.55,
+        2.2
+      ],
+      "extensions": {
+        "KHR_lights_punctual": {
+          "light": 1
+        }
+      }
+    }
+  ],
+  "materials": [
+    {
+      "name": "Anodized enclosure",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.16,
+          0.24,
+          0.26,
+          1
+        ],
+        "metallicFactor": 0.54,
+        "roughnessFactor": 0.48
+      }
+    },
+    {
+      "name": "Luminous dial glass",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0.62,
+        "roughnessFactor": 0.8,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 1
+        }
+      },
+      "emissiveFactor": [
+        0.82,
+        0.96,
+        0.76
+      ],
+      "emissiveTexture": {
+        "index": 2
+      }
+    },
+    {
+      "name": "Mounting and controls",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.39,
+          0.36,
+          0.29,
+          1
+        ],
+        "metallicFactor": 0.78,
+        "roughnessFactor": 0.37
+      }
+    },
+    {
+      "name": "Slotted grille",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.023,
+          0.03,
+          0.034,
+          1
+        ],
+        "metallicFactor": 0.32,
+        "roughnessFactor": 0.65
+      }
+    },
+    {
+      "name": "Chevron ribbed alloy grip",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.32,
+          0.37,
+          0.34,
+          1
+        ],
+        "metallicFactor": 0.56,
+        "roughnessFactor": 0.55
+      },
+      "normalTexture": {
+        "index": 3,
+        "scale": 1.0
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Chassis",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1
+          },
+          "indices": 2,
+          "material": 0
+        }
+      ]
+    },
+    {
+      "name": "Glass",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 3
+          },
+          "indices": 4,
+          "material": 1
+        }
+      ]
+    },
+    {
+      "name": "Metal",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1
+          },
+          "indices": 2,
+          "material": 2
+        }
+      ]
+    },
+    {
+      "name": "Grille",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1
+          },
+          "indices": 2,
+          "material": 3
+        }
+      ]
+    },
+    {
+      "name": "Ribbed alloy grip",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 3,
+            "TANGENT": 5
+          },
+          "indices": 4,
+          "material": 4
+        }
+      ]
+    }
+  ],
+  "extensions": {
+    "KHR_lights_punctual": {
+      "lights": [
+        {
+          "name": "Warm bench key",
+          "type": "point",
+          "color": [
+            1,
+            0.9,
+            0.75
+          ],
+          "intensity": 52
+        },
+        {
+          "name": "Cool fill",
+          "type": "point",
+          "color": [
+            0.63,
+            0.81,
+            1
+          ],
+          "intensity": 19
+        }
+      ]
+    }
+  },
+  "extensionsUsed": [
+    "KHR_lights_punctual"
+  ]
+}

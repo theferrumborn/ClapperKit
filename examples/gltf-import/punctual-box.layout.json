@@ -1,0 +1,142 @@
+{
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "cube"
+    },
+    {
+      "name": "Light rig",
+      "translation": [
+        0.25,
+        0.125,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      "children": [
+        2,
+        3
+      ]
+    },
+    {
+      "name": "Warm point",
+      "translation": [
+        1,
+        -1.25,
+        2
+      ],
+      "extensions": {
+        "KHR_lights_punctual": {
+          "light": 0
+        }
+      }
+    },
+    {
+      "name": "Cool spot",
+      "translation": [
+        -0.125,
+        0.25,
+        2
+      ],
+      "extensions": {
+        "KHR_lights_punctual": {
+          "light": 1
+        }
+      }
+    },
+    {
+      "name": "Sky fill",
+      "rotation": [
+        -0.7071067811865476,
+        0,
+        0,
+        0.7071067811865476
+      ],
+      "extensions": {
+        "KHR_lights_punctual": {
+          "light": 2
+        }
+      }
+    }
+  ],
+  "materials": [
+    {
+      "name": "orange",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.6,
+        "baseColorTexture": {
+          "index": 0
+        }
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "cube",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 3
+          },
+          "indices": 2,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "extensions": {
+    "KHR_lights_punctual": {
+      "lights": [
+        {
+          "type": "point",
+          "color": [
+            1,
+            0.35,
+            0.12
+          ],
+          "intensity": 4,
+          "range": 6
+        },
+        {
+          "type": "spot",
+          "color": [
+            0.18,
+            0.4,
+            1
+          ],
+          "intensity": 2,
+          "range": 5,
+          "spot": {
+            "innerConeAngle": 0.18,
+            "outerConeAngle": 0.6
+          }
+        },
+        {
+          "type": "directional",
+          "color": [
+            0.8,
+            0.9,
+            1
+          ],
+          "intensity": 0.3
+        }
+      ]
+    }
+  },
+  "extensionsUsed": [
+    "KHR_lights_punctual"
+  ]
+}

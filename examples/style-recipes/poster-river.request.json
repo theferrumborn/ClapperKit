@@ -1,0 +1,142 @@
+{
+  "authoring_version": 1,
+  "recipe": {
+    "id": "modular-tempo",
+    "revision": 1
+  },
+  "instance_id": "patterns",
+  "name": "River patterns poster",
+  "canvas": {
+    "width": 810,
+    "height": 360,
+    "fps": {
+      "numerator": 30,
+      "denominator": 1
+    }
+  },
+  "timeline": {
+    "duration_frames": 180,
+    "events": {
+      "title_in": 24,
+      "modules_in": 60,
+      "accent": 96,
+      "settle": 156
+    }
+  },
+  "content": {
+    "text": {
+      "edition": "FIELD NOTES / 02",
+      "title": "RIVER\nPATTERNS",
+      "subtitle": "Six routes. A new direction.",
+      "footer": "SIX PARTS  /  THE SAME EDITABLE GRAMMAR"
+    },
+    "items": {
+      "modules": [
+        {
+          "id": "reed",
+          "text": {
+            "label": "A"
+          },
+          "numbers": {
+            "x": 0.6,
+            "y": 0.32,
+            "angle": -30
+          }
+        },
+        {
+          "id": "stone",
+          "text": {
+            "label": "B"
+          },
+          "numbers": {
+            "x": 0.74,
+            "y": 0.32,
+            "angle": 30
+          }
+        },
+        {
+          "id": "current",
+          "text": {
+            "label": "C"
+          },
+          "numbers": {
+            "x": 0.88,
+            "y": 0.32,
+            "angle": -30
+          }
+        },
+        {
+          "id": "rain",
+          "text": {
+            "label": "D"
+          },
+          "numbers": {
+            "x": 0.6,
+            "y": 0.64,
+            "angle": 30
+          }
+        },
+        {
+          "id": "bank",
+          "text": {
+            "label": "E"
+          },
+          "numbers": {
+            "x": 0.74,
+            "y": 0.64,
+            "angle": -30
+          }
+        },
+        {
+          "id": "delta",
+          "text": {
+            "label": "F"
+          },
+          "numbers": {
+            "x": 0.88,
+            "y": 0.64,
+            "angle": 30
+          }
+        }
+      ]
+    }
+  },
+  "theme": {
+    "background": [
+      0.06,
+      0.12,
+      0.24,
+      1
+    ],
+    "primary": [
+      0.96,
+      0.94,
+      0.83,
+      1
+    ],
+    "accent": [
+      0.37,
+      0.79,
+      0.96,
+      1
+    ],
+    "muted": [
+      0.58,
+      0.69,
+      0.79,
+      1
+    ]
+  },
+  "parameters": {
+    "module_length": 0.105
+  },
+  "seed": 9109,
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "assets": []
+}

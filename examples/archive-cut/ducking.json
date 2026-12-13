@@ -1,0 +1,97 @@
+{
+  "schema_version": 35,
+  "name": "Dialogue bed / editable gain study",
+  "width": 64,
+  "height": 64,
+  "fps": {
+    "numerator": 24,
+    "denominator": 1
+  },
+  "duration_frames": 108,
+  "background": [
+    0.1882,
+    0.1843,
+    0.2196,
+    1
+  ],
+  "fonts": [],
+  "layers": [],
+  "audio": {
+    "sample_rate": 24000,
+    "channels": 1,
+    "assets": [
+      {
+        "id": "bed",
+        "path": "drawer-rattle.wav"
+      },
+      {
+        "id": "voice",
+        "path": "paper-slide.wav"
+      }
+    ],
+    "tracks": [
+      {
+        "id": "bed-floor",
+        "asset": "bed",
+        "start_frame": 0,
+        "end_frame": 108,
+        "loop": true,
+        "gain": 0.25,
+        "channel_map": [
+          [
+            1
+          ]
+        ]
+      },
+      {
+        "id": "bed-before-line",
+        "asset": "bed",
+        "start_frame": 0,
+        "end_frame": 108,
+        "loop": true,
+        "gain": 0.75,
+        "channel_map": [
+          [
+            1
+          ]
+        ],
+        "transition": {
+          "fade_out": {
+            "start": 12000,
+            "end": 24000
+          }
+        }
+      },
+      {
+        "id": "bed-after-line",
+        "asset": "bed",
+        "start_frame": 0,
+        "end_frame": 108,
+        "loop": true,
+        "gain": 0.75,
+        "channel_map": [
+          [
+            1
+          ]
+        ],
+        "transition": {
+          "fade_in": {
+            "start": 80000,
+            "end": 92000
+          }
+        }
+      },
+      {
+        "id": "foreground-cue",
+        "asset": "voice",
+        "start_frame": 24,
+        "end_frame": 80,
+        "channel_map": [
+          [
+            1
+          ]
+        ]
+      }
+    ]
+  }
+}

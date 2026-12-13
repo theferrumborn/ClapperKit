@@ -1,0 +1,525 @@
+{
+  "authoring_version": 1,
+  "id": "hud-telemetry",
+  "revision": 1,
+  "name": "HUD Telemetry",
+  "description": "Original parameterized telemetry panels with labeled, data-scaled indicators.",
+  "parameters": {},
+  "required_capabilities": [
+    "shapes",
+    "text",
+    "color_tokens",
+    "content_substitution",
+    "transform_tracks"
+  ],
+  "background": {
+    "type": "token",
+    "name": "background"
+  },
+  "nodes": [
+    {
+      "type": "layer",
+      "layer": {
+        "role": "eyebrow",
+        "content": {
+          "type": "text",
+          "text": {
+            "type": "slot",
+            "name": "eyebrow"
+          },
+          "font": "sans",
+          "size": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.03
+          },
+          "max_width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.82
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "accent"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.08
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.09
+          }
+        },
+        "animations": []
+      }
+    },
+    {
+      "type": "group",
+      "role": "headline",
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "at": {
+                "type": "frame",
+                "frame": 0
+              },
+              "value": {
+                "type": "literal",
+                "value": 0
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "headline_in"
+              },
+              "value": {
+                "type": "literal",
+                "value": 1
+              }
+            }
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "type": "layer",
+          "layer": {
+            "role": "title",
+            "content": {
+              "type": "text",
+              "text": {
+                "type": "slot",
+                "name": "title"
+              },
+              "font": "sans",
+              "size": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.065
+              },
+              "max_width": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.84
+              }
+            },
+            "color": {
+              "type": "token",
+              "name": "primary"
+            },
+            "transform": {
+              "x": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.08
+              },
+              "y": {
+                "type": "canvas",
+                "axis": "height",
+                "fraction": 0.14
+              }
+            },
+            "animations": []
+          }
+        },
+        {
+          "type": "layer",
+          "layer": {
+            "role": "subtitle",
+            "content": {
+              "type": "text",
+              "text": {
+                "type": "slot",
+                "name": "subtitle"
+              },
+              "font": "sans",
+              "size": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.03
+              },
+              "max_width": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.82
+              }
+            },
+            "color": {
+              "type": "token",
+              "name": "muted"
+            },
+            "transform": {
+              "x": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.08
+              },
+              "y": {
+                "type": "canvas",
+                "axis": "height",
+                "fraction": 0.27
+              }
+            },
+            "animations": []
+          }
+        }
+      ]
+    },
+    {
+      "type": "for_each",
+      "role": "channels",
+      "items": "channels",
+      "nodes": [
+        {
+          "type": "layer",
+          "layer": {
+            "role": "panel",
+            "content": {
+              "type": "rect",
+              "width": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.84
+              },
+              "height": {
+                "type": "canvas",
+                "axis": "height",
+                "fraction": 0.105
+              },
+              "radius": {
+                "type": "literal",
+                "value": 2
+              }
+            },
+            "color": {
+              "type": "token",
+              "name": "panel"
+            },
+            "transform": {
+              "x": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.08
+              },
+              "y": {
+                "type": "multiply",
+                "left": {
+                  "type": "canvas",
+                  "axis": "height",
+                  "fraction": 1
+                },
+                "right": {
+                  "type": "item_number",
+                  "field": "y"
+                }
+              }
+            },
+            "animations": [
+              {
+                "property": "opacity",
+                "keyframes": [
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 0
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "event",
+                      "name": "cards_in"
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "layer",
+          "layer": {
+            "role": "label",
+            "content": {
+              "type": "text",
+              "text": {
+                "type": "item_text",
+                "field": "label"
+              },
+              "font": "sans",
+              "size": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.035
+              },
+              "max_width": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.36
+              }
+            },
+            "color": {
+              "type": "token",
+              "name": "primary"
+            },
+            "transform": {
+              "x": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.11
+              },
+              "y": {
+                "type": "multiply",
+                "left": {
+                  "type": "canvas",
+                  "axis": "height",
+                  "fraction": 1
+                },
+                "right": {
+                  "type": "item_number",
+                  "field": "label_y"
+                }
+              }
+            },
+            "animations": [
+              {
+                "property": "opacity",
+                "keyframes": [
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 0
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "event",
+                      "name": "cards_in"
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "layer",
+          "layer": {
+            "role": "track",
+            "content": {
+              "type": "rect",
+              "width": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.27
+              },
+              "height": {
+                "type": "canvas",
+                "axis": "height",
+                "fraction": 0.014
+              },
+              "radius": {
+                "type": "literal",
+                "value": 1
+              }
+            },
+            "color": {
+              "type": "token",
+              "name": "track"
+            },
+            "transform": {
+              "x": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.6
+              },
+              "y": {
+                "type": "multiply",
+                "left": {
+                  "type": "canvas",
+                  "axis": "height",
+                  "fraction": 1
+                },
+                "right": {
+                  "type": "item_number",
+                  "field": "bar_y"
+                }
+              }
+            },
+            "animations": [
+              {
+                "property": "opacity",
+                "keyframes": [
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 0
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "event",
+                      "name": "cards_in"
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "layer",
+          "layer": {
+            "role": "reading",
+            "content": {
+              "type": "rect",
+              "width": {
+                "type": "multiply",
+                "left": {
+                  "type": "canvas",
+                  "axis": "width",
+                  "fraction": 0.27
+                },
+                "right": {
+                  "type": "item_number",
+                  "field": "value"
+                }
+              },
+              "height": {
+                "type": "canvas",
+                "axis": "height",
+                "fraction": 0.014
+              },
+              "radius": {
+                "type": "literal",
+                "value": 1
+              }
+            },
+            "color": {
+              "type": "token",
+              "name": "accent"
+            },
+            "transform": {
+              "x": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.6
+              },
+              "y": {
+                "type": "multiply",
+                "left": {
+                  "type": "canvas",
+                  "axis": "height",
+                  "fraction": 1
+                },
+                "right": {
+                  "type": "item_number",
+                  "field": "bar_y"
+                }
+              }
+            },
+            "animations": [
+              {
+                "property": "opacity",
+                "keyframes": [
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 0
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "event",
+                      "name": "cards_in"
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "footer",
+        "content": {
+          "type": "text",
+          "text": {
+            "type": "slot",
+            "name": "footer"
+          },
+          "font": "sans",
+          "size": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.026
+          },
+          "max_width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.82
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "muted"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.08
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.91
+          }
+        },
+        "animations": []
+      }
+    }
+  ]
+}

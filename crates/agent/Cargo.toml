@@ -1,0 +1,33 @@
+[package]
+name = "rve-agent"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[features]
+default = []
+gpu = ["rve-render/gpu"]
+audio-decode = ["rve-project/audio-decode"]
+av1-asm = ["rve-media/av1-asm"]
+
+[dependencies]
+rve-scene = { version = "0.1.0", path = "../scene" }
+rve-project = { version = "0.1.0", path = "../project" }
+rve-render = { version = "0.1.0", path = "../render" }
+rve-miracle = { version = "0.1.0", path = "../miracle" }
+rve-media = { version = "0.1.0", path = "../media" }
+rve-audio = { version = "0.1.0", path = "../audio" }
+rve-motion = { version = "0.1.0", path = "../../tools/motion" }
+rve-compose = { version = "0.1.0", path = "../../tools/compose" }
+serde.workspace = true
+serde_json = { workspace = true, features = ["raw_value"] }
+schemars.workspace = true
+thiserror.workspace = true
+blake3.workspace = true
+
+[build-dependencies]
+blake3.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,28 @@
+{
+  "authorship": "original Rust-generated four-sample pulses and solid flashes; manual Turkish cues",
+  "duration_frames": 300,
+  "flash_frames": [
+    17,
+    60,
+    150,
+    299
+  ],
+  "fps": {
+    "denominator": 1001,
+    "numerator": 30000
+  },
+  "height": 180,
+  "pulse_length": 4,
+  "pulse_pcm16": 16384,
+  "pulse_starts": [
+    27227,
+    96096,
+    240240,
+    478878
+  ],
+  "sample_frames": 480480,
+  "sample_rate": 48000,
+  "scene": "examples/sync-study/scene.json",
+  "source_wav": "examples/sync-study/assets/clicks.wav",
+  "width": 320
+}

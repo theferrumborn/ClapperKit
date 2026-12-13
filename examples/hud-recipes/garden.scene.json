@@ -1,0 +1,936 @@
+{
+  "schema_version": 35,
+  "name": "Garden control",
+  "width": 360,
+  "height": 640,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "duration_frames": 300,
+  "seed": 3411,
+  "background": [
+    0.08,
+    0.055,
+    0.08,
+    1.0
+  ],
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "layers": [
+    {
+      "id": "r.garden.eyebrow",
+      "content": {
+        "type": "text",
+        "text": "GARDEN / 04",
+        "font": "sans",
+        "size": 10.8,
+        "max_width": 295.2
+      },
+      "color": [
+        1.0,
+        0.58,
+        0.32,
+        1.0
+      ],
+      "transform": {
+        "x": 28.8,
+        "y": 57.599999999999994,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.garden.headline",
+      "content": {
+        "type": "composition",
+        "composition": "c.r.garden.headline"
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 20,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.garden.channels.light.panel",
+      "content": {
+        "type": "rect",
+        "width": 302.4,
+        "height": 67.2,
+        "radius": 2.0
+      },
+      "color": [
+        0.19,
+        0.12,
+        0.16,
+        1.0
+      ],
+      "transform": {
+        "x": 28.8,
+        "y": 243.2,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 90,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.garden.channels.light.label",
+      "content": {
+        "type": "text",
+        "text": "LIGHT",
+        "font": "sans",
+        "size": 12.6,
+        "max_width": 129.6
+      },
+      "color": [
+        1.0,
+        0.95,
+        0.89,
+        1.0
+      ],
+      "transform": {
+        "x": 39.6,
+        "y": 263.68,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 90,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.garden.channels.light.track",
+      "content": {
+        "type": "rect",
+        "width": 97.2,
+        "height": 8.96,
+        "radius": 1.0
+      },
+      "color": [
+        0.3,
+        0.19,
+        0.22,
+        1.0
+      ],
+      "transform": {
+        "x": 216.0,
+        "y": 273.92,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 90,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.garden.channels.light.reading",
+      "content": {
+        "type": "rect",
+        "width": 69.984,
+        "height": 8.96,
+        "radius": 1.0
+      },
+      "color": [
+        1.0,
+        0.58,
+        0.32,
+        1.0
+      ],
+      "transform": {
+        "x": 216.0,
+        "y": 273.92,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 90,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.garden.channels.water.panel",
+      "content": {
+        "type": "rect",
+        "width": 302.4,
+        "height": 67.2,
+        "radius": 2.0
+      },
+      "color": [
+        0.19,
+        0.12,
+        0.16,
+        1.0
+      ],
+      "transform": {
+        "x": 28.8,
+        "y": 320.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 90,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.garden.channels.water.label",
+      "content": {
+        "type": "text",
+        "text": "WATER",
+        "font": "sans",
+        "size": 12.6,
+        "max_width": 129.6
+      },
+      "color": [
+        1.0,
+        0.95,
+        0.89,
+        1.0
+      ],
+      "transform": {
+        "x": 39.6,
+        "y": 340.48,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 90,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.garden.channels.water.track",
+      "content": {
+        "type": "rect",
+        "width": 97.2,
+        "height": 8.96,
+        "radius": 1.0
+      },
+      "color": [
+        0.3,
+        0.19,
+        0.22,
+        1.0
+      ],
+      "transform": {
+        "x": 216.0,
+        "y": 350.72,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 90,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.garden.channels.water.reading",
+      "content": {
+        "type": "rect",
+        "width": 46.656,
+        "height": 8.96,
+        "radius": 1.0
+      },
+      "color": [
+        1.0,
+        0.58,
+        0.32,
+        1.0
+      ],
+      "transform": {
+        "x": 216.0,
+        "y": 350.72,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 90,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.garden.channels.heat.panel",
+      "content": {
+        "type": "rect",
+        "width": 302.4,
+        "height": 67.2,
+        "radius": 2.0
+      },
+      "color": [
+        0.19,
+        0.12,
+        0.16,
+        1.0
+      ],
+      "transform": {
+        "x": 28.8,
+        "y": 396.8,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 90,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.garden.channels.heat.label",
+      "content": {
+        "type": "text",
+        "text": "HEAT",
+        "font": "sans",
+        "size": 12.6,
+        "max_width": 129.6
+      },
+      "color": [
+        1.0,
+        0.95,
+        0.89,
+        1.0
+      ],
+      "transform": {
+        "x": 39.6,
+        "y": 417.28,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 90,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.garden.channels.heat.track",
+      "content": {
+        "type": "rect",
+        "width": 97.2,
+        "height": 8.96,
+        "radius": 1.0
+      },
+      "color": [
+        0.3,
+        0.19,
+        0.22,
+        1.0
+      ],
+      "transform": {
+        "x": 216.0,
+        "y": 427.52,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 90,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.garden.channels.heat.reading",
+      "content": {
+        "type": "rect",
+        "width": 88.45200000000001,
+        "height": 8.96,
+        "radius": 1.0
+      },
+      "color": [
+        1.0,
+        0.58,
+        0.32,
+        1.0
+      ],
+      "transform": {
+        "x": 216.0,
+        "y": 427.52,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 90,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.garden.channels.soil.panel",
+      "content": {
+        "type": "rect",
+        "width": 302.4,
+        "height": 67.2,
+        "radius": 2.0
+      },
+      "color": [
+        0.19,
+        0.12,
+        0.16,
+        1.0
+      ],
+      "transform": {
+        "x": 28.8,
+        "y": 473.6,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 90,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.garden.channels.soil.label",
+      "content": {
+        "type": "text",
+        "text": "SOIL",
+        "font": "sans",
+        "size": 12.6,
+        "max_width": 129.6
+      },
+      "color": [
+        1.0,
+        0.95,
+        0.89,
+        1.0
+      ],
+      "transform": {
+        "x": 39.6,
+        "y": 494.08,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 90,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.garden.channels.soil.track",
+      "content": {
+        "type": "rect",
+        "width": 97.2,
+        "height": 8.96,
+        "radius": 1.0
+      },
+      "color": [
+        0.3,
+        0.19,
+        0.22,
+        1.0
+      ],
+      "transform": {
+        "x": 216.0,
+        "y": 504.3200000000001,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 90,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.garden.channels.soil.reading",
+      "content": {
+        "type": "rect",
+        "width": 64.152,
+        "height": 8.96,
+        "radius": 1.0
+      },
+      "color": [
+        1.0,
+        0.58,
+        0.32,
+        1.0
+      ],
+      "transform": {
+        "x": 216.0,
+        "y": 504.3200000000001,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 90,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.garden.footer",
+      "content": {
+        "type": "text",
+        "text": "ORIGINAL TELEMETRY STUDY / 02",
+        "font": "sans",
+        "size": 9.36,
+        "max_width": 295.2
+      },
+      "color": [
+        0.72,
+        0.6,
+        0.62,
+        1.0
+      ],
+      "transform": {
+        "x": 28.8,
+        "y": 582.4,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    }
+  ],
+  "compositions": [
+    {
+      "id": "c.r.garden.headline",
+      "width": 360,
+      "height": 640,
+      "duration_frames": 300,
+      "seed": 9830088833676692119,
+      "background": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layers": [
+        {
+          "id": "r.garden.headline.title",
+          "content": {
+            "type": "text",
+            "text": "GROWTH ARRAY",
+            "font": "sans",
+            "size": 23.4,
+            "max_width": 302.4
+          },
+          "color": [
+            1.0,
+            0.95,
+            0.89,
+            1.0
+          ],
+          "transform": {
+            "x": 28.8,
+            "y": 89.60000000000001,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "r.garden.headline.subtitle",
+          "content": {
+            "type": "text",
+            "text": "Invented greenhouse readings",
+            "font": "sans",
+            "size": 10.8,
+            "max_width": 295.2
+          },
+          "color": [
+            0.72,
+            0.6,
+            0.62,
+            1.0
+          ],
+          "transform": {
+            "x": 28.8,
+            "y": 172.8,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        }
+      ]
+    }
+  ]
+}

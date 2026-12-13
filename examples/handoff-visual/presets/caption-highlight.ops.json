@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "operations": [
+    {
+      "type": "apply_caption_style",
+      "id": "caption-dark",
+      "preset": "highlight"
+    },
+    {
+      "type": "apply_caption_style",
+      "id": "caption-light",
+      "preset": "highlight"
+    }
+  ]
+}

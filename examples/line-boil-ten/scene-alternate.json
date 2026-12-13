@@ -1,0 +1,1363 @@
+{
+  "schema_version": 35,
+  "name": "Storm notes / held drawing",
+  "width": 600,
+  "height": 400,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "duration_frames": 300,
+  "seed": 92003,
+  "background": [
+    0.96,
+    0.93,
+    0.86,
+    1.0
+  ],
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "layers": [
+    {
+      "id": "issue",
+      "content": {
+        "type": "text",
+        "text": "DRAWING LAB / 011",
+        "font": "sans",
+        "size": 9.375,
+        "max_width": 540.0
+      },
+      "color": [
+        0.1,
+        0.35,
+        0.56,
+        1.0
+      ],
+      "transform": {
+        "x": 28.2,
+        "y": 13.2,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "headline",
+      "content": {
+        "type": "text",
+        "text": "Storm notes. Steady buoy.",
+        "font": "sans",
+        "size": 25.3125,
+        "max_width": 546.0
+      },
+      "color": [
+        0.08,
+        0.16,
+        0.23,
+        1.0
+      ],
+      "transform": {
+        "x": 26.4,
+        "y": 32.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "subtitle",
+      "content": {
+        "type": "text",
+        "text": "A second canvas and a different drawing clock.",
+        "font": "sans",
+        "size": 10.78125,
+        "max_width": 540.0
+      },
+      "color": [
+        0.33,
+        0.4,
+        0.43,
+        1.0
+      ],
+      "transform": {
+        "x": 28.2,
+        "y": 82.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "buoy-card",
+      "content": {
+        "type": "rect",
+        "width": 330.0,
+        "height": 216.0,
+        "radius": 11.25
+      },
+      "color": [
+        0.89,
+        0.86,
+        0.77,
+        1.0
+      ],
+      "transform": {
+        "x": 22.5,
+        "y": 124.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "window-card",
+      "content": {
+        "type": "rect",
+        "width": 202.5,
+        "height": 216.0,
+        "radius": 11.25
+      },
+      "color": [
+        0.89,
+        0.86,
+        0.77,
+        1.0
+      ],
+      "transform": {
+        "x": 375.0,
+        "y": 124.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "buoy-kicker",
+      "content": {
+        "type": "text",
+        "text": "01 / A DRAWN SIGNAL BUOY",
+        "font": "sans",
+        "size": 8.4375,
+        "max_width": 300.0
+      },
+      "color": [
+        0.08,
+        0.16,
+        0.23,
+        1.0
+      ],
+      "transform": {
+        "x": 36.0,
+        "y": 136.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "main-buoy",
+      "content": {
+        "type": "composition",
+        "composition": "signal-buoy"
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 60.0,
+        "y": 140.0,
+        "scale_x": 0.9375,
+        "scale_y": 0.9375,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 65.625,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 65,
+              "value": 52.5,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 145,
+              "value": 69.375,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 225,
+              "value": 56.25,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 299,
+              "value": 60.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "reused-buoy",
+      "content": {
+        "type": "composition",
+        "composition": "signal-buoy"
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 282.0,
+        "y": 244.0,
+        "scale_x": 0.28125,
+        "scale_y": 0.28125,
+        "rotation_degrees": 0.0,
+        "opacity": 0.6
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null,
+      "timeline": {
+        "stages": [
+          {
+            "mapping": {
+              "start_frame": 0,
+              "delay_frames": 0,
+              "stagger_frames": 0,
+              "duration_frames": 100,
+              "iterations": null,
+              "direction": "alternate"
+            },
+            "stagger_index": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "reuse-note",
+      "content": {
+        "type": "text",
+        "text": "SAME CHILD",
+        "font": "sans",
+        "size": 7.5,
+        "max_width": 72.0
+      },
+      "color": [
+        0.33,
+        0.4,
+        0.43,
+        1.0
+      ],
+      "transform": {
+        "x": 273.0,
+        "y": 316.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "buoy-note",
+      "content": {
+        "type": "text",
+        "text": "CONTINUOUS BOB / HELD DRAWINGS",
+        "font": "sans",
+        "size": 7.5,
+        "max_width": 306.0
+      },
+      "color": [
+        0.33,
+        0.4,
+        0.43,
+        1.0
+      ],
+      "transform": {
+        "x": 36.0,
+        "y": 326.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "window-kicker",
+      "content": {
+        "type": "text",
+        "text": "02 / WEATHER WINDOW",
+        "font": "sans",
+        "size": 8.4375,
+        "max_width": 174.0
+      },
+      "color": [
+        0.08,
+        0.16,
+        0.23,
+        1.0
+      ],
+      "transform": {
+        "x": 388.2,
+        "y": 136.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "window-instance",
+      "content": {
+        "type": "composition",
+        "composition": "weather-window"
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 382.8,
+        "y": 178.0,
+        "scale_x": 0.84375,
+        "scale_y": 0.84375,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "window-note",
+      "content": {
+        "type": "text",
+        "text": "ALT SOURCE / OWNER MASK",
+        "font": "sans",
+        "size": 7.5,
+        "max_width": 174.0
+      },
+      "color": [
+        0.33,
+        0.4,
+        0.43,
+        1.0
+      ],
+      "transform": {
+        "x": 388.2,
+        "y": 308.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "cadence-note",
+      "content": {
+        "type": "text",
+        "text": "SOURCE 13/2 HZ / MASK 9/1 HZ",
+        "font": "sans",
+        "size": 8.4375,
+        "max_width": 540.0
+      },
+      "color": [
+        0.1,
+        0.35,
+        0.56,
+        1.0
+      ],
+      "transform": {
+        "x": 28.2,
+        "y": 356.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "footer",
+      "content": {
+        "type": "text",
+        "text": "30/1 FPS / SILENT / ORIGINAL SCENE11",
+        "font": "sans",
+        "size": 7.96875,
+        "max_width": 540.0
+      },
+      "color": [
+        0.33,
+        0.4,
+        0.43,
+        1.0
+      ],
+      "transform": {
+        "x": 28.2,
+        "y": 378.4,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    }
+  ],
+  "compositions": [
+    {
+      "id": "signal-buoy",
+      "width": 240,
+      "height": 168,
+      "duration_frames": 300,
+      "seed": 20736,
+      "background": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layers": [
+        {
+          "id": "held-wake",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "inline",
+                "path": {
+                  "commands": [
+                    {
+                      "type": "move",
+                      "to": [
+                        20.0,
+                        148.0
+                      ]
+                    },
+                    {
+                      "type": "cubic",
+                      "control1": [
+                        56.0,
+                        127.0
+                      ],
+                      "control2": [
+                        82.0,
+                        159.0
+                      ],
+                      "to": [
+                        118.0,
+                        147.0
+                      ]
+                    },
+                    {
+                      "type": "cubic",
+                      "control1": [
+                        154.0,
+                        128.0
+                      ],
+                      "control2": [
+                        181.0,
+                        158.0
+                      ],
+                      "to": [
+                        220.0,
+                        144.0
+                      ]
+                    }
+                  ],
+                  "fill_rule": "non_zero"
+                }
+              },
+              "fill": false,
+              "stroke": {
+                "width": 3.0,
+                "line_cap": "round",
+                "line_join": "round",
+                "miter_limit": 4.0,
+                "dash_array": [],
+                "dash_offset": 0.0
+              }
+            }
+          },
+          "color": [
+            0.08,
+            0.16,
+            0.23,
+            1.0
+          ],
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null,
+          "geometry": {
+            "source_boil": {
+              "path_id": "held-wake",
+              "drawing_rate_hz": {
+                "numerator": 13,
+                "denominator": 2
+              },
+              "amplitude": [
+                4.4,
+                4.4
+              ],
+              "seed": 79696,
+              "point_ids": [
+                "wake.start",
+                "wake.left.up",
+                "wake.left.down",
+                "wake.middle",
+                "wake.right.up",
+                "wake.right.down",
+                "wake.end"
+              ]
+            }
+          }
+        },
+        {
+          "id": "buoy-shell",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "inline",
+                "path": {
+                  "commands": [
+                    {
+                      "type": "move",
+                      "to": [
+                        -45.0,
+                        -21.0
+                      ]
+                    },
+                    {
+                      "type": "cubic",
+                      "control1": [
+                        -41.0,
+                        -50.0
+                      ],
+                      "control2": [
+                        -14.0,
+                        -57.0
+                      ],
+                      "to": [
+                        0.0,
+                        -45.0
+                      ]
+                    },
+                    {
+                      "type": "cubic",
+                      "control1": [
+                        14.0,
+                        -57.0
+                      ],
+                      "control2": [
+                        41.0,
+                        -50.0
+                      ],
+                      "to": [
+                        45.0,
+                        -21.0
+                      ]
+                    },
+                    {
+                      "type": "cubic",
+                      "control1": [
+                        63.0,
+                        29.0
+                      ],
+                      "control2": [
+                        36.0,
+                        57.0
+                      ],
+                      "to": [
+                        0.0,
+                        53.0
+                      ]
+                    },
+                    {
+                      "type": "cubic",
+                      "control1": [
+                        -36.0,
+                        57.0
+                      ],
+                      "control2": [
+                        -63.0,
+                        29.0
+                      ],
+                      "to": [
+                        -45.0,
+                        -21.0
+                      ]
+                    },
+                    {
+                      "type": "close"
+                    },
+                    {
+                      "type": "move",
+                      "to": [
+                        14.0,
+                        -3.0
+                      ]
+                    },
+                    {
+                      "type": "cubic",
+                      "control1": [
+                        14.0,
+                        15.0
+                      ],
+                      "control2": [
+                        -14.0,
+                        15.0
+                      ],
+                      "to": [
+                        -14.0,
+                        -3.0
+                      ]
+                    },
+                    {
+                      "type": "cubic",
+                      "control1": [
+                        -14.0,
+                        -21.0
+                      ],
+                      "control2": [
+                        14.0,
+                        -21.0
+                      ],
+                      "to": [
+                        14.0,
+                        -3.0
+                      ]
+                    },
+                    {
+                      "type": "close"
+                    }
+                  ],
+                  "fill_rule": "even_odd"
+                }
+              },
+              "fill": true,
+              "stroke": {
+                "width": 2.0,
+                "line_cap": "round",
+                "line_join": "round",
+                "miter_limit": 4.0,
+                "dash_array": [],
+                "dash_offset": 0.0
+              }
+            }
+          },
+          "color": [
+            0.1,
+            0.35,
+            0.56,
+            1.0
+          ],
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null,
+          "rig_attachment": {
+            "bone": "bob",
+            "mask_space": "owner"
+          },
+          "geometry": {
+            "source_boil": {
+              "path_id": "buoy-shell",
+              "drawing_rate_hz": {
+                "numerator": 13,
+                "denominator": 2
+              },
+              "amplitude": [
+                5.5,
+                5.5
+              ],
+              "seed": 79730,
+              "point_ids": [
+                "outer.start",
+                "outer.left.upper",
+                "outer.left.neck",
+                "outer.tip",
+                "outer.right.neck",
+                "outer.right.upper",
+                "outer.right.shoulder",
+                "outer.right.lower",
+                "outer.right.base",
+                "outer.bottom",
+                "outer.left.base",
+                "outer.left.lower",
+                "outer.start",
+                "hole.start",
+                "hole.bottom.right",
+                "hole.bottom.left",
+                "hole.left",
+                "hole.top.left",
+                "hole.top.right",
+                "hole.start"
+              ]
+            }
+          }
+        },
+        {
+          "id": "signal-mast",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "inline",
+                "path": {
+                  "commands": [
+                    {
+                      "type": "move",
+                      "to": [
+                        0.0,
+                        -40.0
+                      ]
+                    },
+                    {
+                      "type": "line",
+                      "to": [
+                        0.0,
+                        -64.0
+                      ]
+                    },
+                    {
+                      "type": "line",
+                      "to": [
+                        28.0,
+                        -57.0
+                      ]
+                    },
+                    {
+                      "type": "line",
+                      "to": [
+                        0.0,
+                        -50.0
+                      ]
+                    }
+                  ],
+                  "fill_rule": "non_zero"
+                }
+              },
+              "fill": false,
+              "stroke": {
+                "width": 3.0,
+                "line_cap": "round",
+                "line_join": "round",
+                "miter_limit": 4.0,
+                "dash_array": [],
+                "dash_offset": 0.0
+              }
+            }
+          },
+          "color": [
+            0.91,
+            0.29,
+            0.17,
+            1.0
+          ],
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null,
+          "rig_attachment": {
+            "bone": "bob",
+            "mask_space": "owner"
+          },
+          "geometry": {
+            "source_boil": {
+              "path_id": "signal-mast",
+              "drawing_rate_hz": {
+                "numerator": 13,
+                "denominator": 2
+              },
+              "amplitude": [
+                4.4,
+                4.4
+              ],
+              "seed": 79681,
+              "point_ids": [
+                "mast.foot",
+                "mast.tip",
+                "flag.tip",
+                "flag.heel"
+              ]
+            }
+          }
+        }
+      ],
+      "rig": {
+        "bones": [
+          {
+            "id": "bob",
+            "rest": {
+              "x": 120.0,
+              "y": 80.0,
+              "rotation_degrees": 0.0,
+              "scale_x": 1.0,
+              "scale_y": 1.0
+            }
+          }
+        ],
+        "poses": [
+          {
+            "id": "float-0",
+            "bones": [
+              {
+                "bone": "bob",
+                "delta": {
+                  "x": 0.0,
+                  "y": -4.0,
+                  "rotation_degrees": 3.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0
+                }
+              }
+            ]
+          },
+          {
+            "id": "float-1",
+            "bones": [
+              {
+                "bone": "bob",
+                "delta": {
+                  "x": 0.0,
+                  "y": 6.0,
+                  "rotation_degrees": -5.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0
+                }
+              }
+            ]
+          },
+          {
+            "id": "float-2",
+            "bones": [
+              {
+                "bone": "bob",
+                "delta": {
+                  "x": 0.0,
+                  "y": -6.0,
+                  "rotation_degrees": 4.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0
+                }
+              }
+            ]
+          },
+          {
+            "id": "float-3",
+            "bones": [
+              {
+                "bone": "bob",
+                "delta": {
+                  "x": 0.0,
+                  "y": 5.0,
+                  "rotation_degrees": -3.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0
+                }
+              }
+            ]
+          },
+          {
+            "id": "float-4",
+            "bones": [
+              {
+                "bone": "bob",
+                "delta": {
+                  "x": 0.0,
+                  "y": -4.0,
+                  "rotation_degrees": 3.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0
+                }
+              }
+            ]
+          }
+        ],
+        "expressions": [],
+        "playback": {
+          "poses": [
+            {
+              "frame": 0,
+              "value": "float-0",
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 65,
+              "value": "float-1",
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 145,
+              "value": "float-2",
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 225,
+              "value": "float-3",
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 299,
+              "value": "float-4",
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ],
+          "expressions": []
+        }
+      }
+    },
+    {
+      "id": "weather-window",
+      "width": 200,
+      "height": 112,
+      "duration_frames": 300,
+      "seed": 24832,
+      "background": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layers": [
+        {
+          "id": "weather-band",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "inline",
+                "path": {
+                  "commands": [
+                    {
+                      "type": "move",
+                      "to": [
+                        24.0,
+                        30.0
+                      ]
+                    },
+                    {
+                      "type": "cubic",
+                      "control1": [
+                        64.0,
+                        4.0
+                      ],
+                      "control2": [
+                        144.0,
+                        70.0
+                      ],
+                      "to": [
+                        180.0,
+                        32.0
+                      ]
+                    },
+                    {
+                      "type": "line",
+                      "to": [
+                        180.0,
+                        92.0
+                      ]
+                    },
+                    {
+                      "type": "cubic",
+                      "control1": [
+                        128.0,
+                        68.0
+                      ],
+                      "control2": [
+                        72.0,
+                        104.0
+                      ],
+                      "to": [
+                        24.0,
+                        82.0
+                      ]
+                    },
+                    {
+                      "type": "line",
+                      "to": [
+                        24.0,
+                        30.0
+                      ]
+                    },
+                    {
+                      "type": "close"
+                    }
+                  ],
+                  "fill_rule": "non_zero"
+                }
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.91,
+            0.29,
+            0.17,
+            1.0
+          ],
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null,
+          "mask": {
+            "content": {
+              "type": "vector",
+              "shape": {
+                "source": {
+                  "type": "inline",
+                  "path": {
+                    "commands": [
+                      {
+                        "type": "move",
+                        "to": [
+                          142.0,
+                          57.0
+                        ]
+                      },
+                      {
+                        "type": "cubic",
+                        "control1": [
+                          142.0,
+                          80.0
+                        ],
+                        "control2": [
+                          123.0,
+                          99.0
+                        ],
+                        "to": [
+                          100.0,
+                          99.0
+                        ]
+                      },
+                      {
+                        "type": "cubic",
+                        "control1": [
+                          77.0,
+                          99.0
+                        ],
+                        "control2": [
+                          58.0,
+                          80.0
+                        ],
+                        "to": [
+                          58.0,
+                          57.0
+                        ]
+                      },
+                      {
+                        "type": "cubic",
+                        "control1": [
+                          58.0,
+                          34.0
+                        ],
+                        "control2": [
+                          77.0,
+                          15.0
+                        ],
+                        "to": [
+                          100.0,
+                          15.0
+                        ]
+                      },
+                      {
+                        "type": "cubic",
+                        "control1": [
+                          123.0,
+                          15.0
+                        ],
+                        "control2": [
+                          142.0,
+                          34.0
+                        ],
+                        "to": [
+                          142.0,
+                          57.0
+                        ]
+                      },
+                      {
+                        "type": "close"
+                      },
+                      {
+                        "type": "move",
+                        "to": [
+                          117.0,
+                          57.0
+                        ]
+                      },
+                      {
+                        "type": "cubic",
+                        "control1": [
+                          117.0,
+                          66.4
+                        ],
+                        "control2": [
+                          109.4,
+                          74.0
+                        ],
+                        "to": [
+                          100.0,
+                          74.0
+                        ]
+                      },
+                      {
+                        "type": "cubic",
+                        "control1": [
+                          90.6,
+                          74.0
+                        ],
+                        "control2": [
+                          83.0,
+                          66.4
+                        ],
+                        "to": [
+                          83.0,
+                          57.0
+                        ]
+                      },
+                      {
+                        "type": "cubic",
+                        "control1": [
+                          83.0,
+                          47.6
+                        ],
+                        "control2": [
+                          90.6,
+                          40.0
+                        ],
+                        "to": [
+                          100.0,
+                          40.0
+                        ]
+                      },
+                      {
+                        "type": "cubic",
+                        "control1": [
+                          109.4,
+                          40.0
+                        ],
+                        "control2": [
+                          117.0,
+                          47.6
+                        ],
+                        "to": [
+                          117.0,
+                          57.0
+                        ]
+                      },
+                      {
+                        "type": "close"
+                      }
+                    ],
+                    "fill_rule": "even_odd"
+                  }
+                },
+                "fill": true
+              }
+            },
+            "transform": {
+              "x": 0.0,
+              "y": 0.0,
+              "scale_x": 1.0,
+              "scale_y": 1.0,
+              "rotation_degrees": 0.0,
+              "opacity": 1.0
+            },
+            "animations": [],
+            "invert": false
+          },
+          "timeline": {
+            "stages": [
+              {
+                "mapping": {
+                  "start_frame": 0,
+                  "delay_frames": 0,
+                  "stagger_frames": 0,
+                  "duration_frames": 100,
+                  "iterations": null,
+                  "direction": "alternate"
+                },
+                "stagger_index": 0
+              }
+            ]
+          },
+          "geometry": {
+            "source_boil": {
+              "path_id": "weather-band",
+              "drawing_rate_hz": {
+                "numerator": 13,
+                "denominator": 2
+              },
+              "amplitude": [
+                5.5,
+                5.5
+              ],
+              "seed": 67442,
+              "point_ids": [
+                "band.start",
+                "band.top.left",
+                "band.top.right",
+                "band.right.top",
+                "band.right.bottom",
+                "band.bottom.right",
+                "band.bottom.left",
+                "band.left.bottom",
+                "band.start"
+              ]
+            },
+            "mask_boil": {
+              "path_id": "weather-window",
+              "drawing_rate_hz": {
+                "numerator": 9,
+                "denominator": 1
+              },
+              "amplitude": [
+                4.4,
+                4.4
+              ],
+              "seed": 67393,
+              "point_ids": [
+                "window.start",
+                "window.lower.right",
+                "window.bottom.right",
+                "window.bottom",
+                "window.bottom.left",
+                "window.lower.left",
+                "window.left",
+                "window.upper.left",
+                "window.top.left",
+                "window.top",
+                "window.top.right",
+                "window.upper.right",
+                "window.start",
+                "aperture.start",
+                "aperture.lower.right",
+                "aperture.bottom.right",
+                "aperture.bottom",
+                "aperture.bottom.left",
+                "aperture.lower.left",
+                "aperture.left",
+                "aperture.upper.left",
+                "aperture.top.left",
+                "aperture.top",
+                "aperture.top.right",
+                "aperture.upper.right",
+                "aperture.start"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

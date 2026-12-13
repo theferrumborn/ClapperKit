@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "shots": {
+    "door": {
+      "incoming": {
+        "duru.costume": "hardal mont",
+        "baget.location": "Ece sol el"
+      },
+      "outgoing": {
+        "duru.costume": "hardal mont",
+        "baget.location": "kapı yanı"
+      }
+    },
+    "bus": {
+      "incoming": {
+        "duru.costume": "hardal mont",
+        "baget.location": "Duru sağ el"
+      },
+      "outgoing": {
+        "duru.costume": "hardal mont",
+        "baget.location": "Duru sağ el"
+      }
+    }
+  },
+  "transitions": [
+    {
+      "from_shot": "door",
+      "to_shot": "bus",
+      "key": "baget.location",
+      "from": "kapı yanı",
+      "to": "Duru sağ el",
+      "reason": "Kapıdan çıkmadan önce Duru bagetleri alır."
+    }
+  ]
+}

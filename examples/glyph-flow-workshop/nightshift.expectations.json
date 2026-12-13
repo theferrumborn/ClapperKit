@@ -1,0 +1,304 @@
+{
+  "audio": false,
+  "authorship": "Original fictional waterworks, wording, themes, panel layout and droplet paths. No reference-repository artwork, implementation, downloaded assets or music.",
+  "calculated_admission": {
+    "formula": "sum_panels 4*native_width*native_height*(32+64*blob_count)",
+    "model_ceiling": 1000000000,
+    "native_preparation_term": "64*N +64*G +1024*glyph_count, to be measured/admitted by actual pinned shaping",
+    "raster_model_term": 344064000,
+    "scope": "Calculated authored raster term only; not an observed counter, complete admission result, GPU instruction count or timing."
+  },
+  "evidence_scope": "Functional native-canvas corpus. Larger owner dimensions are not a native1080p/4K style benchmark. Generation, actual field admission, retained rendering, CPU/Metal metrics, full movie/decode/PTS, encoded color, AI inspection and external human review require separate evidence. No complete recipe/style/reference/Master/Phase2 acceptance is inferred.",
+  "field_layer_count": 2,
+  "field_policy": {
+    "composition_order": "ordered smooth union of all blobs, then glyph operation once",
+    "cpu_final_coverage_upload": false,
+    "inside_is_negative": true,
+    "native_field": "approximate bilinear sampled-mask proxy; not exact vector-outline SDF",
+    "per_blob_full_frame_dispatch": false,
+    "signed_proxy": "clamp((sqrt(D_foreground)-sqrt(D_background))*h,-range,range)",
+    "threshold_rule": "completed canonical A8 >= alpha_threshold"
+  },
+  "font": {
+    "expected_sha256": "b85c38ecea8a7cfb39c24e395a4007474fa5a4fc864f6ee33309eb4948d232d5",
+    "source": "unmodified pinned Noto Sans project-template font; OFL license copied by the Rust project constructor"
+  },
+  "fps": [
+    30,
+    1
+  ],
+  "frames": 300,
+  "glyph_source": {
+    "alpha_threshold": 144,
+    "distance_range": 30.0,
+    "max_width": 350.0,
+    "size": 54.0,
+    "smoothness": 10.0,
+    "soft_edge": 3.0,
+    "texel_size": 0.75,
+    "text": "SU\nİZİ"
+  },
+  "held_end_pair": [
+    295,
+    296
+  ],
+  "held_start_pair": [
+    0,
+    1
+  ],
+  "held_state_expectation": "Both complete-frame pairs should be byte/key identical within a backend. Pose data is constant initially through frame8 or later and after frame280; chapter data is also held. The union glyph is visible initially, so the start pair is not an empty drawing.",
+  "native_art_canvas": [
+    480,
+    560
+  ],
+  "native_source_sharing_expectation": "Both panels request an identical static glyph descriptor; actual field Arc/digest reuse is an observer result, not assumed here.",
+  "panels": [
+    {
+      "blob_count": 3,
+      "field_local_offset": [
+        34.0,
+        62.0
+      ],
+      "id": "join",
+      "last_authored_pose_frame": 278,
+      "operation": "union"
+    },
+    {
+      "blob_count": 1,
+      "field_local_offset": [
+        34.0,
+        62.0
+      ],
+      "id": "cut",
+      "last_authored_pose_frame": 278,
+      "operation": "intersection"
+    }
+  ],
+  "recommended_frames": [
+    0,
+    60,
+    150,
+    299
+  ],
+  "schema_version": 35,
+  "seek_expectation": "Repeated frames must reproduce their own full bytes, prepared scalar/geometry digests and admitted counters. This metadata contains no observed hashes or passing results.",
+  "selected_frame_states": [
+    {
+      "chapter": 0,
+      "frame": 0,
+      "panels": [
+        {
+          "blobs": [
+            {
+              "center": [
+                300.0,
+                35.0
+              ],
+              "frame": 0,
+              "radius": 23.0
+            },
+            {
+              "center": [
+                275.0,
+                98.0
+              ],
+              "frame": 0,
+              "radius": 18.0
+            },
+            {
+              "center": [
+                352.0,
+                66.0
+              ],
+              "frame": 0,
+              "radius": 15.0
+            }
+          ],
+          "id": "join",
+          "operation": "union"
+        },
+        {
+          "blobs": [
+            {
+              "center": [
+                -85.0,
+                68.0
+              ],
+              "frame": 0,
+              "radius": 64.0
+            }
+          ],
+          "id": "cut",
+          "operation": "intersection"
+        }
+      ]
+    },
+    {
+      "chapter": 0,
+      "frame": 60,
+      "panels": [
+        {
+          "blobs": [
+            {
+              "center": [
+                111.66666666666666,
+                35.833333333333336
+              ],
+              "frame": 60,
+              "radius": 25.5
+            },
+            {
+              "center": [
+                137.5,
+                96.33333333333333
+              ],
+              "frame": 60,
+              "radius": 18.833333333333332
+            },
+            {
+              "center": [
+                188.66666666666666,
+                71.0
+              ],
+              "frame": 60,
+              "radius": 15.833333333333334
+            }
+          ],
+          "id": "join",
+          "operation": "union"
+        },
+        {
+          "blobs": [
+            {
+              "center": [
+                2.5,
+                44.666666666666664
+              ],
+              "frame": 60,
+              "radius": 50.666666666666664
+            }
+          ],
+          "id": "cut",
+          "operation": "intersection"
+        }
+      ]
+    },
+    {
+      "chapter": 0,
+      "frame": 150,
+      "panels": [
+        {
+          "blobs": [
+            {
+              "center": [
+                56.18421052631579,
+                39.68421052631579
+              ],
+              "frame": 150,
+              "radius": 27.36842105263158
+            },
+            {
+              "center": [
+                52.89473684210526,
+                96.15789473684211
+              ],
+              "frame": 150,
+              "radius": 21.68421052631579
+            },
+            {
+              "center": [
+                88.02631578947368,
+                71.84210526315789
+              ],
+              "frame": 150,
+              "radius": 16.842105263157894
+            }
+          ],
+          "id": "join",
+          "operation": "union"
+        },
+        {
+          "blobs": [
+            {
+              "center": [
+                63.55263157894737,
+                70.05263157894737
+              ],
+              "frame": 150,
+              "radius": 53.05263157894737
+            }
+          ],
+          "id": "cut",
+          "operation": "intersection"
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "frame": 299,
+      "panels": [
+        {
+          "blobs": [
+            {
+              "center": [
+                300.0,
+                35.0
+              ],
+              "frame": 299,
+              "radius": 23.0
+            },
+            {
+              "center": [
+                275.0,
+                98.0
+              ],
+              "frame": 299,
+              "radius": 18.0
+            },
+            {
+              "center": [
+                352.0,
+                66.0
+              ],
+              "frame": 299,
+              "radius": 15.0
+            }
+          ],
+          "id": "join",
+          "operation": "union"
+        },
+        {
+          "blobs": [
+            {
+              "center": [
+                300.0,
+                65.0
+              ],
+              "frame": 299,
+              "radius": 45.0
+            }
+          ],
+          "id": "cut",
+          "operation": "intersection"
+        }
+      ]
+    }
+  ],
+  "shuffled_seek_order": [
+    150,
+    0,
+    299,
+    60,
+    150,
+    1,
+    0,
+    295,
+    296,
+    295
+  ],
+  "size": [
+    720,
+    960
+  ],
+  "visual_expectation": "The union panel should form and release real bridges between the shaped word and approaching droplets. The intersection panel should expose a moving cut through the same glyph source and can be empty when its window leaves the word."
+}

@@ -1,0 +1,523 @@
+{
+  "schema_version": 35,
+  "name": "Bauhaus pulse primary",
+  "width": 640,
+  "height": 360,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "duration_frames": 300,
+  "seed": 1909,
+  "background": [
+    0.96,
+    0.94,
+    0.87,
+    1.0
+  ],
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "audio": {
+    "sample_rate": 48000,
+    "channels": 1,
+    "assets": [
+      {
+        "id": "clicks",
+        "path": "assets/primary.wav"
+      }
+    ],
+    "tracks": [
+      {
+        "id": "click-track",
+        "asset": "clicks",
+        "start_frame": 0,
+        "end_frame": 300,
+        "source_start_sample": 0,
+        "source_end_sample": 480000,
+        "gain": 1.0,
+        "fade_in_samples": 0,
+        "fade_out_samples": 0,
+        "loop": false,
+        "channel_map": [
+          [
+            1.0
+          ]
+        ]
+      }
+    ],
+    "word_cues": [
+      {
+        "text": "beat1",
+        "start_sample": 48000,
+        "end_sample": 48004
+      },
+      {
+        "text": "beat2",
+        "start_sample": 144000,
+        "end_sample": 144004
+      },
+      {
+        "text": "beat3",
+        "start_sample": 240000,
+        "end_sample": 240004
+      },
+      {
+        "text": "beat4",
+        "start_sample": 336000,
+        "end_sample": 336004
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "r.primary.vertical-rule",
+      "content": {
+        "type": "rect",
+        "width": 3.84,
+        "height": 295.2,
+        "radius": 0.0
+      },
+      "color": [
+        0.03,
+        0.03,
+        0.035,
+        1.0
+      ],
+      "transform": {
+        "x": 208.0,
+        "y": 28.8,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.primary.horizontal-rule",
+      "content": {
+        "type": "rect",
+        "width": 563.2,
+        "height": 2.88,
+        "radius": 0.0
+      },
+      "color": [
+        0.03,
+        0.03,
+        0.035,
+        1.0
+      ],
+      "transform": {
+        "x": 38.4,
+        "y": 176.4,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.primary.red-block",
+      "content": {
+        "type": "rect",
+        "width": 115.2,
+        "height": 97.2,
+        "radius": 0.0
+      },
+      "color": [
+        0.85,
+        0.12,
+        0.09,
+        1.0
+      ],
+      "transform": {
+        "x": 243.2,
+        "y": 46.8,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 18,
+              "value": 224.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 30,
+              "value": 243.2,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.primary.blue-block",
+      "content": {
+        "type": "rect",
+        "width": 128.0,
+        "height": 82.8,
+        "radius": 0.0
+      },
+      "color": [
+        0.09,
+        0.19,
+        0.65,
+        1.0
+      ],
+      "transform": {
+        "x": 435.2000000000001,
+        "y": 201.6,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "y",
+          "keyframes": [
+            {
+              "frame": 138,
+              "value": 219.6,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 150,
+              "value": 201.6,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.primary.yellow-block",
+      "content": {
+        "type": "rect",
+        "width": 102.4,
+        "height": 72.0,
+        "radius": 0.0
+      },
+      "color": [
+        0.98,
+        0.72,
+        0.08,
+        1.0
+      ],
+      "transform": {
+        "x": 64.0,
+        "y": 212.4,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 78,
+              "value": 38.4,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 90,
+              "value": 64.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.primary.disc",
+      "content": {
+        "type": "circle",
+        "radius": 46.8
+      },
+      "color": [
+        0.98,
+        0.72,
+        0.08,
+        1.0
+      ],
+      "transform": {
+        "x": 467.2,
+        "y": 95.4,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 198,
+              "value": 435.2000000000001,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 210,
+              "value": 467.2,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.primary.edition",
+      "content": {
+        "type": "text",
+        "text": "FORM / STUDY 01",
+        "font": "sans",
+        "size": 12.6,
+        "max_width": 140.8
+      },
+      "color": [
+        0.03,
+        0.03,
+        0.035,
+        1.0
+      ],
+      "transform": {
+        "x": 38.4,
+        "y": 36.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.primary.title",
+      "content": {
+        "type": "text",
+        "text": "FORM\nAND\nRHYTHM",
+        "font": "sans",
+        "size": 27.0,
+        "max_width": 160.0
+      },
+      "color": [
+        0.03,
+        0.03,
+        0.035,
+        1.0
+      ],
+      "transform": {
+        "x": 38.4,
+        "y": 61.2,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.primary.footer",
+      "content": {
+        "type": "text",
+        "text": "GEOMETRY  /  TIME  /  FOUR MARKS",
+        "font": "sans",
+        "size": 9.36,
+        "max_width": 512.0
+      },
+      "color": [
+        0.03,
+        0.03,
+        0.035,
+        1.0
+      ],
+      "transform": {
+        "x": 38.4,
+        "y": 331.2,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.primary.center-marker-base",
+      "content": {
+        "type": "rect",
+        "width": 25.6,
+        "height": 21.6,
+        "radius": 0.0
+      },
+      "color": [
+        0.03,
+        0.03,
+        0.035,
+        1.0
+      ],
+      "transform": {
+        "x": 307.2,
+        "y": 169.2,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.primary.beat-marker-1",
+      "content": {
+        "type": "rect",
+        "width": 23.04,
+        "height": 20.16,
+        "radius": 0.0
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 308.48,
+        "y": 169.92,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 30,
+      "end_frame": 31
+    },
+    {
+      "id": "r.primary.beat-marker-2",
+      "content": {
+        "type": "rect",
+        "width": 23.04,
+        "height": 20.16,
+        "radius": 0.0
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 308.48,
+        "y": 169.92,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 90,
+      "end_frame": 91
+    },
+    {
+      "id": "r.primary.beat-marker-3",
+      "content": {
+        "type": "rect",
+        "width": 23.04,
+        "height": 20.16,
+        "radius": 0.0
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 308.48,
+        "y": 169.92,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 150,
+      "end_frame": 151
+    },
+    {
+      "id": "r.primary.beat-marker-4",
+      "content": {
+        "type": "rect",
+        "width": 23.04,
+        "height": 20.16,
+        "radius": 0.0
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 308.48,
+        "y": 169.92,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 210,
+      "end_frame": 211
+    }
+  ]
+}

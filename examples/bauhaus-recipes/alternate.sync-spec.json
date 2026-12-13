@@ -1,0 +1,28 @@
+{
+  "fps_num": 30,
+  "fps_den": 1,
+  "frame_count": 300,
+  "sample_rate": 48000,
+  "pulses": [
+    {
+      "frame": 45,
+      "text": "beat1",
+      "cue_end_sample": 72004
+    },
+    {
+      "frame": 105,
+      "text": "beat2",
+      "cue_end_sample": 168004
+    },
+    {
+      "frame": 165,
+      "text": "beat3",
+      "cue_end_sample": 264004
+    },
+    {
+      "frame": 225,
+      "text": "beat4",
+      "cue_end_sample": 360004
+    }
+  ]
+}

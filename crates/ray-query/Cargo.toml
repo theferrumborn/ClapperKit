@@ -1,0 +1,12 @@
+[package]
+name = "rve-ray-query"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+wgpu = { version = "=30.0.2", default-features = false, features = ["std"] }
+
+[lints]
+workspace = true

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Original RustVideo mark: a moving ribbon, playback point, and timeline accent. -->
+  <rect x="40" y="40" width="944" height="944" rx="224" fill="#121f25"/>
+  <path d="M205 278 H511 C646 278 725 343 725 447 C725 526 678 578 605 601 L742 746 H574 L458 617 H342 V746 H205 Z M342 397 V506 H497 C551 506 584 488 584 451 C584 415 552 397 497 397 Z" fill="#60d9c2"/>
+  <path d="M633 622 L755 411 L837 411 L680 682 Z" fill="#f5a785"/>
+  <rect x="205" y="802" width="614" height="22" rx="11" fill="#28554f"/>
+  <rect x="205" y="802" width="335" height="22" rx="11" fill="#60d9c2"/>
+  <circle cx="541" cy="813" r="28" fill="#f5a785"/>
+</svg>

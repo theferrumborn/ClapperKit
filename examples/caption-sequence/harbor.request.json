@@ -1,0 +1,77 @@
+{
+  "authoring_version": 1,
+  "recipe": {
+    "id": "caption-sequence",
+    "revision": 1
+  },
+  "instance_id": "harbor",
+  "name": "Harbor caption sequence",
+  "canvas": {
+    "width": 360,
+    "height": 640,
+    "fps": {
+      "numerator": 30,
+      "denominator": 1
+    }
+  },
+  "timeline": {
+    "duration_frames": 180,
+    "events": {
+      "one_in": 0,
+      "one_settle": 12,
+      "one_out": 42,
+      "one_end": 58,
+      "two_in": 60,
+      "two_settle": 74,
+      "two_out": 104,
+      "two_end": 118,
+      "three_in": 120,
+      "three_settle": 133,
+      "three_out": 165,
+      "three_end": 179
+    }
+  },
+  "content": {
+    "text": {
+      "one": "WATCH THE\nHORIZON",
+      "two": "LEAVE ROOM\nFOR CHANGE",
+      "three": "FOLLOW THE\nQUIET SIGNAL"
+    }
+  },
+  "theme": {
+    "background": [
+      0.025,
+      0.045,
+      0.07,
+      1
+    ],
+    "panel": [
+      0.08,
+      0.13,
+      0.18,
+      1
+    ],
+    "accent": [
+      0.25,
+      0.9,
+      0.7,
+      1
+    ],
+    "ink": [
+      0.94,
+      0.97,
+      0.96,
+      1
+    ]
+  },
+  "parameters": {},
+  "seed": 71,
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "assets": []
+}

@@ -1,0 +1,217 @@
+{
+  "format_version": 1,
+  "name": "Measured stack field notes",
+  "width": 640,
+  "height": 360,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "background": "#101521",
+  "theme": {
+    "text": "#f7fafc",
+    "accent": "#f7cc67",
+    "muted": "#b6c6d7"
+  },
+  "font": {
+    "path": "assets/NotoSans-Regular.ttf",
+    "family": "Noto Sans"
+  },
+  "scenes": [
+    {
+      "id": "field-notes",
+      "duration_frames": 60,
+      "elements": [
+        {
+          "id": "panel",
+          "kind": "rect",
+          "x": 24,
+          "y": 24,
+          "width": 592,
+          "height": 312,
+          "radius": 12,
+          "color": "#182a3a"
+        },
+        {
+          "id": "heading",
+          "kind": "text",
+          "x": 48,
+          "y": 40,
+          "size": 20,
+          "max_width": 520,
+          "text": "FIELD NOTES  /  THREE PLACES",
+          "color": "text"
+        },
+        {
+          "id": "rule",
+          "kind": "rect",
+          "x": 48,
+          "y": 75,
+          "width": 544,
+          "height": 2,
+          "color": "#567386"
+        },
+        {
+          "id": "coast-marker",
+          "kind": "circle",
+          "x": 0,
+          "y": 0,
+          "radius": 8,
+          "color": "#73dfcc"
+        },
+        {
+          "id": "coast-tag",
+          "kind": "text",
+          "x": 0,
+          "y": 0,
+          "size": 13,
+          "max_width": 180,
+          "text": "01  COAST",
+          "color": "#73dfcc"
+        },
+        {
+          "id": "coast-title",
+          "kind": "text",
+          "x": 0,
+          "y": 0,
+          "size": 20,
+          "max_width": 180,
+          "text": "Wind carries\nthe horizon",
+          "color": "text",
+          "enter": {
+            "kind": "fade",
+            "duration_frames": 12,
+            "delay_frames": 0
+          }
+        },
+        {
+          "id": "forest-marker",
+          "kind": "circle",
+          "x": 0,
+          "y": 0,
+          "radius": 8,
+          "color": "#f2bc65"
+        },
+        {
+          "id": "forest-tag",
+          "kind": "text",
+          "x": 0,
+          "y": 0,
+          "size": 13,
+          "max_width": 180,
+          "text": "02  FOREST",
+          "color": "#f2bc65"
+        },
+        {
+          "id": "forest-title",
+          "kind": "text",
+          "x": 0,
+          "y": 0,
+          "size": 20,
+          "max_width": 180,
+          "text": "Light through\ncedar trees",
+          "color": "text",
+          "enter": {
+            "kind": "fade",
+            "duration_frames": 12,
+            "delay_frames": 6
+          }
+        },
+        {
+          "id": "night-marker",
+          "kind": "circle",
+          "x": 0,
+          "y": 0,
+          "radius": 8,
+          "color": "#aebdff"
+        },
+        {
+          "id": "night-tag",
+          "kind": "text",
+          "x": 0,
+          "y": 0,
+          "size": 13,
+          "max_width": 180,
+          "text": "03  NIGHT",
+          "color": "#aebdff"
+        },
+        {
+          "id": "night-title",
+          "kind": "text",
+          "x": 0,
+          "y": 0,
+          "size": 20,
+          "max_width": 180,
+          "text": "Stars above\nthe quiet hills",
+          "color": "text",
+          "enter": {
+            "kind": "fade",
+            "duration_frames": 12,
+            "delay_frames": 12
+          }
+        },
+        {
+          "id": "footer",
+          "kind": "text",
+          "x": 48,
+          "y": 310,
+          "size": 12,
+          "max_width": 540,
+          "text": "Measured text  /  Nested stacks  /  Automatic wrapping",
+          "color": "muted"
+        }
+      ],
+      "stacks": [
+        {
+          "direction": "row",
+          "x": 48,
+          "y": 90,
+          "length": 410,
+          "gap": 26,
+          "line_gap": 16,
+          "wrap": true,
+          "align": "start",
+          "justify": "space_between",
+          "padding": {
+            "left": 12,
+            "top": 8,
+            "right": 18,
+            "bottom": 4
+          },
+          "elements": [
+            {
+              "direction": "column",
+              "gap": 5,
+              "align": "start",
+              "elements": [
+                "coast-marker",
+                "coast-tag",
+                "coast-title"
+              ]
+            },
+            {
+              "direction": "column",
+              "gap": 5,
+              "align": "start",
+              "elements": [
+                "forest-marker",
+                "forest-tag",
+                "forest-title"
+              ]
+            },
+            {
+              "direction": "column",
+              "gap": 5,
+              "align": "start",
+              "elements": [
+                "night-marker",
+                "night-tag",
+                "night-title"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

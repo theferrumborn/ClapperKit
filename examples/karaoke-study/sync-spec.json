@@ -1,0 +1,33 @@
+{
+  "fps_den": 1,
+  "fps_num": 60,
+  "frame_count": 240,
+  "pulses": [
+    {
+      "cue_end_frame": 64,
+      "frame": 24,
+      "text": "İşık"
+    },
+    {
+      "cue_end_frame": 112,
+      "frame": 72,
+      "text": "ritim"
+    },
+    {
+      "cue_end_frame": 160,
+      "frame": 120,
+      "text": "office"
+    },
+    {
+      "cue_end_frame": 200,
+      "frame": 168,
+      "text": "نُور"
+    },
+    {
+      "cue_end_frame": 232,
+      "frame": 208,
+      "text": "שָׁלוֹם"
+    }
+  ],
+  "sample_rate": 48000
+}

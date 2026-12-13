@@ -1,0 +1,683 @@
+{
+  "format_version": 1,
+  "date": "2026-11-22",
+  "backend": "cpu",
+  "tolerance": 0,
+  "scene_count": 50,
+  "frame_count": 322,
+  "cases": [
+    {
+      "scene": "examples/handoff-visual/motion/camera.scene.json",
+      "scene_sha256": "d217b92d6b136ef555243a85682c6c4688975d3592534128841b825f26ec170b",
+      "golden_dir": "examples/handoff-visual/goldens/motion/camera",
+      "frames": [
+        0,
+        29,
+        30,
+        31,
+        59,
+        60,
+        61,
+        89
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/motion/camera_wipe.scene.json",
+      "scene_sha256": "3bfc395b633a9b7830b6dd9f0a18de4d92d4e8fdd284c10241c6ae480e2a14cd",
+      "golden_dir": "examples/handoff-visual/goldens/motion/camera_wipe",
+      "frames": [
+        59,
+        60,
+        74,
+        89,
+        90,
+        91,
+        105,
+        149
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/motion/count.scene.json",
+      "scene_sha256": "5c36aac1a9c2eed09b39b56f5262cc6dee0d74b8b928ef077a31b3f9c28f7144",
+      "golden_dir": "examples/handoff-visual/goldens/motion/count",
+      "frames": [
+        9,
+        10,
+        14,
+        15,
+        24,
+        25,
+        34,
+        35,
+        39,
+        40,
+        41,
+        59
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/motion/iris.scene.json",
+      "scene_sha256": "f7d33c389047728f603928617cc166ce95cf539eb6c14b02e79312885436b5f5",
+      "golden_dir": "examples/handoff-visual/goldens/motion/iris",
+      "frames": [
+        59,
+        60,
+        74,
+        89,
+        90,
+        91,
+        105,
+        149
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/motion/reveal.scene.json",
+      "scene_sha256": "ec9f863112af2ccb346ded48e89c1f921eaf3aeb88877e512eb6c80360d5cc79",
+      "golden_dir": "examples/handoff-visual/goldens/motion/reveal",
+      "frames": [
+        9,
+        10,
+        11,
+        14,
+        15,
+        16,
+        19,
+        20,
+        21,
+        24,
+        25,
+        26,
+        30,
+        33,
+        40
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/motion/wipe_down.scene.json",
+      "scene_sha256": "10fb7100974fadce43a711c57554c0f60307027825f1d95a3073dc215ae0b73b",
+      "golden_dir": "examples/handoff-visual/goldens/motion/wipe_down",
+      "frames": [
+        59,
+        60,
+        74,
+        89,
+        90,
+        91,
+        105,
+        149
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/motion/wipe_left.scene.json",
+      "scene_sha256": "aece961e6c3e0b28385a59b9e2e0b08e46580368fa14cce90afdb0cdcb588f1c",
+      "golden_dir": "examples/handoff-visual/goldens/motion/wipe_left",
+      "frames": [
+        59,
+        60,
+        74,
+        89,
+        90,
+        91,
+        105,
+        149
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/motion/wipe_right.scene.json",
+      "scene_sha256": "eaac46ec5c1ed6f70e165440b3a292542d6616cb8ce6ebced1ed5cb79aaf29f2",
+      "golden_dir": "examples/handoff-visual/goldens/motion/wipe_right",
+      "frames": [
+        59,
+        60,
+        74,
+        89,
+        90,
+        91,
+        105,
+        149
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/motion/wipe_up.scene.json",
+      "scene_sha256": "e263b67495c23a94721171fc067a10a22ab76d3f4ff954445b399487972baef5",
+      "golden_dir": "examples/handoff-visual/goldens/motion/wipe_up",
+      "frames": [
+        59,
+        60,
+        74,
+        89,
+        90,
+        91,
+        105,
+        149
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/caption-glow.scene.json",
+      "scene_sha256": "b26c15a68de2781039375b96c1a876fa8772022d3b1842e3f326b94767c849ab",
+      "golden_dir": "examples/handoff-visual/goldens/presets/caption-glow",
+      "frames": [
+        14,
+        15,
+        29,
+        30,
+        44,
+        45,
+        59,
+        60
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/caption-highlight.scene.json",
+      "scene_sha256": "eb46e83f76b6358218bef040e5390c0cb7d0c0d1b19f6ec0e46f9ddd0e9e0fd8",
+      "golden_dir": "examples/handoff-visual/goldens/presets/caption-highlight",
+      "frames": [
+        14,
+        15,
+        29,
+        30,
+        44,
+        45,
+        59,
+        60
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/caption-outline.scene.json",
+      "scene_sha256": "3f857fdef13363d23d7c561cec6ede67befd853cb717df1544d707d50ce3998b",
+      "golden_dir": "examples/handoff-visual/goldens/presets/caption-outline",
+      "frames": [
+        14,
+        15,
+        29,
+        30,
+        44,
+        45,
+        59,
+        60
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/caption-plain.scene.json",
+      "scene_sha256": "c60d899c0541e6790a6f676026e2d01688efc0f39ce458e01fef489d18c7000a",
+      "golden_dir": "examples/handoff-visual/goldens/presets/caption-plain",
+      "frames": [
+        14,
+        15,
+        29,
+        30,
+        44,
+        45,
+        59,
+        60
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/caption-shadow.scene.json",
+      "scene_sha256": "26f535d2abb919d28039ebb01500bc22b327dffffcd865e77bc7345c754d22fb",
+      "golden_dir": "examples/handoff-visual/goldens/presets/caption-shadow",
+      "frames": [
+        14,
+        15,
+        29,
+        30,
+        44,
+        45,
+        59,
+        60
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/generated/kinetic-ember/scene.json",
+      "scene_sha256": "18c2bc0320b0a6af98062a445bb0b80aa2437d77105a890a35c71c21988d7d9a",
+      "golden_dir": "examples/handoff-visual/goldens/templates/kinetic-ember",
+      "frames": [
+        0,
+        30,
+        69,
+        72,
+        74,
+        75,
+        82,
+        135
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/generated/kinetic-ink/scene.json",
+      "scene_sha256": "df2135cc77f5943a4c17541ecd4cab1fb102ba88caf46173f05dc06a1da86422",
+      "golden_dir": "examples/handoff-visual/goldens/templates/kinetic-ink",
+      "frames": [
+        0,
+        30,
+        69,
+        72,
+        74,
+        75,
+        82,
+        135
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/generated/kinetic-moss/scene.json",
+      "scene_sha256": "0a9e8a2e99d4a70cac4dc87906faec27cd923c38f1e4042554c13e601d347cbf",
+      "golden_dir": "examples/handoff-visual/goldens/templates/kinetic-moss",
+      "frames": [
+        0,
+        30,
+        69,
+        72,
+        74,
+        75,
+        82,
+        135
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/generated/kinetic-paper/scene.json",
+      "scene_sha256": "9958cea25c162ec3f61b55c7d4437fb71491213b435233aad5008a82486a5999",
+      "golden_dir": "examples/handoff-visual/goldens/templates/kinetic-paper",
+      "frames": [
+        0,
+        30,
+        69,
+        72,
+        74,
+        75,
+        82,
+        135
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/generated/kinetic-signal/scene.json",
+      "scene_sha256": "a521e7498d6c67b133d4c9fb68d0d11fe51e5871798e8f9dbe1490c65ff3257f",
+      "golden_dir": "examples/handoff-visual/goldens/templates/kinetic-signal",
+      "frames": [
+        0,
+        30,
+        69,
+        72,
+        74,
+        75,
+        82,
+        135
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/generated/list-ember/scene.json",
+      "scene_sha256": "c86cc379369143e3d3c5a18eea71f702364cb14b6409b215446226b6ed24dfa6",
+      "golden_dir": "examples/handoff-visual/goldens/templates/list-ember",
+      "frames": [
+        0,
+        12,
+        65,
+        119
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/generated/list-ink/scene.json",
+      "scene_sha256": "832643d59668cc73068bf3ab01480b4a8685e7c50e07cccb3c65c9f129f15a53",
+      "golden_dir": "examples/handoff-visual/goldens/templates/list-ink",
+      "frames": [
+        0,
+        12,
+        65,
+        119
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/generated/list-moss/scene.json",
+      "scene_sha256": "378fc7761426363be8f1823d0b3ba6736fac1475b1e17527ee5ddd63e2a47943",
+      "golden_dir": "examples/handoff-visual/goldens/templates/list-moss",
+      "frames": [
+        0,
+        12,
+        65,
+        119
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/generated/list-paper/scene.json",
+      "scene_sha256": "72bfbed74f801ad831164ce702b1dbcf9c3f7c75526b20cf57aa5e9f14080f24",
+      "golden_dir": "examples/handoff-visual/goldens/templates/list-paper",
+      "frames": [
+        0,
+        12,
+        65,
+        119
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/generated/list-signal/scene.json",
+      "scene_sha256": "4feca78108d085e51b25681f92fae6e55f92e50a01d9fe859141deae5228b528",
+      "golden_dir": "examples/handoff-visual/goldens/templates/list-signal",
+      "frames": [
+        0,
+        12,
+        65,
+        119
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/generated/lower-third-ember/scene.json",
+      "scene_sha256": "a0a97f64cde71b10a321215158b17a9d7a12571a6d1e6f04076e2a4d96249327",
+      "golden_dir": "examples/handoff-visual/goldens/templates/lower-third-ember",
+      "frames": [
+        0,
+        12,
+        65,
+        119
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/generated/lower-third-ink/scene.json",
+      "scene_sha256": "e3a3f3636d8dcc82355c03fb044d79c549934bc8f63020ff18b5d3a5475fd027",
+      "golden_dir": "examples/handoff-visual/goldens/templates/lower-third-ink",
+      "frames": [
+        0,
+        12,
+        65,
+        119
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/generated/lower-third-moss/scene.json",
+      "scene_sha256": "d92cd55cc98f7d59ddad5cfdbdf9f61e735d68b6f82be7ad87adec0eed6763bf",
+      "golden_dir": "examples/handoff-visual/goldens/templates/lower-third-moss",
+      "frames": [
+        0,
+        12,
+        65,
+        119
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/generated/lower-third-paper/scene.json",
+      "scene_sha256": "5f6734da93bc33235ec291ddc0045fe14443741a60b2aebd8019bc9e6bb1afe1",
+      "golden_dir": "examples/handoff-visual/goldens/templates/lower-third-paper",
+      "frames": [
+        0,
+        12,
+        65,
+        119
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/generated/lower-third-signal/scene.json",
+      "scene_sha256": "a67c1872993970ef42f28ae6d6b2d97cbbc939148cb1b30299fe23641aa54495",
+      "golden_dir": "examples/handoff-visual/goldens/templates/lower-third-signal",
+      "frames": [
+        0,
+        12,
+        65,
+        119
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/generated/product-ember/scene.json",
+      "scene_sha256": "efcfff95753a6763387f88f6cb0995c32c3bdcaa7c890c97732f72eca5598725",
+      "golden_dir": "examples/handoff-visual/goldens/templates/product-ember",
+      "frames": [
+        0,
+        30,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        122
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/generated/product-ink/scene.json",
+      "scene_sha256": "ed5f9288cf3f50421d45fbd271d372723602e7cad26ead5639fd723f283f5efd",
+      "golden_dir": "examples/handoff-visual/goldens/templates/product-ink",
+      "frames": [
+        0,
+        30,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        122
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/generated/product-moss/scene.json",
+      "scene_sha256": "7f6c2e33f91ed39b282954b4e2e5dcacef4007a78f4067c10572a7f15f2273f4",
+      "golden_dir": "examples/handoff-visual/goldens/templates/product-moss",
+      "frames": [
+        0,
+        30,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        122
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/generated/product-paper/scene.json",
+      "scene_sha256": "ad02e6476cb7c93fcc092d2c764c178ede76d4915ebb3bd028d3c4a4abc312c8",
+      "golden_dir": "examples/handoff-visual/goldens/templates/product-paper",
+      "frames": [
+        0,
+        30,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        122
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/generated/product-signal/scene.json",
+      "scene_sha256": "a03039f4d605d8ff5201156484913a98ec0c53839fd401035c27191951e6a09d",
+      "golden_dir": "examples/handoff-visual/goldens/templates/product-signal",
+      "frames": [
+        0,
+        30,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        122
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/generated/statement-ember/scene.json",
+      "scene_sha256": "5d8e9fd2ac6787a2b6a69fd27dce8ca78425cba130070135f0b82ce1edaa2838",
+      "golden_dir": "examples/handoff-visual/goldens/templates/statement-ember",
+      "frames": [
+        0,
+        12,
+        45,
+        89
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/generated/statement-ink/scene.json",
+      "scene_sha256": "59eca95d28c91e5523aa64715e907becf4df1ee05458fff1510d3ed3de60a1d4",
+      "golden_dir": "examples/handoff-visual/goldens/templates/statement-ink",
+      "frames": [
+        0,
+        12,
+        45,
+        89
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/generated/statement-moss/scene.json",
+      "scene_sha256": "675c8b2cd65119df748f9f51411a80386d371e1a94aff594275f503758c5bb4e",
+      "golden_dir": "examples/handoff-visual/goldens/templates/statement-moss",
+      "frames": [
+        0,
+        12,
+        45,
+        89
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/generated/statement-paper/scene.json",
+      "scene_sha256": "d184ad79151c328048b6acab6c30156753b9f5e62238e7559f80d5461057d684",
+      "golden_dir": "examples/handoff-visual/goldens/templates/statement-paper",
+      "frames": [
+        0,
+        12,
+        45,
+        89
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/generated/statement-signal/scene.json",
+      "scene_sha256": "126cebb313144958595c2b674ec60c9a0b6b66776e4365a257e9d37fd4265f11",
+      "golden_dir": "examples/handoff-visual/goldens/templates/statement-signal",
+      "frames": [
+        0,
+        12,
+        45,
+        89
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/generated/title-ember/scene.json",
+      "scene_sha256": "3afde1268d85e6c844a66f1d00db2f041a1f61a2cd24f29834152d07ce9ef6d1",
+      "golden_dir": "examples/handoff-visual/goldens/templates/title-ember",
+      "frames": [
+        0,
+        12,
+        45,
+        89
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/generated/title-ink/scene.json",
+      "scene_sha256": "d11d1624bbba973e3508ac8962c7ec58998e947f1a3f9dd732d2c383fba62e3b",
+      "golden_dir": "examples/handoff-visual/goldens/templates/title-ink",
+      "frames": [
+        0,
+        12,
+        45,
+        89
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/generated/title-moss/scene.json",
+      "scene_sha256": "2fcdff9d3414e179deadf7d3e5a514dcd8608b7e1e29cf849df1f3afeccb95b0",
+      "golden_dir": "examples/handoff-visual/goldens/templates/title-moss",
+      "frames": [
+        0,
+        12,
+        45,
+        89
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/generated/title-paper/scene.json",
+      "scene_sha256": "cca31acae2086a6ca9a0cc2e7decf12e9bcd1e47ddb5079c36f7eab8031bf3cd",
+      "golden_dir": "examples/handoff-visual/goldens/templates/title-paper",
+      "frames": [
+        0,
+        12,
+        45,
+        89
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/generated/title-signal/scene.json",
+      "scene_sha256": "8d1f40383d7adb1a499cbfcdb6300edef6b5d2b1776fb1e5b246f0cf892b1502",
+      "golden_dir": "examples/handoff-visual/goldens/templates/title-signal",
+      "frames": [
+        0,
+        12,
+        45,
+        89
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/recanvas-contain.scene.json",
+      "scene_sha256": "f5792c29ad92ec870da7ee9731a9d8bf6d22db44ad76395dd43922a98e28f382",
+      "golden_dir": "examples/handoff-visual/goldens/presets/recanvas-contain",
+      "frames": [
+        0,
+        29,
+        59,
+        89
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/recanvas-cover.scene.json",
+      "scene_sha256": "d1eb5f240c2ddcb2b1a789843523950a686d93e1889f66b9d7c346040c1e96c0",
+      "golden_dir": "examples/handoff-visual/goldens/presets/recanvas-cover",
+      "frames": [
+        0,
+        29,
+        59,
+        89
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/presets/recanvas-source.json",
+      "scene_sha256": "2d1799339c4ed77f346ec6814fac853d49a01c354e61d883e4a6c9b0eb2466e7",
+      "golden_dir": "examples/handoff-visual/goldens/presets/recanvas-source",
+      "frames": [
+        0,
+        29,
+        59,
+        89
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/anchor/quarter-turns.scene.json",
+      "scene_sha256": "30bf1f39e91bb9c836280ed0e0277230385d570a9e3b3f63c9faf2ee5d4c61f4",
+      "golden_dir": "examples/handoff-visual/goldens/anchor/quarter-turns",
+      "frames": [
+        0,
+        15,
+        30,
+        45
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/motion/anchor-title.scene.json",
+      "scene_sha256": "2c3fcd9cbacac3b03bc0b3cf36738ba82fe6435e63a0b29c7b04ac7ceddd6dda",
+      "golden_dir": "examples/handoff-visual/goldens/anchor/title",
+      "frames": [
+        5,
+        12,
+        26,
+        53
+      ]
+    },
+    {
+      "scene": "examples/handoff-visual/motion/measured-stack.scene.json",
+      "scene_sha256": "fd5180b584645585f477dfcdf3e5743dff756bc980fa747a8e14b43cf7ebfc58",
+      "golden_dir": "examples/handoff-visual/goldens/layout/measured-stack",
+      "frames": [
+        0,
+        15,
+        30,
+        45
+      ]
+    }
+  ],
+  "scope": "Technically inspected sampled renderer frames; not GPU parity, decoded video, temporal smoothness or user visual approval."
+}

@@ -1,0 +1,89 @@
+{
+  "format_version": 1,
+  "name": "Text reveal onset and fade",
+  "width": 1920,
+  "height": 1080,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "background": "#101521",
+  "theme": {
+    "text": "#f7fafc",
+    "accent": "#f7cc67",
+    "muted": "#b6c6d7"
+  },
+  "font": {
+    "path": "assets/NotoSans-Regular.ttf",
+    "family": "Noto Sans"
+  },
+  "scenes": [
+    {
+      "id": "reveal-scene",
+      "duration_frames": 90,
+      "elements": [
+        {
+          "id": "reveal-heading",
+          "kind": "text",
+          "text": "CLUSTER REVEAL / START FRAME 10",
+          "x": 130,
+          "y": 100,
+          "size": 50,
+          "max_width": 1300,
+          "color": "text"
+        },
+        {
+          "id": "type-label",
+          "kind": "text",
+          "text": "TYPEWRITER",
+          "x": 130,
+          "y": 250,
+          "size": 38,
+          "max_width": 1300,
+          "color": "muted"
+        },
+        {
+          "id": "type-value",
+          "kind": "text",
+          "text": "ABCD",
+          "x": 135,
+          "y": 310,
+          "size": 150,
+          "max_width": 1300,
+          "color": "accent",
+          "reveal": {
+            "kind": "typewriter",
+            "start_frame": 10,
+            "stagger_frames": 5
+          }
+        },
+        {
+          "id": "fade-label",
+          "kind": "text",
+          "text": "FADE",
+          "x": 130,
+          "y": 610,
+          "size": 38,
+          "max_width": 1300,
+          "color": "muted"
+        },
+        {
+          "id": "fade-value",
+          "kind": "text",
+          "text": "WXYZ",
+          "x": 135,
+          "y": 670,
+          "size": 150,
+          "max_width": 1300,
+          "color": "#82caba",
+          "reveal": {
+            "kind": "fade",
+            "start_frame": 10,
+            "stagger_frames": 5,
+            "duration_frames": 8
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+--- research/evidence/media-crates/muxide-0.5.0/src/fragmented.rs	2006-07-24 04:21:28
++++ vendor/muxide/src/fragmented.rs	2026-10-30 02:39:45
+@@ -282,6 +282,8 @@
+     audio_track: TrackSamples,
+     sequence_number: u32,
+     init_segment: Option<Vec<u8>>,
++    // RVE: explicit CFR ticks keep singleton fragments correct at every frame rate.
++    cfr_sample_duration: Option<std::num::NonZeroU32>,
+ }
+ 
+ impl FragmentedMuxer {
+@@ -301,6 +303,7 @@
+             audio_track: TrackSamples::new(),
+             sequence_number: 1,
+             init_segment: None,
++            cfr_sample_duration: None,
+         })
+     }
+ 
+@@ -333,6 +336,7 @@
+             audio_track: TrackSamples::new(),
+             sequence_number: 1,
+             init_segment: None,
++            cfr_sample_duration: None,
+         })
+     }
+ 
+@@ -370,6 +374,7 @@
+             audio_track: TrackSamples::new(),
+             sequence_number: 1,
+             init_segment: None,
++            cfr_sample_duration: None,
+         })
+     }
+ 
+@@ -437,6 +442,12 @@
+             is_sync: true,
+         };
+         self.audio_track.push(sample)
++    }
++
++    /// Set the nonzero video sample duration in media ticks for constant-rate input.
++    pub fn set_cfr_sample_duration(&mut self, duration: std::num::NonZeroU32) {
++        // Existing callers retain the upstream 30 FPS fallback unless they opt in.
++        self.cfr_sample_duration = Some(duration);
+     }
+ 
+     /// Flush all queued samples as a media segment (moof + mdat).
+@@ -446,7 +457,10 @@
+             return None;
+         }
+ 
+-        let video_fallback = (self.config.timescale / 30).max(1);
++        let video_fallback = self
++            .cfr_sample_duration
++            .map(std::num::NonZeroU32::get)
++            .unwrap_or_else(|| (self.config.timescale / 30).max(1));
+         let audio_fallback = match self.audio.as_ref() {
+             Some(audio) => {
+                 let packet = self
+@@ -1518,6 +1532,22 @@
+ mod tests {
+     use super::*;
+     use crate::api::AacProfile;
++
++    #[test]
++    fn explicit_cfr_duration_preserves_fractional_singleton_fragments() {
++        // A singleton at 60000/1001 FPS must last 1001 ticks, including at EOF.
++        let config = FragmentConfig::new(64, 64, 60_000);
++        let mut muxer = FragmentedMuxer::new(config).unwrap();
++        muxer.set_cfr_sample_duration(std::num::NonZeroU32::new(1001).unwrap());
++        for index in 0..3 {
++            muxer.write_video(index * 1001, index * 1001, &[1, 2, 3], true).unwrap();
++            let segment = muxer.flush_segment().unwrap();
++            let trun = find_box_offset(&segment, b"trun").unwrap();
++            assert_eq!(read_u32_be(&segment, trun + 20), 1001);
++            let tfdt = find_box_offset(&segment, b"tfdt").unwrap();
++            assert_eq!(read_u64_be(&segment, tfdt + 12), index * 1001);
++        }
++    }
+ 
+     fn find_box_offset(data: &[u8], typ: &[u8; 4]) -> Option<usize> {
+         data.windows(4)

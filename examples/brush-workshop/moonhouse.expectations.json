@@ -1,0 +1,148 @@
+{
+  "analytic_material_oracle": {
+    "assumption": "Hypothetical unit filtered tip coverage and unit grain factor. These are scalar source-over expectations, not predictions for a sampled rendered pixel.",
+    "derivation": "a_n=1-(1-0.48)^n; ordered premultiplied deposition. Grain and filtered tip coverage reduce each actual dab's alpha.",
+    "one_dab_alpha": 0.48,
+    "paint_flags": {
+      "cpu_prerendered_brush_texture": false,
+      "external_nib_asset": false,
+      "ordered_linear_rgb": true,
+      "source_over_each_dab": true,
+      "static_spatial_grain": true
+    },
+    "three_equal_dabs_alpha": 0.8593919999999999,
+    "two_equal_dabs_alpha": 0.7296
+  },
+  "audio": false,
+  "authorship": "Original nursery instruments, paths, wording, palette, poses and timing. No PDoom/p5 code, reference assets or music.",
+  "brush_policy": {
+    "grain_amount": 0.48,
+    "grain_cell_local_units": 2.6,
+    "hardness": 0.38,
+    "jitter_width_fraction": 0.025,
+    "opacity_per_dab": 0.48,
+    "pigment_rgb_range": [
+      0.78,
+      1
+    ],
+    "spacing_local_units": 12,
+    "tip_aspect": 1.1,
+    "width_policy": "normal-axis diameter in local units"
+  },
+  "brush_stroke_count": 9,
+  "evidence_scope": "Functional native-canvas corpus. Root canvas dimensions are not a full-resolution brush-style throughput benchmark. Selected states are expectations; generation, rendering, decode, metrics, full storyboard AI inspection and human review require separately recorded evidence.",
+  "font_sha256": "b85c38ecea8a7cfb39c24e395a4007474fa5a4fc864f6ee33309eb4948d232d5",
+  "fps": [
+    30,
+    1
+  ],
+  "frames": 300,
+  "native_art_canvas": [
+    480,
+    480
+  ],
+  "overlap_expectation": "Each leaf returns across its initial anchor and the stem. Width24–30 / spacing12 plus opacity0.48 intentionally accumulates alpha inside one BrushStroke; the three tinted strokes also overlap.",
+  "plant_count": 3,
+  "recommended_frames": [
+    0,
+    60,
+    150,
+    299
+  ],
+  "reveal_endpoints": "At frame 0 each stroke has exact [0,0] and deposits no dabs; after each end frame it has exact [0,1].",
+  "reveal_windows": [
+    [
+      3,
+      38
+    ],
+    [
+      44,
+      93
+    ],
+    [
+      100,
+      157
+    ]
+  ],
+  "schema_version": 35,
+  "seek_expectation": "Each repeated frame in the same backend/settings must reproduce its own bytes; this metadata contains no observed hash or measured result.",
+  "selected_frame_states": [
+    {
+      "chapter": 0,
+      "frame": 0,
+      "reveal_end": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source_boil_phase": 0
+    },
+    {
+      "chapter": 0,
+      "frame": 60,
+      "reveal_end": [
+        1.0,
+        0.32653061224489793,
+        0.0
+      ],
+      "source_boil_phase": 24
+    },
+    {
+      "chapter": 0,
+      "frame": 150,
+      "reveal_end": [
+        1.0,
+        1.0,
+        0.8771929824561403
+      ],
+      "source_boil_phase": 60
+    },
+    {
+      "chapter": 1,
+      "frame": 299,
+      "reveal_end": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_boil_phase": 119
+    }
+  ],
+  "shuffled_seek_order": [
+    150,
+    0,
+    299,
+    60,
+    150,
+    1,
+    0,
+    295,
+    296,
+    295
+  ],
+  "size": [
+    720,
+    960
+  ],
+  "source_boil": {
+    "amplitude": [
+      0.35,
+      0.35
+    ],
+    "control_slots_per_stroke": 7,
+    "drawing_rate_hz": [
+      12,
+      1
+    ],
+    "empty_identity_pair": [
+      0,
+      1
+    ],
+    "held_integer_frame_pair": [
+      295,
+      296
+    ],
+    "held_pair_phase": 118,
+    "held_pair_scope": "Equal full frames are expected at 295/296: full reveals, settled pose, awake expression, held chapter and identical 12Hz boil phase118."
+  }
+}

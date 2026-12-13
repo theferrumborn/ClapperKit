@@ -1,0 +1,1201 @@
+{
+  "schema_version": 35,
+  "name": "Small waterworks — Suyun izi",
+  "width": 720,
+  "height": 960,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "duration_frames": 300,
+  "seed": 140079,
+  "background": [
+    0.055,
+    0.1,
+    0.14,
+    1.0
+  ],
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "layers": [
+    {
+      "id": "top-rule",
+      "content": {
+        "type": "rect",
+        "width": 592.0,
+        "height": 2.0,
+        "radius": 0.0
+      },
+      "color": [
+        0.91,
+        0.95,
+        0.86,
+        1.0
+      ],
+      "transform": {
+        "x": 64.0,
+        "y": 49.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "edition",
+      "content": {
+        "type": "text",
+        "text": "SMALL WATERWORKS / 014",
+        "font": "sans",
+        "size": 16.0,
+        "max_width": 592.0
+      },
+      "color": [
+        0.57,
+        0.73,
+        0.72,
+        1.0
+      ],
+      "transform": {
+        "x": 64.0,
+        "y": 68.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "title",
+      "content": {
+        "type": "text",
+        "text": "Suyun izi.",
+        "font": "sans",
+        "size": 47.0,
+        "max_width": 592.0
+      },
+      "color": [
+        0.91,
+        0.95,
+        0.86,
+        1.0
+      ],
+      "transform": {
+        "x": 64.0,
+        "y": 112.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "subtitle",
+      "content": {
+        "type": "text",
+        "text": "A night shift for two different gates.",
+        "font": "sans",
+        "size": 20.0,
+        "max_width": 592.0
+      },
+      "color": [
+        0.57,
+        0.73,
+        0.72,
+        1.0
+      ],
+      "transform": {
+        "x": 64.0,
+        "y": 187.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "waterworks-card",
+      "content": {
+        "type": "rect",
+        "width": 528.0,
+        "height": 616.0,
+        "radius": 24.0
+      },
+      "color": [
+        0.09,
+        0.16,
+        0.2,
+        1.0
+      ],
+      "transform": {
+        "x": 96.0,
+        "y": 240.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "waterworks-instance",
+      "content": {
+        "type": "composition",
+        "composition": "waterworks"
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 96.0,
+        "y": 240.0,
+        "scale_x": 1.1,
+        "scale_y": 1.1,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "footer",
+      "content": {
+        "type": "text",
+        "text": "TEN SECONDS / ONE WORD / TWO DIFFERENT GATES",
+        "font": "sans",
+        "size": 14.0,
+        "max_width": 592.0
+      },
+      "color": [
+        0.57,
+        0.73,
+        0.72,
+        1.0
+      ],
+      "transform": {
+        "x": 64.0,
+        "y": 925.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "chapter-0",
+      "content": {
+        "type": "text",
+        "text": "01 / FOLLOW THE CURRENT",
+        "font": "sans",
+        "size": 24.0,
+        "max_width": 592.0
+      },
+      "color": [
+        0.91,
+        0.95,
+        0.86,
+        1.0
+      ],
+      "transform": {
+        "x": 64.0,
+        "y": 881.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": 196
+    },
+    {
+      "id": "chapter-1",
+      "content": {
+        "type": "text",
+        "text": "02 / LET THE WORD RETURN",
+        "font": "sans",
+        "size": 24.0,
+        "max_width": 592.0
+      },
+      "color": [
+        0.91,
+        0.95,
+        0.86,
+        1.0
+      ],
+      "transform": {
+        "x": 64.0,
+        "y": 881.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 196,
+      "end_frame": 300
+    }
+  ],
+  "compositions": [
+    {
+      "id": "waterworks",
+      "width": 480,
+      "height": 560,
+      "duration_frames": 300,
+      "seed": 140079,
+      "background": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layers": [
+        {
+          "id": "cell-join",
+          "content": {
+            "type": "rect",
+            "width": 440.0,
+            "height": 230.0,
+            "radius": 14.0
+          },
+          "color": [
+            0.12,
+            0.21,
+            0.25,
+            1.0
+          ],
+          "transform": {
+            "x": 20.0,
+            "y": 20.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "mode-join",
+          "content": {
+            "type": "text",
+            "text": "01 / NIGHT JOIN / UNION",
+            "font": "sans",
+            "size": 14.0,
+            "max_width": 404.0
+          },
+          "color": [
+            0.91,
+            0.95,
+            0.86,
+            1.0
+          ],
+          "transform": {
+            "x": 38.0,
+            "y": 32.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "params-join",
+          "content": {
+            "type": "text",
+            "text": "3 droplets / k 10 / h 0.75 / A8 >= 144",
+            "font": "sans",
+            "size": 11.0,
+            "max_width": 404.0
+          },
+          "color": [
+            0.57,
+            0.73,
+            0.72,
+            1.0
+          ],
+          "transform": {
+            "x": 38.0,
+            "y": 54.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "field-join",
+          "content": {
+            "type": "glyph_field",
+            "field": {
+              "glyph": {
+                "text": "SU\nİZİ",
+                "font": "sans",
+                "size": 54.0,
+                "max_width": 350.0,
+                "alpha_threshold": 144,
+                "texel_size": 0.75,
+                "distance_range": 30.0
+              },
+              "blobs": [
+                {
+                  "center": [
+                    300.0,
+                    35.0
+                  ],
+                  "radius": 23.0,
+                  "animations": [
+                    {
+                      "property": "x",
+                      "keyframes": [
+                        {
+                          "frame": 0,
+                          "value": 300.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 10,
+                          "value": 300.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 70,
+                          "value": 74.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 144,
+                          "value": 52.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 220,
+                          "value": 105.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 278,
+                          "value": 300.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "property": "y",
+                      "keyframes": [
+                        {
+                          "frame": 0,
+                          "value": 35.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 10,
+                          "value": 35.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 70,
+                          "value": 36.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 144,
+                          "value": 40.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 220,
+                          "value": 36.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 278,
+                          "value": 35.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "property": "radius",
+                      "keyframes": [
+                        {
+                          "frame": 0,
+                          "value": 23.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 10,
+                          "value": 23.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 70,
+                          "value": 26.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 144,
+                          "value": 28.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 220,
+                          "value": 20.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 278,
+                          "value": 23.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "center": [
+                    275.0,
+                    98.0
+                  ],
+                  "radius": 18.0,
+                  "animations": [
+                    {
+                      "property": "x",
+                      "keyframes": [
+                        {
+                          "frame": 0,
+                          "value": 275.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 10,
+                          "value": 275.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 70,
+                          "value": 110.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 144,
+                          "value": 45.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 220,
+                          "value": 145.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 278,
+                          "value": 275.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "property": "y",
+                      "keyframes": [
+                        {
+                          "frame": 0,
+                          "value": 98.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 10,
+                          "value": 98.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 70,
+                          "value": 96.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 144,
+                          "value": 96.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 220,
+                          "value": 98.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 278,
+                          "value": 98.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "property": "radius",
+                      "keyframes": [
+                        {
+                          "frame": 0,
+                          "value": 18.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 10,
+                          "value": 18.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 70,
+                          "value": 19.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 144,
+                          "value": 22.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 220,
+                          "value": 18.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 278,
+                          "value": 18.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "center": [
+                    352.0,
+                    66.0
+                  ],
+                  "radius": 15.0,
+                  "animations": [
+                    {
+                      "property": "x",
+                      "keyframes": [
+                        {
+                          "frame": 0,
+                          "value": 352.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 10,
+                          "value": 352.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 70,
+                          "value": 156.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 144,
+                          "value": 78.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 220,
+                          "value": 205.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 278,
+                          "value": 352.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "property": "y",
+                      "keyframes": [
+                        {
+                          "frame": 0,
+                          "value": 66.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 10,
+                          "value": 66.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 70,
+                          "value": 72.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 144,
+                          "value": 72.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 220,
+                          "value": 70.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 278,
+                          "value": 66.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "property": "radius",
+                      "keyframes": [
+                        {
+                          "frame": 0,
+                          "value": 15.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 10,
+                          "value": 15.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 70,
+                          "value": 16.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 144,
+                          "value": 17.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 220,
+                          "value": 15.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 278,
+                          "value": 15.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "operation": "union",
+              "smoothness": 10.0,
+              "soft_edge": 3.0
+            }
+          },
+          "color": [
+            0.17,
+            0.78,
+            0.72,
+            1.0
+          ],
+          "transform": {
+            "x": 54.0,
+            "y": 82.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "caption-join",
+          "content": {
+            "type": "text",
+            "text": "Two lines share one sampled glyph field.",
+            "font": "sans",
+            "size": 11.0,
+            "max_width": 404.0
+          },
+          "color": [
+            0.57,
+            0.73,
+            0.72,
+            1.0
+          ],
+          "transform": {
+            "x": 38.0,
+            "y": 228.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "cell-cut",
+          "content": {
+            "type": "rect",
+            "width": 440.0,
+            "height": 230.0,
+            "radius": 14.0
+          },
+          "color": [
+            0.12,
+            0.21,
+            0.25,
+            1.0
+          ],
+          "transform": {
+            "x": 20.0,
+            "y": 300.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "mode-cut",
+          "content": {
+            "type": "text",
+            "text": "02 / NIGHT CUT / INTERSECTION",
+            "font": "sans",
+            "size": 14.0,
+            "max_width": 404.0
+          },
+          "color": [
+            0.91,
+            0.95,
+            0.86,
+            1.0
+          ],
+          "transform": {
+            "x": 38.0,
+            "y": 312.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "params-cut",
+          "content": {
+            "type": "text",
+            "text": "1 droplets / k 10 / h 0.75 / A8 >= 144",
+            "font": "sans",
+            "size": 11.0,
+            "max_width": 404.0
+          },
+          "color": [
+            0.57,
+            0.73,
+            0.72,
+            1.0
+          ],
+          "transform": {
+            "x": 38.0,
+            "y": 334.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "field-cut",
+          "content": {
+            "type": "glyph_field",
+            "field": {
+              "glyph": {
+                "text": "SU\nİZİ",
+                "font": "sans",
+                "size": 54.0,
+                "max_width": 350.0,
+                "alpha_threshold": 144,
+                "texel_size": 0.75,
+                "distance_range": 30.0
+              },
+              "blobs": [
+                {
+                  "center": [
+                    -85.0,
+                    68.0
+                  ],
+                  "radius": 64.0,
+                  "animations": [
+                    {
+                      "property": "x",
+                      "keyframes": [
+                        {
+                          "frame": 0,
+                          "value": -85.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 10,
+                          "value": -85.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 70,
+                          "value": 20.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 144,
+                          "value": 60.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 220,
+                          "value": 105.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 278,
+                          "value": 300.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "property": "y",
+                      "keyframes": [
+                        {
+                          "frame": 0,
+                          "value": 68.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 10,
+                          "value": 68.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 70,
+                          "value": 40.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 144,
+                          "value": 68.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 220,
+                          "value": 94.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 278,
+                          "value": 65.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "property": "radius",
+                      "keyframes": [
+                        {
+                          "frame": 0,
+                          "value": 64.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 10,
+                          "value": 64.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 70,
+                          "value": 48.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 144,
+                          "value": 54.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 220,
+                          "value": 42.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        },
+                        {
+                          "frame": 278,
+                          "value": 45.0,
+                          "easing": {
+                            "type": "linear"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "operation": "intersection",
+              "smoothness": 10.0,
+              "soft_edge": 3.0
+            }
+          },
+          "color": [
+            0.98,
+            0.74,
+            0.27,
+            1.0
+          ],
+          "transform": {
+            "x": 54.0,
+            "y": 362.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "caption-cut",
+          "content": {
+            "type": "text",
+            "text": "A traveling window cuts the actual word.",
+            "font": "sans",
+            "size": 11.0,
+            "max_width": 404.0
+          },
+          "color": [
+            0.57,
+            0.73,
+            0.72,
+            1.0
+          ],
+          "transform": {
+            "x": 38.0,
+            "y": 508.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "field-order",
+          "content": {
+            "type": "text",
+            "text": "BLOBS JOIN FIRST / WORD COMBINES ONCE",
+            "font": "sans",
+            "size": 11.0,
+            "max_width": 432.0
+          },
+          "color": [
+            0.57,
+            0.73,
+            0.72,
+            1.0
+          ],
+          "transform": {
+            "x": 24.0,
+            "y": 540.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        }
+      ]
+    }
+  ]
+}

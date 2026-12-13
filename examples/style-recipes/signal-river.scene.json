@@ -1,0 +1,792 @@
+{
+  "schema_version": 10,
+  "name": "River sensor workshop",
+  "width": 720,
+  "height": 480,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "duration_frames": 180,
+  "seed": 6107,
+  "background": [
+    0.96,
+    0.93,
+    0.86,
+    1.0
+  ],
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "layers": [
+    {
+      "id": "r.river.eyebrow",
+      "content": {
+        "type": "text",
+        "text": "OPEN SIGNAL / WORKSHOP 02",
+        "font": "sans",
+        "size": 14.399999999999999,
+        "max_width": 403.20000000000005
+      },
+      "color": [
+        0.94,
+        0.31,
+        0.17,
+        1.0
+      ],
+      "transform": {
+        "x": 46.800000000000004,
+        "y": 48.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.river.headline",
+      "content": {
+        "type": "composition",
+        "composition": "c.r.river.headline"
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": -28.8,
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.2,
+                "y1": 0.8,
+                "x2": 0.2,
+                "y2": 1.0
+              }
+            },
+            {
+              "frame": 24,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        },
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 24,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.river.signal",
+      "content": {
+        "type": "composition",
+        "composition": "c.r.river.signal"
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "scale_x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.85,
+              "easing": {
+                "type": "spring",
+                "mass": 1.0,
+                "stiffness": 100.0,
+                "damping": 15.0,
+                "initial_velocity": 0.0
+              }
+            },
+            {
+              "frame": 24,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 108,
+              "value": 1.035,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 150,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        },
+        {
+          "property": "scale_y",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.85,
+              "easing": {
+                "type": "spring",
+                "mass": 1.0,
+                "stiffness": 100.0,
+                "damping": 15.0,
+                "initial_velocity": 0.0
+              }
+            },
+            {
+              "frame": 24,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 108,
+              "value": 1.035,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 150,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.river.chart-rule",
+      "content": {
+        "type": "rect",
+        "width": 352.8,
+        "height": 1.0,
+        "radius": 0.0
+      },
+      "color": [
+        0.33,
+        0.4,
+        0.43,
+        1.0
+      ],
+      "transform": {
+        "x": 46.800000000000004,
+        "y": 403.2,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 0.5
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.river.measurement",
+      "content": {
+        "type": "composition",
+        "composition": "c.r.river.measurement"
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 48,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 72,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        },
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": -21.599999999999998,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 48,
+              "value": -21.599999999999998,
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.2,
+                "y1": 0.8,
+                "x2": 0.2,
+                "y2": 1.0
+              }
+            },
+            {
+              "frame": 72,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.river.footer",
+      "content": {
+        "type": "text",
+        "text": "ORIGINAL STUDY  /  FOUR FICTIONAL SENSORS  /  30 FPS",
+        "font": "sans",
+        "size": 13.44,
+        "max_width": 633.6
+      },
+      "color": [
+        0.33,
+        0.4,
+        0.43,
+        1.0
+      ],
+      "transform": {
+        "x": 46.800000000000004,
+        "y": 441.6,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 72,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 108,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    }
+  ],
+  "compositions": [
+    {
+      "id": "c.r.river.headline",
+      "width": 720,
+      "height": 480,
+      "duration_frames": 180,
+      "seed": 5979595594472407812,
+      "background": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layers": [
+        {
+          "id": "r.river.headline.title",
+          "content": {
+            "type": "text",
+            "text": "LISTEN TO\nTHE RIVER.",
+            "font": "sans",
+            "size": 49.44,
+            "max_width": 417.59999999999997
+          },
+          "color": [
+            0.08,
+            0.16,
+            0.23,
+            1.0
+          ],
+          "transform": {
+            "x": 43.199999999999996,
+            "y": 91.2,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "r.river.headline.subtitle",
+          "content": {
+            "type": "text",
+            "text": "A second content pack, a different set of measures.",
+            "font": "sans",
+            "size": 17.759999999999998,
+            "max_width": 403.20000000000005
+          },
+          "color": [
+            0.33,
+            0.4,
+            0.43,
+            1.0
+          ],
+          "transform": {
+            "x": 46.800000000000004,
+            "y": 220.8,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        }
+      ]
+    },
+    {
+      "id": "c.r.river.signal",
+      "width": 720,
+      "height": 480,
+      "duration_frames": 180,
+      "seed": 3988111234295149304,
+      "background": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layers": [
+        {
+          "id": "r.river.signal.outer",
+          "content": {
+            "type": "circle",
+            "radius": 57.599999999999994
+          },
+          "color": [
+            0.08,
+            0.16,
+            0.23,
+            1.0
+          ],
+          "transform": {
+            "x": 576.0,
+            "y": 144.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "r.river.signal.middle",
+          "content": {
+            "type": "circle",
+            "radius": 36.96
+          },
+          "color": [
+            0.94,
+            0.31,
+            0.17,
+            1.0
+          ],
+          "transform": {
+            "x": 576.0,
+            "y": 144.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "r.river.signal.core",
+          "content": {
+            "type": "circle",
+            "radius": 18.24
+          },
+          "color": [
+            0.96,
+            0.93,
+            0.86,
+            1.0
+          ],
+          "transform": {
+            "x": 576.0,
+            "y": 144.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "r.river.signal.link",
+          "content": {
+            "type": "rect",
+            "width": 93.60000000000001,
+            "height": 8.639999999999999,
+            "radius": 2.0
+          },
+          "color": [
+            0.94,
+            0.31,
+            0.17,
+            1.0
+          ],
+          "transform": {
+            "x": 525.6,
+            "y": 223.20000000000002,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        }
+      ]
+    },
+    {
+      "id": "c.r.river.measurement",
+      "width": 720,
+      "height": 480,
+      "duration_frames": 180,
+      "seed": 17958780721742839551,
+      "background": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layers": [
+        {
+          "id": "r.river.measurement.metrics.flow",
+          "content": {
+            "type": "rect",
+            "width": 69.84,
+            "height": 57.599999999999994,
+            "radius": 0.0
+          },
+          "color": [
+            0.94,
+            0.31,
+            0.17,
+            1.0
+          ],
+          "transform": {
+            "x": 64.08,
+            "y": 340.79999999999995,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "r.river.measurement.metrics.clarity",
+          "content": {
+            "type": "rect",
+            "width": 69.84,
+            "height": 93.60000000000001,
+            "radius": 0.0
+          },
+          "color": [
+            0.94,
+            0.31,
+            0.17,
+            1.0
+          ],
+          "transform": {
+            "x": 146.88,
+            "y": 304.79999999999995,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "r.river.measurement.metrics.charge",
+          "content": {
+            "type": "rect",
+            "width": 69.84,
+            "height": 110.4,
+            "radius": 0.0
+          },
+          "color": [
+            0.94,
+            0.31,
+            0.17,
+            1.0
+          ],
+          "transform": {
+            "x": 229.67999999999998,
+            "y": 288.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "r.river.measurement.metrics.uptime",
+          "content": {
+            "type": "rect",
+            "width": 69.84,
+            "height": 79.2,
+            "radius": 0.0
+          },
+          "color": [
+            0.94,
+            0.31,
+            0.17,
+            1.0
+          ],
+          "transform": {
+            "x": 312.48,
+            "y": 319.2,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "r.river.measurement.metric-legend.flow.label",
+          "content": {
+            "type": "text",
+            "text": "FLOW / 48",
+            "font": "sans",
+            "size": 16.32,
+            "max_width": 244.8
+          },
+          "color": [
+            0.08,
+            0.16,
+            0.23,
+            1.0
+          ],
+          "transform": {
+            "x": 439.2,
+            "y": 288.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "r.river.measurement.metric-legend.clarity.label",
+          "content": {
+            "type": "text",
+            "text": "CLARITY / 78",
+            "font": "sans",
+            "size": 16.32,
+            "max_width": 244.8
+          },
+          "color": [
+            0.08,
+            0.16,
+            0.23,
+            1.0
+          ],
+          "transform": {
+            "x": 439.2,
+            "y": 316.8,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "r.river.measurement.metric-legend.charge.label",
+          "content": {
+            "type": "text",
+            "text": "CHARGE / 92",
+            "font": "sans",
+            "size": 16.32,
+            "max_width": 244.8
+          },
+          "color": [
+            0.08,
+            0.16,
+            0.23,
+            1.0
+          ],
+          "transform": {
+            "x": 439.2,
+            "y": 345.6,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "r.river.measurement.metric-legend.uptime.label",
+          "content": {
+            "type": "text",
+            "text": "UPTIME / 66",
+            "font": "sans",
+            "size": 16.32,
+            "max_width": 244.8
+          },
+          "color": [
+            0.08,
+            0.16,
+            0.23,
+            1.0
+          ],
+          "transform": {
+            "x": 439.2,
+            "y": 374.4,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        }
+      ]
+    }
+  ]
+}

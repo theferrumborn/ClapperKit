@@ -1,0 +1,143 @@
+{
+  "components": [
+    {
+      "id": "human-3q-starter",
+      "width": 560,
+      "height": 720,
+      "duration_frames": 300,
+      "rig": {
+        "bones": [
+          { "id": "root", "rest": { "x": 280, "y": 520 } },
+          { "id": "torso", "parent": "root", "rest": { "x": 0, "y": -60 } },
+          { "id": "head", "parent": "torso", "rest": { "x": 4, "y": -155 } },
+          { "id": "gaze", "parent": "head", "rest": { "x": 6, "y": 0 } },
+          { "id": "arm-l", "parent": "torso", "rest": { "x": -78, "y": -74 } },
+          { "id": "forearm-l", "parent": "arm-l", "rest": { "x": -6, "y": 92 } },
+          { "id": "arm-r", "parent": "torso", "rest": { "x": 76, "y": -74 } },
+          { "id": "forearm-r", "parent": "arm-r", "rest": { "x": 6, "y": 92 } }
+        ],
+        "poses": [
+          { "id": "idle", "bones": [] },
+          {
+            "id": "look_right",
+            "bones": [
+              { "bone": "head", "delta": { "rotation_degrees": 6 } },
+              { "bone": "gaze", "delta": { "x": 7, "y": 2 } }
+            ]
+          },
+          {
+            "id": "reach_prop",
+            "bones": [
+              { "bone": "torso", "delta": { "x": 12, "rotation_degrees": 7 } },
+              { "bone": "gaze", "delta": { "x": 8, "y": 6 } }
+            ],
+            "ik_targets": [
+              {
+                "upper": "arm-r",
+                "lower": "forearm-r",
+                "effector_offset": [0, 90],
+                "target": [485, 410],
+                "bend": "ccw"
+              }
+            ]
+          }
+        ],
+        "expressions": [
+          {
+            "id": "neutral",
+            "parts": [
+              { "layer": "h-blink-cover", "delta": { "opacity": 0 } },
+              { "layer": "h-blink-arc", "delta": { "opacity": 0 } },
+              { "layer": "h-m-neutral", "delta": {} },
+              { "layer": "h-m-a", "delta": { "opacity": 0 } },
+              { "layer": "h-m-o", "delta": { "opacity": 0 } },
+              { "layer": "h-m-smile", "delta": { "opacity": 0 } }
+            ]
+          },
+          {
+            "id": "talk",
+            "parts": [
+              { "layer": "h-blink-cover", "delta": { "opacity": 0 } },
+              { "layer": "h-blink-arc", "delta": { "opacity": 0 } },
+              { "layer": "h-m-neutral", "delta": { "opacity": 0 } },
+              { "layer": "h-m-a", "delta": {} },
+              { "layer": "h-m-o", "delta": { "opacity": 0 } },
+              { "layer": "h-m-smile", "delta": { "opacity": 0 } }
+            ]
+          },
+          {
+            "id": "surprised",
+            "parts": [
+              { "layer": "h-blink-cover", "delta": { "opacity": 0 } },
+              { "layer": "h-blink-arc", "delta": { "opacity": 0 } },
+              { "layer": "h-brow-l", "delta": { "y": -10, "rotation_degrees": -10 } },
+              { "layer": "h-brow-r", "delta": { "y": -10, "rotation_degrees": 10 } },
+              { "layer": "h-m-neutral", "delta": { "opacity": 0 } },
+              { "layer": "h-m-a", "delta": { "opacity": 0 } },
+              { "layer": "h-m-o", "delta": {} },
+              { "layer": "h-m-smile", "delta": { "opacity": 0 } }
+            ]
+          },
+          {
+            "id": "happy",
+            "parts": [
+              { "layer": "h-blink-cover", "delta": { "opacity": 0 } },
+              { "layer": "h-blink-arc", "delta": { "opacity": 0 } },
+              { "layer": "h-m-neutral", "delta": { "opacity": 0 } },
+              { "layer": "h-m-a", "delta": { "opacity": 0 } },
+              { "layer": "h-m-o", "delta": { "opacity": 0 } },
+              { "layer": "h-m-smile", "delta": {} }
+            ]
+          },
+          {
+            "id": "blink",
+            "parts": [
+              { "layer": "h-blink-cover", "delta": {} },
+              { "layer": "h-blink-arc", "delta": {} },
+              { "layer": "h-m-neutral", "delta": { "opacity": 0 } },
+              { "layer": "h-m-a", "delta": { "opacity": 0 } },
+              { "layer": "h-m-o", "delta": { "opacity": 0 } },
+              { "layer": "h-m-smile", "delta": {} }
+            ]
+          }
+        ],
+        "playback": {
+          "poses": [{ "frame": 0, "value": "idle" }],
+          "expressions": [{ "frame": 0, "value": "happy", "easing": { "type": "step" } }]
+        }
+      },
+      "elements": [
+        { "id": "h-arm-l", "kind": "ellipse", "x": 0, "y": 44, "rx": 22, "ry": 54, "color": "#d98b26", "outline": { "color": "#261812", "width": 7 }, "rig_attachment": { "bone": "arm-l" } },
+        { "id": "h-forearm-l", "kind": "ellipse", "x": 0, "y": 42, "rx": 18, "ry": 48, "color": "#e59a32", "outline": { "color": "#261812", "width": 7 }, "rig_attachment": { "bone": "forearm-l" } },
+        { "id": "h-hand-l", "kind": "circle", "x": 0, "y": 90, "radius": 18, "color": "#f6c49e", "rig_attachment": { "bone": "forearm-l" } },
+        { "id": "h-torso", "kind": "ellipse", "x": 0, "y": 32, "rx": 86, "ry": 132, "color": "#e59a32", "outline": { "color": "#261812", "width": 8 }, "rig_attachment": { "bone": "torso" } },
+        { "id": "h-torso-shade", "kind": "ellipse", "x": -34, "y": 44, "rx": 42, "ry": 110, "color": "#c97f1f", "opacity": 0.45, "rig_attachment": { "bone": "torso" } },
+        { "id": "h-neck", "kind": "rect", "x": -20, "y": 44, "width": 40, "height": 52, "radius": 10, "color": "#e5ad86", "rig_attachment": { "bone": "head" } },
+        { "id": "h-ear-l", "kind": "ellipse", "x": -72, "y": -14, "rx": 15, "ry": 20, "color": "#efb78e", "outline": { "color": "#261812", "width": 6 }, "rig_attachment": { "bone": "head" } },
+        { "id": "h-head", "kind": "ellipse", "x": 0, "y": -32, "rx": 74, "ry": 86, "color": "#f6c49e", "outline": { "color": "#261812", "width": 8 }, "rig_attachment": { "bone": "head" } },
+        { "id": "h-jaw-shade", "kind": "ellipse", "x": -36, "y": -20, "rx": 34, "ry": 68, "color": "#e2a77e", "opacity": 0.35, "rig_attachment": { "bone": "head" } },
+        { "id": "h-blush-l", "kind": "ellipse", "x": -32, "y": 4, "rx": 15, "ry": 8, "color": "#ee8372", "opacity": 0.42, "rig_attachment": { "bone": "head" } },
+        { "id": "h-blush-r", "kind": "ellipse", "x": 46, "y": 4, "rx": 12, "ry": 8, "color": "#ee8372", "opacity": 0.42, "rig_attachment": { "bone": "head" } },
+        { "id": "h-eye-l", "kind": "ellipse", "x": -18, "y": -24, "rx": 18, "ry": 22, "color": "#ffffff", "outline": { "color": "#261812", "width": 5 }, "rig_attachment": { "bone": "head" } },
+        { "id": "h-eye-r", "kind": "ellipse", "x": 34, "y": -24, "rx": 14, "ry": 21, "color": "#ffffff", "outline": { "color": "#261812", "width": 5 }, "rig_attachment": { "bone": "head" } },
+        { "id": "h-pupil-l", "kind": "circle", "x": -22, "y": -22, "radius": 9.5, "color": "#261812", "rig_attachment": { "bone": "gaze" } },
+        { "id": "h-pupil-r", "kind": "circle", "x": 30, "y": -22, "radius": 8.0, "color": "#261812", "rig_attachment": { "bone": "gaze" } },
+        { "id": "h-catch-l", "kind": "circle", "x": -18, "y": -27, "radius": 3.8, "color": "#ffffff", "rig_attachment": { "bone": "gaze" } },
+        { "id": "h-catch-r", "kind": "circle", "x": 33, "y": -27, "radius": 3.2, "color": "#ffffff", "rig_attachment": { "bone": "gaze" } },
+        { "id": "h-blink-cover", "kind": "ellipse", "x": 8, "y": -24, "rx": 52, "ry": 25, "color": "#f6c49e", "rig_attachment": { "bone": "head" } },
+        { "id": "h-blink-arc", "kind": "vector", "x": 0, "y": 0, "color": "#261812", "shape": { "source": { "type": "inline", "path": { "commands": [{ "type": "move", "to": [-34, -22] }, { "type": "cubic", "control1": [-26, -34], "control2": [-10, -34], "to": [-2, -22] }, { "type": "move", "to": [20, -22] }, { "type": "cubic", "control1": [26, -34], "control2": [40, -34], "to": [48, -22] }], "fill_rule": "non_zero" } }, "fill": false, "stroke": { "width": 6, "line_cap": "round", "line_join": "round" } }, "rig_attachment": { "bone": "head" } },
+        { "id": "h-brow-l", "kind": "vector", "x": 0, "y": 0, "color": "#32221a", "shape": { "source": { "type": "inline", "path": { "commands": [{ "type": "move", "to": [-36, -54] }, { "type": "cubic", "control1": [-26, -62], "control2": [-10, -62], "to": [-2, -54] }], "fill_rule": "non_zero" } }, "fill": false, "stroke": { "width": 7, "line_cap": "round", "line_join": "round" } }, "rig_attachment": { "bone": "head" } },
+        { "id": "h-brow-r", "kind": "vector", "x": 0, "y": 0, "color": "#32221a", "shape": { "source": { "type": "inline", "path": { "commands": [{ "type": "move", "to": [18, -54] }, { "type": "cubic", "control1": [26, -62], "control2": [40, -62], "to": [48, -54] }], "fill_rule": "non_zero" } }, "fill": false, "stroke": { "width": 7, "line_cap": "round", "line_join": "round" } }, "rig_attachment": { "bone": "head" } },
+        { "id": "h-nose", "kind": "vector", "x": 0, "y": 0, "color": "#9c6244", "shape": { "source": { "type": "inline", "path": { "commands": [{ "type": "move", "to": [12, -10] }, { "type": "cubic", "control1": [24, 0], "control2": [22, 10], "to": [10, 12] }], "fill_rule": "non_zero" } }, "fill": false, "stroke": { "width": 5, "line_cap": "round", "line_join": "round" } }, "rig_attachment": { "bone": "head" } },
+        { "id": "h-m-neutral", "kind": "vector", "x": 0, "y": 0, "color": "#261812", "shape": { "source": { "type": "inline", "path": { "commands": [{ "type": "move", "to": [-4, 28] }, { "type": "cubic", "control1": [6, 32], "control2": [18, 32], "to": [26, 27] }], "fill_rule": "non_zero" } }, "fill": false, "stroke": { "width": 5.5, "line_cap": "round", "line_join": "round" } }, "rig_attachment": { "bone": "head" } },
+        { "id": "h-m-smile", "kind": "vector", "x": 0, "y": 0, "color": "#261812", "shape": { "source": { "type": "inline", "path": { "commands": [{ "type": "move", "to": [-10, 22] }, { "type": "cubic", "control1": [2, 42], "control2": [24, 42], "to": [34, 22] }], "fill_rule": "non_zero" } }, "fill": false, "stroke": { "width": 6, "line_cap": "round", "line_join": "round" } }, "rig_attachment": { "bone": "head" } },
+        { "id": "h-m-a", "kind": "ellipse", "x": 12, "y": 30, "rx": 16, "ry": 13, "color": "#8e3535", "outline": { "color": "#261812", "width": 4 }, "rig_attachment": { "bone": "head" } },
+        { "id": "h-m-o", "kind": "ellipse", "x": 12, "y": 32, "rx": 12, "ry": 16, "color": "#8e3535", "outline": { "color": "#261812", "width": 4 }, "rig_attachment": { "bone": "head" } },
+        { "id": "h-hair-top", "kind": "vector", "x": 0, "y": 0, "color": "#32221a", "outline": { "color": "#261812", "width": 7 }, "shape": { "source": { "type": "inline", "path": { "commands": [{ "type": "move", "to": [-82, -38] }, { "type": "cubic", "control1": [-88, -110], "control2": [-42, -138], "to": [10, -134] }, { "type": "cubic", "control1": [56, -130], "control2": [86, -96], "to": [74, -48] }, { "type": "cubic", "control1": [56, -74], "control2": [26, -82], "to": [0, -70] }, { "type": "cubic", "control1": [-32, -84], "control2": [-62, -68], "to": [-82, -38] }, { "type": "close" }], "fill_rule": "non_zero" } }, "fill": true }, "rig_attachment": { "bone": "head" } },
+        { "id": "h-arm-r", "kind": "ellipse", "x": 0, "y": 44, "rx": 22, "ry": 54, "color": "#e59a32", "outline": { "color": "#261812", "width": 7 }, "rig_attachment": { "bone": "arm-r" } },
+        { "id": "h-forearm-r", "kind": "ellipse", "x": 0, "y": 42, "rx": 18, "ry": 48, "color": "#f0aa43", "outline": { "color": "#261812", "width": 7 }, "rig_attachment": { "bone": "forearm-r" } },
+        { "id": "h-hand-r", "kind": "circle", "x": 0, "y": 90, "radius": 18, "color": "#f6c49e", "rig_attachment": { "bone": "forearm-r" } }
+      ]
+    }
+  ]
+}

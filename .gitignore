@@ -1,0 +1,15 @@
+/target/
+/.target/
+/artifacts/
+/.tmp/*
+!/.tmp/.gitkeep
+/dist/
+/.agents/
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+*.rvepack
+**/.rve/
+*.log

@@ -1,0 +1,14 @@
+{
+  "takes": [
+    {
+      "source": "a.pcm",
+      "alignment": "ece.remotion.json",
+      "format": "remotion"
+    },
+    {
+      "source": "b.pcm",
+      "alignment": "duru.scribe.json",
+      "format": "scribe"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": 2,
+  "name": "Original multilingual composition",
+  "width": 480, "height": 270,
+  "fps": { "numerator": 60, "denominator": 1 },
+  "duration_frames": 12, "seed": 42,
+  "background": [0.025, 0.04, 0.08, 1.0],
+  "fonts": [
+    { "id": "latin", "path": "assets/fonts/NotoSans-Regular.ttf", "family": "Noto Sans" },
+    { "id": "arabic", "path": "assets/fonts/NotoNaskhArabic-Regular.ttf", "family": "Noto Naskh Arabic" },
+    { "id": "hebrew", "path": "assets/fonts/NotoSansHebrew-Regular.ttf", "family": "Noto Sans Hebrew" }
+  ],
+  "assets": [
+    { "id": "emblem", "path": "crates/render/tests/fixtures/emblem.svg", "kind": "svg" },
+    { "id": "tile", "path": "crates/render/tests/fixtures/alpha-tile.png", "kind": "png" }
+  ],
+  "layers": [
+    {
+      "id": "gradient-panel",
+      "content": { "type": "rect", "width": 456.0, "height": 246.0, "radius": 14.0 },
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transform": { "x": 12.0, "y": 12.0 },
+      "gradient": { "type": "linear", "start": [0.0, 0.0], "end": [456.0, 246.0], "stops": [
+        { "offset": 0.0, "color": [0.2, 0.35, 0.5, 0.1] },
+        { "offset": 1.0, "color": [0.05, 0.15, 0.4, 0.35] }
+      ] },
+      "effects": [ { "type": "blur", "sigma": 0.5 } ]
+    },
+    {
+      "id": "header",
+      "content": { "type": "text", "text": "Türkçe  •  العربية  •  עברית", "font": "latin", "size": 21.0, "max_width": 390.0 },
+      "color": [0.25, 0.9, 0.75, 1.0],
+      "transform": { "x": 24.0, "y": 28.0 }
+    },
+    {
+      "id": "arabic-line",
+      "content": { "type": "text", "text": "السَّلَامُ عَلَيْكُمْ", "font": "arabic", "size": 29.0, "max_width": 420.0 },
+      "color": [0.95, 0.97, 1.0, 1.0],
+      "transform": { "x": 24.0, "y": 70.0 }
+    },
+    {
+      "id": "hebrew-line",
+      "content": { "type": "text", "text": "שָׁלוֹם עוֹלָם", "font": "hebrew", "size": 28.0, "max_width": 420.0 },
+      "color": [1.0, 0.72, 0.4, 1.0],
+      "transform": { "x": 24.0, "y": 118.0 }
+    },
+    {
+      "id": "mixed-line",
+      "content": { "type": "text", "text": "Rust 2026 — مرحبًا — שלום", "font": "latin", "size": 21.0, "max_width": 420.0 },
+      "color": [0.9, 0.93, 1.0, 1.0],
+      "transform": { "x": 24.0, "y": 166.0 }
+    },
+    {
+      "id": "combining-line",
+      "content": { "type": "text", "text": "İstanbul: Işık, ığüşöç.\nö  ffi  لا  שָׁ", "font": "latin", "size": 18.0, "max_width": 360.0 },
+      "color": [0.7, 0.8, 0.9, 1.0],
+      "transform": { "x": 24.0, "y": 207.0 }
+    },
+    {
+      "id": "svg-marker",
+      "content": { "type": "svg", "asset": "emblem", "width": 40.0, "height": 40.0 },
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transform": { "x": 418.0, "y": 18.0 },
+      "effects": [ { "type": "glow", "sigma": 2.0, "color": [0.1, 0.8, 1.0, 0.8], "intensity": 0.8 } ],
+      "mask": { "content": { "type": "circle", "radius": 22.0 }, "transform": { "x": 438.0, "y": 38.0 }, "invert": false }
+    },
+    {
+      "id": "png-marker",
+      "content": { "type": "image", "asset": "tile", "width": 30.0, "height": 30.0 },
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transform": { "x": 424.0, "y": 218.0, "opacity": 0.6 },
+      "gradient": { "type": "linear", "start": [0.0, 0.0], "end": [30.0, 0.0], "stops": [
+        { "offset": 0.0, "color": [1.0, 1.0, 1.0, 1.0] },
+        { "offset": 1.0, "color": [1.0, 1.0, 1.0, 0.0] }
+      ] }
+    }
+  ]
+}

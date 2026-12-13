@@ -1,0 +1,99 @@
+{
+  "background": "#111111",
+  "font": {
+    "family": "Noto Sans",
+    "path": "assets/NotoSans-Regular.ttf"
+  },
+  "format_version": 1,
+  "fps": {
+    "denominator": 1,
+    "numerator": 30
+  },
+  "height": 360,
+  "name": "product template",
+  "scenes": [
+    {
+      "duration_frames": 75,
+      "elements": [
+        {
+          "color": "text",
+          "enter": {
+            "duration_frames": 18,
+            "kind": "slide_up"
+          },
+          "id": "product-title",
+          "kind": "text",
+          "max_width": 550.0,
+          "size": 68.0,
+          "text": "PURE RUST",
+          "x": 48.0,
+          "y": 96.0
+        },
+        {
+          "color": "muted",
+          "enter": {
+            "delay_frames": 6,
+            "duration_frames": 15,
+            "kind": "fade"
+          },
+          "id": "product-subtitle",
+          "kind": "text",
+          "max_width": 550.0,
+          "size": 18.0,
+          "text": "MOTION GRAPHICS",
+          "x": 50.0,
+          "y": 180.0
+        },
+        {
+          "animate": [
+            {
+              "easing": "ease_in_out",
+              "end_frame": 62,
+              "from": 50.0,
+              "property": "x",
+              "start_frame": 12,
+              "to": 310.0
+            }
+          ],
+          "color": "accent",
+          "height": 5.0,
+          "id": "product-rule",
+          "kind": "rect",
+          "radius": 2.5,
+          "width": 120.0,
+          "x": 50.0,
+          "y": 222.0
+        }
+      ],
+      "id": "product"
+    },
+    {
+      "duration_frames": 60,
+      "elements": [
+        {
+          "color": "accent",
+          "enter": {
+            "delay_frames": 4,
+            "duration_frames": 16,
+            "kind": "scale_in"
+          },
+          "id": "product-native",
+          "kind": "text",
+          "max_width": 550.0,
+          "size": 72.0,
+          "text": "NATIVE.",
+          "x": 48.0,
+          "y": 158.0
+        }
+      ],
+      "id": "product-outro",
+      "transition_frames": 12
+    }
+  ],
+  "theme": {
+    "accent": "#f5e663",
+    "muted": "#8c8c8c",
+    "text": "#ffffff"
+  },
+  "width": 640
+}

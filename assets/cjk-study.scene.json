@@ -1,0 +1,26 @@
+{
+  "schema_version": 35,
+  "name": "Original multilingual CJK typography study",
+  "width": 640,
+  "height": 360,
+  "fps": {"numerator": 30, "denominator": 1},
+  "duration_frames": 300,
+  "background": [0.025, 0.055, 0.085, 1.0],
+  "fonts": [
+    {"id": "latin", "path": "fonts/NotoSans-Regular.ttf", "family": "Noto Sans"},
+    {"id": "cjk", "path": "fonts/NotoSansCJKsc-Regular.otf", "family": "Noto Sans CJK SC"}
+  ],
+  "layers": [
+    {"id": "heading", "content": {"type": "text", "text": "LANGUAGE / 文字", "font": "latin", "size": 30, "max_width": 550},
+     "color": [0.35, 0.9, 0.78, 1], "transform": {"x": 40, "y": 38}},
+    {"id": "chinese", "content": {"type": "text", "text": "你好，世界", "font": "latin", "size": 37, "max_width": 550},
+     "color": [0.95, 0.97, 0.97, 1], "transform": {"x": 40, "y": 105},
+     "animations": [{"property": "opacity", "keyframes": [{"frame": 0, "value": 0}, {"frame": 30, "value": 1}]}]},
+    {"id": "japanese", "content": {"type": "text", "text": "こんにちは、世界", "font": "latin", "size": 37, "max_width": 550},
+     "color": [0.95, 0.97, 0.97, 1], "transform": {"x": 40, "y": 175},
+     "animations": [{"property": "opacity", "keyframes": [{"frame": 15, "value": 0}, {"frame": 45, "value": 1}]}]},
+    {"id": "korean", "content": {"type": "text", "text": "안녕하세요, 세계", "font": "latin", "size": 37, "max_width": 550},
+     "color": [0.95, 0.97, 0.97, 1], "transform": {"x": 40, "y": 245},
+     "animations": [{"property": "opacity", "keyframes": [{"frame": 30, "value": 0}, {"frame": 60, "value": 1}]}]}
+  ]
+}

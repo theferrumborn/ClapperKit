@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "layer_id": "r.violet.native-grid",
+  "half_columns": 12,
+  "rows": 32,
+  "spacing": 1.0,
+  "line_width": 0.045,
+  "color": [
+    0.87,
+    0.12,
+    0.62,
+    1.0
+  ],
+  "camera_start": [
+    0.0,
+    1.3,
+    0.0
+  ],
+  "camera_end": [
+    0.6,
+    1.3,
+    -1.0
+  ],
+  "fov_degrees": 60.0,
+  "grid_travel": 2.0,
+  "insert_index": 8
+}

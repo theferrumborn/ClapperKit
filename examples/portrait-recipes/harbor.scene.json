@@ -1,0 +1,475 @@
+{
+  "schema_version": 35,
+  "name": "Harbor field notes",
+  "width": 360,
+  "height": 640,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "duration_frames": 300,
+  "seed": 4301,
+  "background": [
+    0.035,
+    0.06,
+    0.09,
+    1.0
+  ],
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "layers": [
+    {
+      "id": "r.harbor.eyebrow",
+      "content": {
+        "type": "text",
+        "text": "FIELD NOTES / 01",
+        "font": "sans",
+        "size": 12.6,
+        "max_width": 295.2
+      },
+      "color": [
+        0.3,
+        0.85,
+        0.72,
+        1.0
+      ],
+      "transform": {
+        "x": 28.8,
+        "y": 57.599999999999994,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.harbor.headline",
+      "content": {
+        "type": "composition",
+        "composition": "c.r.harbor.headline"
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 30,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.harbor.cards.wind.panel",
+      "content": {
+        "type": "rect",
+        "width": 302.4,
+        "height": 67.2,
+        "radius": 9.0
+      },
+      "color": [
+        0.11,
+        0.17,
+        0.2,
+        1.0
+      ],
+      "transform": {
+        "x": 28.8,
+        "y": 294.40000000000003,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 75,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.harbor.cards.wind.label",
+      "content": {
+        "type": "text",
+        "text": "01  WIND / LOW",
+        "font": "sans",
+        "size": 16.92,
+        "max_width": 244.8
+      },
+      "color": [
+        0.94,
+        0.97,
+        0.96,
+        1.0
+      ],
+      "transform": {
+        "x": 46.8,
+        "y": 310.4,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 75,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.harbor.cards.tide.panel",
+      "content": {
+        "type": "rect",
+        "width": 302.4,
+        "height": 67.2,
+        "radius": 9.0
+      },
+      "color": [
+        0.11,
+        0.17,
+        0.2,
+        1.0
+      ],
+      "transform": {
+        "x": 28.8,
+        "y": 371.2,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 75,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.harbor.cards.tide.label",
+      "content": {
+        "type": "text",
+        "text": "02  TIDE / RISING",
+        "font": "sans",
+        "size": 16.92,
+        "max_width": 244.8
+      },
+      "color": [
+        0.94,
+        0.97,
+        0.96,
+        1.0
+      ],
+      "transform": {
+        "x": 46.8,
+        "y": 387.2,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 75,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.harbor.cards.light.panel",
+      "content": {
+        "type": "rect",
+        "width": 302.4,
+        "height": 67.2,
+        "radius": 9.0
+      },
+      "color": [
+        0.11,
+        0.17,
+        0.2,
+        1.0
+      ],
+      "transform": {
+        "x": 28.8,
+        "y": 448.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 75,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.harbor.cards.light.label",
+      "content": {
+        "type": "text",
+        "text": "03  LIGHT / SOFT",
+        "font": "sans",
+        "size": 16.92,
+        "max_width": 244.8
+      },
+      "color": [
+        0.94,
+        0.97,
+        0.96,
+        1.0
+      ],
+      "transform": {
+        "x": 46.8,
+        "y": 464.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 75,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.harbor.footer",
+      "content": {
+        "type": "text",
+        "text": "ORIGINAL STUDY / 30 FPS",
+        "font": "sans",
+        "size": 10.44,
+        "max_width": 295.2
+      },
+      "color": [
+        0.64,
+        0.74,
+        0.74,
+        1.0
+      ],
+      "transform": {
+        "x": 28.8,
+        "y": 582.4,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    }
+  ],
+  "compositions": [
+    {
+      "id": "c.r.harbor.headline",
+      "width": 360,
+      "height": 640,
+      "duration_frames": 300,
+      "seed": 844622900303336611,
+      "background": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layers": [
+        {
+          "id": "r.harbor.headline.title",
+          "content": {
+            "type": "text",
+            "text": "A QUIETER\nHARBOR",
+            "font": "sans",
+            "size": 37.8,
+            "max_width": 302.4
+          },
+          "color": [
+            0.94,
+            0.97,
+            0.96,
+            1.0
+          ],
+          "transform": {
+            "x": 28.8,
+            "y": 102.4,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "r.harbor.headline.subtitle",
+          "content": {
+            "type": "text",
+            "text": "Three observations from a fictional shoreline.",
+            "font": "sans",
+            "size": 14.04,
+            "max_width": 295.2
+          },
+          "color": [
+            0.64,
+            0.74,
+            0.74,
+            1.0
+          ],
+          "transform": {
+            "x": 28.8,
+            "y": 204.8,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        }
+      ]
+    }
+  ]
+}

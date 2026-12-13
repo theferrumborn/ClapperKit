@@ -1,0 +1,47 @@
+{
+  "record_type": "observed_command_results_with_raw_logs",
+  "date": "2026-10-30",
+  "target": "aarch64-apple-darwin",
+  "upstream_archive_sha256": "cc1e951b9f5432ec1422f4dcfa5733fc501265902612edf5ef8bd8ecdd960930",
+  "checks": [
+    {
+      "configuration": "no-default-features; engine half policy",
+      "tests_passed": 5,
+      "exit_code": 0,
+      "raw_log": "validation-engine-policy-no-default.log"
+    },
+    {
+      "configuration": "no-default-features + fft_resampler; engine half policy",
+      "tests_passed": 5,
+      "exit_code": 0,
+      "raw_log": "validation-fft.log"
+    }
+  ],
+  "source_hashes": [
+    {
+      "path": "vendor/rubato/src/sinc_interpolator/sinc_interpolator_neon.rs",
+      "sha256": "9c9c26597e439cf810209b3c803d975537961e8766b143f6a02471247d5cb7c7"
+    },
+    {
+      "path": "vendor/rubato/src/sinc_interpolator/mod.rs",
+      "sha256": "7aa1d9fdbdd62b200de51cc5bed3ffaa4c5f3968b6f9a8cfcb3961e356026dd0"
+    },
+    {
+      "path": "vendor/rubato/Cargo.toml",
+      "sha256": "10185b576ed8c999d2095329c33cc2e8c8aa250c0e320b8726238045a6e1a37f"
+    },
+    {
+      "path": "vendor/rubato/rve-no-asm-prefetch.patch",
+      "sha256": "1424037d23d5a4ba68cc434200accaab85e0019b2cf655c3ad66516fcd2af112"
+    },
+    {
+      "path": "vendor/rubato/LICENSE-MIT",
+      "sha256": "36dbd32f27adb0d2477b3d3f6ecbde9ca9ad8d72e24766bebe3ea631d235a7ef"
+    },
+    {
+      "path": "vendor/rubato/LICENSE-APACHE",
+      "sha256": "db7332814a00615b025608278dc1cc53148209baaa4d71073e5f67cac82f979e"
+    }
+  ],
+  "limits": "Focused interpolation checks only; streaming/sync/performance require application evidence. zmij comment-only compiler barriers are classified as compiler-control Rust, not a native implementation exception or zero-asm-syntax proof."
+}

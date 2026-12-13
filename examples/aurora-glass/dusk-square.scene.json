@@ -1,0 +1,325 @@
+{
+  "schema_version": 35,
+  "name": "dusk-square original glass study",
+  "width": 480,
+  "height": 480,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "duration_frames": 300,
+  "seed": 17,
+  "background": [
+    0.06,
+    0.02,
+    0.08,
+    1.0
+  ],
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "layers": [
+    {
+      "id": "r.dusk-square.light-0",
+      "content": {
+        "type": "circle",
+        "radius": 163.20000000000002
+      },
+      "color": [
+        1.0,
+        0.24,
+        0.3,
+        0.7
+      ],
+      "transform": {
+        "x": 72.0,
+        "y": 144.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 72.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 179,
+              "value": 408.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 299,
+              "value": 72.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null,
+      "effects": [
+        {
+          "type": "blur",
+          "sigma": 16.0
+        }
+      ]
+    },
+    {
+      "id": "r.dusk-square.light-1",
+      "content": {
+        "type": "circle",
+        "radius": 163.20000000000002
+      },
+      "color": [
+        0.4,
+        0.2,
+        0.9,
+        0.8
+      ],
+      "transform": {
+        "x": 336.0,
+        "y": 312.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 336.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 179,
+              "value": 144.00000000000003,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 299,
+              "value": 336.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null,
+      "effects": [
+        {
+          "type": "blur",
+          "sigma": 16.0
+        }
+      ]
+    },
+    {
+      "id": "r.dusk-square.light-2",
+      "content": {
+        "type": "circle",
+        "radius": 163.20000000000002
+      },
+      "color": [
+        1.0,
+        0.65,
+        0.18,
+        0.65
+      ],
+      "transform": {
+        "x": 432.0,
+        "y": 48.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 432.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 179,
+              "value": 47.999999999999986,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 299,
+              "value": 432.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null,
+      "effects": [
+        {
+          "type": "blur",
+          "sigma": 16.0
+        }
+      ]
+    },
+    {
+      "id": "r.dusk-square.glass",
+      "content": {
+        "type": "rect",
+        "width": 364.8,
+        "height": 297.6,
+        "radius": 16.0
+      },
+      "color": [
+        0.06,
+        0.1,
+        0.16,
+        0.18
+      ],
+      "transform": {
+        "x": 57.599999999999994,
+        "y": 76.8,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null,
+      "backdrop": {
+        "sigma": 6.0,
+        "tint": [
+          0.8,
+          0.9,
+          1.0,
+          0.08
+        ],
+        "refraction": {
+          "amplitude_px": [
+            3.0,
+            2.0
+          ],
+          "cell_size_px": 36.0,
+          "seed": 6835182663767085066,
+          "hold_frames": 3,
+          "clock": "owner",
+          "edge": "clamp"
+        }
+      }
+    },
+    {
+      "id": "r.dusk-square.eyebrow",
+      "content": {
+        "type": "text",
+        "text": "LIGHT STUDY / 02",
+        "font": "sans",
+        "size": 19.2,
+        "max_width": 307.2
+      },
+      "color": [
+        0.96,
+        0.98,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 86.39999999999999,
+        "y": 129.60000000000002,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.dusk-square.title",
+      "content": {
+        "type": "text",
+        "text": "Dusk field",
+        "font": "sans",
+        "size": 31.200000000000003,
+        "max_width": 307.2
+      },
+      "color": [
+        0.96,
+        0.98,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 86.39999999999999,
+        "y": 182.4,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.dusk-square.detail",
+      "content": {
+        "type": "text",
+        "text": "Color crosses the glass.",
+        "font": "sans",
+        "size": 15.36,
+        "max_width": 307.2
+      },
+      "color": [
+        0.96,
+        0.98,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 86.39999999999999,
+        "y": 297.6,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "background": [
+    0.04313725605607033,
+    0.04313725605607033,
+    0.05882352963089943,
+    1.0
+  ],
+  "duration_frames": 90,
+  "fonts": [
+    {
+      "family": "Noto Sans",
+      "id": "motion-font",
+      "path": "assets/NotoSans-Regular.ttf"
+    }
+  ],
+  "fps": {
+    "denominator": 1,
+    "numerator": 30
+  },
+  "height": 360,
+  "layers": [
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.16,
+                "x2": 0.3,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 0,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.16,
+                "x2": 0.3,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 18,
+              "value": 1.0
+            }
+          ],
+          "property": "opacity"
+        },
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.16,
+                "x2": 0.3,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 0,
+              "value": 132.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.16,
+                "x2": 0.3,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 18,
+              "value": 96.0
+            }
+          ],
+          "property": "y"
+        }
+      ],
+      "color": [
+        0.9607843160629272,
+        0.9607843160629272,
+        0.9411764740943909,
+        1.0
+      ],
+      "content": {
+        "font": "motion-font",
+        "max_width": 550.0,
+        "size": 68.0,
+        "text": "PURE RUST",
+        "type": "text"
+      },
+      "end_frame": 90,
+      "id": "title-main",
+      "start_frame": 0,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 48.0,
+        "y": 96.0
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.16,
+                "x2": 0.3,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 6,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.16,
+                "x2": 0.3,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 21,
+              "value": 1.0
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "color": [
+        0.5411764979362488,
+        0.5607843399047852,
+        0.5960784554481506,
+        1.0
+      ],
+      "content": {
+        "font": "motion-font",
+        "max_width": 550.0,
+        "size": 18.0,
+        "text": "AGENT-NATIVE MOTION",
+        "type": "text"
+      },
+      "end_frame": 90,
+      "id": "title-sub",
+      "start_frame": 0,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 50.0,
+        "y": 180.0
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.42,
+                "x2": 0.58,
+                "y1": 0.0,
+                "y2": 1.0
+              },
+              "frame": 12,
+              "value": 50.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.42,
+                "x2": 0.58,
+                "y1": 0.0,
+                "y2": 1.0
+              },
+              "frame": 62,
+              "value": 330.0
+            }
+          ],
+          "property": "x"
+        }
+      ],
+      "color": [
+        1.0,
+        0.7176470756530762,
+        0.41960784792900085,
+        1.0
+      ],
+      "content": {
+        "height": 5.0,
+        "radius": 2.5,
+        "type": "rect",
+        "width": 160.0
+      },
+      "end_frame": 90,
+      "id": "title-rule",
+      "start_frame": 0,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 50.0,
+        "y": 222.0
+      }
+    }
+  ],
+  "name": "title template",
+  "schema_version": 35,
+  "width": 640
+}

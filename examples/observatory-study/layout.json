@@ -1,0 +1,938 @@
+{
+  "schema_version": 35,
+  "name": "The Observatory Wakes",
+  "width": 640,
+  "height": 360,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "duration_frames": 300,
+  "seed": 0,
+  "background": [
+    0.012,
+    0.018,
+    0.045,
+    1.0
+  ],
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "layers": [
+    {
+      "id": "observatory-planet",
+      "content": {
+        "type": "scene3d",
+        "scene": {
+          "width": 640,
+          "height": 360,
+          "clear_rgba": [
+            0.008,
+            0.013,
+            0.035,
+            0.0
+          ],
+          "samples": "fixed4",
+          "meshes": [
+            {
+              "id": "planet",
+              "source": {
+                "type": "uv_sphere",
+                "radius": 1.12,
+                "longitudes": 40,
+                "latitudes": 24
+              }
+            },
+            {
+              "id": "moon",
+              "source": {
+                "type": "uv_sphere",
+                "radius": 0.22,
+                "longitudes": 20,
+                "latitudes": 12
+              }
+            },
+            {
+              "id": "orbit",
+              "source": {
+                "type": "indexed"
+              }
+            }
+          ],
+          "materials": [
+            {
+              "id": "ocean",
+              "base_rgba": [
+                0.12,
+                0.32,
+                0.58,
+                1.0
+              ],
+              "alpha": {
+                "type": "opaque"
+              },
+              "diffuse": 0.92,
+              "specular_rgb": [
+                0.3,
+                0.42,
+                0.62
+              ],
+              "shininess": 64.0,
+              "cull": "back"
+            },
+            {
+              "id": "moonstone",
+              "base_rgba": [
+                0.7,
+                0.73,
+                0.82,
+                1.0
+              ],
+              "alpha": {
+                "type": "opaque"
+              },
+              "diffuse": 0.82,
+              "specular_rgb": [
+                0.24,
+                0.25,
+                0.3
+              ],
+              "shininess": 30.0,
+              "cull": "back"
+            },
+            {
+              "id": "orbitline",
+              "base_rgba": [
+                0.36,
+                0.79,
+                0.91,
+                1.0
+              ],
+              "alpha": {
+                "type": "opaque"
+              },
+              "diffuse": 0.9,
+              "specular_rgb": [
+                0.2,
+                0.42,
+                0.48
+              ],
+              "shininess": 24.0,
+              "cull": "none"
+            }
+          ],
+          "objects": [
+            {
+              "id": "planet",
+              "mesh": "planet",
+              "material": "ocean",
+              "transform": {
+                "translation": [
+                  0.05,
+                  -0.02,
+                  -5.0
+                ],
+                "rotation_xyzw": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ]
+              },
+              "animations": {
+                "translation": [],
+                "scale": [],
+                "rotation": [
+                  {
+                    "frame": 0,
+                    "value_xyzw": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      1.0
+                    ],
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 299,
+                    "value_xyzw": [
+                      0.0,
+                      0.7071067811865477,
+                      0.0,
+                      0.7071067811865477
+                    ],
+                    "easing": {
+                      "type": "linear"
+                    }
+                  }
+                ]
+              },
+              "casts_shadow": true,
+              "receives_shadow": true
+            },
+            {
+              "id": "orbit",
+              "mesh": "orbit",
+              "material": "orbitline",
+              "transform": {
+                "translation": [
+                  0.05,
+                  -0.02,
+                  -5.0
+                ],
+                "rotation_xyzw": [
+                  0.3090169943749474,
+                  0.0,
+                  0.0,
+                  0.9510565162951536
+                ],
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ]
+              },
+              "animations": {
+                "translation": [],
+                "scale": [],
+                "rotation": [
+                  {
+                    "frame": 0,
+                    "value_xyzw": [
+                      0.30901699437494745,
+                      0.0,
+                      0.0,
+                      0.9510565162951536
+                    ],
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 299,
+                    "value_xyzw": [
+                      0.2800645083286755,
+                      -0.1305962250110758,
+                      0.401933851733823,
+                      0.8619499266302463
+                    ],
+                    "easing": {
+                      "type": "linear"
+                    }
+                  }
+                ]
+              },
+              "casts_shadow": false,
+              "receives_shadow": true
+            },
+            {
+              "id": "moon",
+              "mesh": "moon",
+              "material": "moonstone",
+              "transform": {
+                "translation": [
+                  -1.8,
+                  0.15,
+                  -5.0
+                ],
+                "rotation_xyzw": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ]
+              },
+              "animations": {
+                "translation": [
+                  {
+                    "axis": "x",
+                    "keyframes": [
+                      {
+                        "frame": 0,
+                        "value": -1.8,
+                        "easing": {
+                          "type": "linear"
+                        }
+                      },
+                      {
+                        "frame": 150,
+                        "value": 1.9,
+                        "easing": {
+                          "type": "linear"
+                        }
+                      },
+                      {
+                        "frame": 299,
+                        "value": -1.8,
+                        "easing": {
+                          "type": "linear"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "axis": "y",
+                    "keyframes": [
+                      {
+                        "frame": 0,
+                        "value": 0.15,
+                        "easing": {
+                          "type": "linear"
+                        }
+                      },
+                      {
+                        "frame": 150,
+                        "value": 0.6,
+                        "easing": {
+                          "type": "linear"
+                        }
+                      },
+                      {
+                        "frame": 299,
+                        "value": 0.15,
+                        "easing": {
+                          "type": "linear"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "scale": [],
+                "rotation": []
+              },
+              "casts_shadow": false,
+              "receives_shadow": true
+            }
+          ],
+          "camera": {
+            "pose": {
+              "translation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation_xyzw": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "animations": {
+              "translation": [
+                {
+                  "axis": "z",
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 0.0,
+                      "easing": {
+                        "type": "linear"
+                      }
+                    },
+                    {
+                      "frame": 299,
+                      "value": 0.45,
+                      "easing": {
+                        "type": "linear"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "rotation": []
+            },
+            "projection": {
+              "type": "perspective",
+              "vertical_fov_degrees": 42.0
+            },
+            "near": 0.1,
+            "far": 24.0
+          },
+          "ambient_rgb": [
+            0.18,
+            0.2,
+            0.29
+          ],
+          "lights": [
+            {
+              "id": "key",
+              "rotation_xyzw": [
+                0.18056969321812005,
+                -0.3611393864362401,
+                0.06018989773937334,
+                0.9128801157138292
+              ],
+              "rotation_keys": [],
+              "linear_rgb": [
+                0.72,
+                0.84,
+                1.0
+              ],
+              "intensity": 1.2,
+              "intensity_keys": [],
+              "shadow": {
+                "type": "none"
+              }
+            }
+          ]
+        }
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "hud-top-rule",
+      "content": {
+        "type": "rect",
+        "width": 592.0,
+        "height": 1.2,
+        "radius": 0.0
+      },
+      "color": [
+        0.29,
+        0.68,
+        0.78,
+        0.75
+      ],
+      "transform": {
+        "x": 24.0,
+        "y": 47.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "hud-bottom-rule",
+      "content": {
+        "type": "rect",
+        "width": 592.0,
+        "height": 1.2,
+        "radius": 0.0
+      },
+      "color": [
+        0.29,
+        0.68,
+        0.78,
+        0.65
+      ],
+      "transform": {
+        "x": 24.0,
+        "y": 322.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "hud-left-tick",
+      "content": {
+        "type": "rect",
+        "width": 2.0,
+        "height": 31.0,
+        "radius": 0.0
+      },
+      "color": [
+        0.39,
+        0.89,
+        0.93,
+        1.0
+      ],
+      "transform": {
+        "x": 24.0,
+        "y": 47.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "hud-right-tick",
+      "content": {
+        "type": "rect",
+        "width": 2.0,
+        "height": 31.0,
+        "radius": 0.0
+      },
+      "color": [
+        0.39,
+        0.89,
+        0.93,
+        1.0
+      ],
+      "transform": {
+        "x": 614.0,
+        "y": 291.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "eyebrow",
+      "content": {
+        "type": "text",
+        "text": "ORBITAL OBSERVATORY     /     DEEP SKY 04",
+        "font": "sans",
+        "size": 11.0,
+        "max_width": 460.0
+      },
+      "color": [
+        0.48,
+        0.77,
+        0.84,
+        1.0
+      ],
+      "transform": {
+        "x": 38.0,
+        "y": 24.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "title",
+      "content": {
+        "type": "text",
+        "text": "THE OBSERVATORY WAKES",
+        "font": "sans",
+        "size": 25.0,
+        "max_width": 480.0
+      },
+      "color": [
+        0.88,
+        0.94,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 38.0,
+        "y": 268.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 150,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "subtitle",
+      "content": {
+        "type": "text",
+        "text": "KEPLER ARRAY     •     SYSTEMS NOMINAL",
+        "font": "sans",
+        "size": 10.0,
+        "max_width": 420.0
+      },
+      "color": [
+        0.51,
+        0.7,
+        0.78,
+        1.0
+      ],
+      "transform": {
+        "x": 40.0,
+        "y": 309.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 170,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "left-coordinates",
+      "content": {
+        "type": "text",
+        "text": "TARGET  /  K-04\nR.A.  04h 12m 08s\nDEC.  +18° 42′ 11″",
+        "font": "sans",
+        "size": 10.0,
+        "max_width": 175.0
+      },
+      "color": [
+        0.62,
+        0.77,
+        0.84,
+        1.0
+      ],
+      "transform": {
+        "x": 38.0,
+        "y": 78.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "right-status",
+      "content": {
+        "type": "text",
+        "text": "ORBIT LOCK\nSTABLE  99.7%\nRANGE  1.42 AU",
+        "font": "sans",
+        "size": 10.0,
+        "max_width": 145.0
+      },
+      "color": [
+        0.62,
+        0.77,
+        0.84,
+        1.0
+      ],
+      "transform": {
+        "x": 465.0,
+        "y": 60.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "frame-code",
+      "content": {
+        "type": "text",
+        "text": "FIG. 04   /   NIGHT WATCH",
+        "font": "sans",
+        "size": 9.0,
+        "max_width": 170.0
+      },
+      "color": [
+        0.42,
+        0.61,
+        0.7,
+        1.0
+      ],
+      "transform": {
+        "x": 451.0,
+        "y": 337.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "star-00",
+      "content": {
+        "type": "circle",
+        "radius": 1.0
+      },
+      "color": [
+        0.67,
+        0.84,
+        1.0,
+        0.56
+      ],
+      "transform": {
+        "x": 92.0,
+        "y": 118.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "star-01",
+      "content": {
+        "type": "circle",
+        "radius": 0.8
+      },
+      "color": [
+        0.67,
+        0.84,
+        1.0,
+        0.43
+      ],
+      "transform": {
+        "x": 151.0,
+        "y": 206.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "star-02",
+      "content": {
+        "type": "circle",
+        "radius": 0.9
+      },
+      "color": [
+        0.67,
+        0.84,
+        1.0,
+        0.48
+      ],
+      "transform": {
+        "x": 216.0,
+        "y": 93.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "star-03",
+      "content": {
+        "type": "circle",
+        "radius": 1.1
+      },
+      "color": [
+        0.67,
+        0.84,
+        1.0,
+        0.58
+      ],
+      "transform": {
+        "x": 408.0,
+        "y": 119.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "star-04",
+      "content": {
+        "type": "circle",
+        "radius": 0.8
+      },
+      "color": [
+        0.67,
+        0.84,
+        1.0,
+        0.48
+      ],
+      "transform": {
+        "x": 511.0,
+        "y": 183.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "star-05",
+      "content": {
+        "type": "circle",
+        "radius": 0.9
+      },
+      "color": [
+        0.67,
+        0.84,
+        1.0,
+        0.44
+      ],
+      "transform": {
+        "x": 555.0,
+        "y": 130.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "star-06",
+      "content": {
+        "type": "circle",
+        "radius": 0.7
+      },
+      "color": [
+        0.67,
+        0.84,
+        1.0,
+        0.35
+      ],
+      "transform": {
+        "x": 123.0,
+        "y": 254.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "star-07",
+      "content": {
+        "type": "circle",
+        "radius": 0.8
+      },
+      "color": [
+        0.67,
+        0.84,
+        1.0,
+        0.43
+      ],
+      "transform": {
+        "x": 488.0,
+        "y": 242.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "star-08",
+      "content": {
+        "type": "circle",
+        "radius": 0.7
+      },
+      "color": [
+        0.67,
+        0.84,
+        1.0,
+        0.38
+      ],
+      "transform": {
+        "x": 360.0,
+        "y": 78.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    }
+  ]
+}

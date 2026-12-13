@@ -1,0 +1,55 @@
+{
+  "timing_version": 2,
+  "bindings": [
+    {
+      "role_path": [
+        "flow"
+      ],
+      "blob_index": 0,
+      "property": "x",
+      "frames": [
+        {
+          "type": "frame",
+          "frame": 0
+        },
+        {
+          "type": "event",
+          "name": "left_start"
+        },
+        {
+          "type": "event",
+          "name": "left_hold"
+        },
+        {
+          "type": "event",
+          "name": "left_end"
+        }
+      ]
+    },
+    {
+      "role_path": [
+        "flow"
+      ],
+      "blob_index": 2,
+      "property": "y",
+      "frames": [
+        {
+          "type": "frame",
+          "frame": 0
+        },
+        {
+          "type": "event",
+          "name": "right_start"
+        },
+        {
+          "type": "event",
+          "name": "right_hold"
+        },
+        {
+          "type": "event",
+          "name": "right_end"
+        }
+      ]
+    }
+  ]
+}

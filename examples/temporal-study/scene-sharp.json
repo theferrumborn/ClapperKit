@@ -1,0 +1,822 @@
+{
+  "schema_version": 35,
+  "name": "Time / integrated study",
+  "width": 640,
+  "height": 360,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "duration_frames": 90,
+  "seed": 1010,
+  "background": [
+    0.025,
+    0.06,
+    0.09,
+    1.0
+  ],
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "layers": [
+    {
+      "id": "issue",
+      "content": {
+        "type": "text",
+        "text": "TEMPORAL STUDY / 010",
+        "font": "sans",
+        "size": 10.0,
+        "max_width": 560.0
+      },
+      "color": [
+        0.25,
+        0.95,
+        0.78,
+        1.0
+      ],
+      "transform": {
+        "x": 30.0,
+        "y": 10.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "title",
+      "content": {
+        "type": "text",
+        "text": "Time, integrated",
+        "font": "sans",
+        "size": 30.0,
+        "max_width": 580.0
+      },
+      "color": [
+        0.92,
+        0.95,
+        0.94,
+        1.0
+      ],
+      "transform": {
+        "x": 28.0,
+        "y": 27.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "subtitle",
+      "content": {
+        "type": "text",
+        "text": "8 samples / 1 frame exposure / linear light",
+        "font": "sans",
+        "size": 12.0,
+        "max_width": 580.0
+      },
+      "color": [
+        0.48,
+        0.64,
+        0.7,
+        1.0
+      ],
+      "transform": {
+        "x": 30.0,
+        "y": 71.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "translation-caption",
+      "content": {
+        "type": "text",
+        "text": "01 / TRANSLATION AT 24 PIXELS PER FRAME",
+        "font": "sans",
+        "size": 10.0,
+        "max_width": 580.0
+      },
+      "color": [
+        0.92,
+        0.95,
+        0.94,
+        1.0
+      ],
+      "transform": {
+        "x": 30.0,
+        "y": 102.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "translation-panel",
+      "content": {
+        "type": "rect",
+        "width": 584.0,
+        "height": 62.0,
+        "radius": 10.0
+      },
+      "color": [
+        0.055,
+        0.105,
+        0.15,
+        1.0
+      ],
+      "transform": {
+        "x": 28.0,
+        "y": 122.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "analytic-bar",
+      "content": {
+        "type": "rect",
+        "width": 6.0,
+        "height": 28.0,
+        "radius": 0.0
+      },
+      "color": [
+        0.25,
+        0.95,
+        0.78,
+        1.0
+      ],
+      "transform": {
+        "x": 72.0,
+        "y": 139.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 72.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 20,
+              "value": 552.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 40,
+              "value": 72.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 60,
+              "value": 552.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 80,
+              "value": 72.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 89,
+              "value": 288.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "shared-caption",
+      "content": {
+        "type": "text",
+        "text": "ONE SHUTTER, SHARED CLOCKS",
+        "font": "sans",
+        "size": 10.0,
+        "max_width": 580.0
+      },
+      "color": [
+        0.48,
+        0.64,
+        0.7,
+        1.0
+      ],
+      "transform": {
+        "x": 30.0,
+        "y": 190.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "rotation-panel",
+      "content": {
+        "type": "rect",
+        "width": 180.0,
+        "height": 112.0,
+        "radius": 12.0
+      },
+      "color": [
+        0.055,
+        0.105,
+        0.15,
+        1.0
+      ],
+      "transform": {
+        "x": 28.0,
+        "y": 205.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "rotor-instance",
+      "content": {
+        "type": "composition",
+        "composition": "rotor"
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 36.0,
+        "y": 204.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "rotation-caption",
+      "content": {
+        "type": "text",
+        "text": "02 / ROTATION",
+        "font": "sans",
+        "size": 10.0,
+        "max_width": 150.0
+      },
+      "color": [
+        0.92,
+        0.95,
+        0.94,
+        1.0
+      ],
+      "transform": {
+        "x": 46.0,
+        "y": 212.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "glass-panel",
+      "content": {
+        "type": "rect",
+        "width": 382.0,
+        "height": 112.0,
+        "radius": 12.0
+      },
+      "color": [
+        0.055,
+        0.105,
+        0.15,
+        1.0
+      ],
+      "transform": {
+        "x": 230.0,
+        "y": 205.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "glass-instance",
+      "content": {
+        "type": "composition",
+        "composition": "glass-module"
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 246.0,
+        "y": 205.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null,
+      "timeline": {
+        "stages": [
+          {
+            "mapping": {
+              "start_frame": 0,
+              "delay_frames": 0,
+              "stagger_frames": 0,
+              "duration_frames": 30,
+              "iterations": null,
+              "direction": "alternate"
+            },
+            "stagger_index": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "glass-caption",
+      "content": {
+        "type": "text",
+        "text": "03 / NESTED GLASS",
+        "font": "sans",
+        "size": 10.0,
+        "max_width": 350.0
+      },
+      "color": [
+        0.92,
+        0.95,
+        0.94,
+        1.0
+      ],
+      "transform": {
+        "x": 246.0,
+        "y": 213.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "glass-note",
+      "content": {
+        "type": "text",
+        "text": "Owner mask / alternating local time",
+        "font": "sans",
+        "size": 9.0,
+        "max_width": 350.0
+      },
+      "color": [
+        0.48,
+        0.64,
+        0.7,
+        1.0
+      ],
+      "transform": {
+        "x": 246.0,
+        "y": 304.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "footer-rule",
+      "content": {
+        "type": "rect",
+        "width": 580.0,
+        "height": 1.0,
+        "radius": 0.0
+      },
+      "color": [
+        0.22,
+        0.35,
+        0.4,
+        1.0
+      ],
+      "transform": {
+        "x": 30.0,
+        "y": 336.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "footer-left",
+      "content": {
+        "type": "text",
+        "text": "RUST VIDEO ENGINE",
+        "font": "sans",
+        "size": 9.0,
+        "max_width": 280.0
+      },
+      "color": [
+        0.92,
+        0.95,
+        0.94,
+        1.0
+      ],
+      "transform": {
+        "x": 30.0,
+        "y": 344.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "footer-right",
+      "content": {
+        "type": "text",
+        "text": "SDR / 30 FPS / CENTERED SHUTTER",
+        "font": "sans",
+        "size": 9.0,
+        "max_width": 219.0
+      },
+      "color": [
+        0.48,
+        0.64,
+        0.7,
+        1.0
+      ],
+      "transform": {
+        "x": 393.0,
+        "y": 344.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    }
+  ],
+  "compositions": [
+    {
+      "id": "rotor",
+      "width": 160,
+      "height": 116,
+      "duration_frames": 90,
+      "seed": 0,
+      "background": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layers": [
+        {
+          "id": "blade",
+          "content": {
+            "type": "rect",
+            "width": 35.0,
+            "height": 3.5,
+            "radius": 1.75
+          },
+          "color": [
+            0.98,
+            0.58,
+            0.38,
+            1.0
+          ],
+          "transform": {
+            "x": 0.0,
+            "y": -1.75,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null,
+          "rig_attachment": {
+            "bone": "pivot",
+            "mask_space": "owner"
+          }
+        },
+        {
+          "id": "hub",
+          "content": {
+            "type": "circle",
+            "radius": 5.0
+          },
+          "color": [
+            0.92,
+            0.95,
+            0.94,
+            1.0
+          ],
+          "transform": {
+            "x": 80.0,
+            "y": 58.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        }
+      ],
+      "rig": {
+        "bones": [
+          {
+            "id": "pivot",
+            "rest": {
+              "x": 80.0,
+              "y": 58.0,
+              "rotation_degrees": 0.0,
+              "scale_x": 1.0,
+              "scale_y": 1.0
+            }
+          }
+        ],
+        "poses": [
+          {
+            "id": "still",
+            "bones": []
+          },
+          {
+            "id": "spun",
+            "bones": [
+              {
+                "bone": "pivot",
+                "delta": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "rotation_degrees": 2880.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0
+                }
+              }
+            ]
+          }
+        ],
+        "expressions": [],
+        "playback": {
+          "poses": [
+            {
+              "frame": 0,
+              "value": "still",
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 89,
+              "value": "spun",
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ],
+          "expressions": []
+        }
+      }
+    },
+    {
+      "id": "glass-module",
+      "width": 366,
+      "height": 112,
+      "duration_frames": 90,
+      "seed": 0,
+      "background": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layers": [
+        {
+          "id": "moving-light",
+          "content": {
+            "type": "circle",
+            "radius": 18.0
+          },
+          "color": [
+            0.14,
+            0.44,
+            1.0,
+            0.9
+          ],
+          "transform": {
+            "x": 50.0,
+            "y": 66.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 50.0,
+                  "easing": {
+                    "type": "linear"
+                  }
+                },
+                {
+                  "frame": 15,
+                  "value": 316.0,
+                  "easing": {
+                    "type": "linear"
+                  }
+                },
+                {
+                  "frame": 30,
+                  "value": 50.0,
+                  "easing": {
+                    "type": "linear"
+                  }
+                },
+                {
+                  "frame": 45,
+                  "value": 316.0,
+                  "easing": {
+                    "type": "linear"
+                  }
+                },
+                {
+                  "frame": 60,
+                  "value": 50.0,
+                  "easing": {
+                    "type": "linear"
+                  }
+                },
+                {
+                  "frame": 75,
+                  "value": 316.0,
+                  "easing": {
+                    "type": "linear"
+                  }
+                },
+                {
+                  "frame": 89,
+                  "value": 50.0,
+                  "easing": {
+                    "type": "linear"
+                  }
+                }
+              ]
+            }
+          ],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "owner-glass",
+          "content": {
+            "type": "rect",
+            "width": 286.0,
+            "height": 52.0,
+            "radius": 13.0
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 40.0,
+            "y": 42.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null,
+          "mask": {
+            "content": {
+              "type": "rect",
+              "width": 270.0,
+              "height": 48.0,
+              "radius": 12.0
+            },
+            "transform": {
+              "x": 48.0,
+              "y": 44.0,
+              "scale_x": 1.0,
+              "scale_y": 1.0,
+              "rotation_degrees": 0.0,
+              "opacity": 1.0
+            },
+            "animations": [],
+            "invert": false
+          },
+          "backdrop": {
+            "sigma": 1.5,
+            "tint": [
+              0.4,
+              0.7,
+              0.9,
+              0.12
+            ],
+            "refraction": {
+              "amplitude_px": [
+                2.0,
+                -1.0
+              ],
+              "cell_size_px": 24.0,
+              "seed": 17,
+              "hold_frames": 1,
+              "clock": "owner",
+              "edge": "clamp"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

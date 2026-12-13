@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "composition": null,
+  "layers": ["red", "green"],
+  "mapping": {
+    "start_frame": 2,
+    "delay_frames": 1,
+    "stagger_frames": 3,
+    "duration_frames": 5,
+    "iterations": 2,
+    "direction": "alternate"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "authoring_version": 1,
+  "recipe": {
+    "id": "hud-orbital",
+    "revision": 1
+  },
+  "instance_id": "orbital-a",
+  "name": "ORBITAL RELAY",
+  "canvas": {
+    "width": 640,
+    "height": 360,
+    "fps": {
+      "numerator": 30,
+      "denominator": 1
+    }
+  },
+  "timeline": {
+    "duration_frames": 120,
+    "events": {}
+  },
+  "content": {
+    "text": {
+      "eyebrow": "NODE / ORBITAL-A",
+      "title": "ORBITAL RELAY",
+      "footer": "FICTIONAL TELEMETRY / OFFLINE RUST"
+    },
+    "items": {
+      "channels": [
+        {
+          "id": "channel-1",
+          "text": {
+            "label": "LINK",
+            "reading": "83%"
+          },
+          "numbers": {
+            "y": 0.32,
+            "bar_y": 0.41,
+            "value": 0.83
+          }
+        },
+        {
+          "id": "channel-2",
+          "text": {
+            "label": "POWER",
+            "reading": "61%"
+          },
+          "numbers": {
+            "y": 0.48,
+            "bar_y": 0.57,
+            "value": 0.61
+          }
+        },
+        {
+          "id": "channel-3",
+          "text": {
+            "label": "BUFFER",
+            "reading": "42%"
+          },
+          "numbers": {
+            "y": 0.64,
+            "bar_y": 0.73,
+            "value": 0.42
+          }
+        }
+      ]
+    }
+  },
+  "theme": {
+    "background": [
+      0.008,
+      0.025,
+      0.045,
+      1
+    ],
+    "primary": [
+      0.82,
+      0.95,
+      1,
+      1
+    ],
+    "accent": [
+      0.06,
+      0.9,
+      0.95,
+      1
+    ],
+    "muted": [
+      0.4,
+      0.65,
+      0.7,
+      1
+    ],
+    "track": [
+      0.04,
+      0.16,
+      0.2,
+      1
+    ]
+  },
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "assets": []
+}

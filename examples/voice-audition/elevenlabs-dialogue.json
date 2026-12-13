@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "model": "google/gemini-3.8-flash-lite-tts",
+  "language": "Turkish",
+  "cast": [
+    {
+      "id": "ece",
+      "voice": "Aoede",
+      "direction": "Speak naturally, as a close friend leaving a voice message.",
+      "eleven_voice_id": "JBFqnCBsd6RMkjVDRZzb"
+    },
+    {
+      "id": "duru",
+      "voice": "Leda",
+      "direction": "Speak in a restrained, conversational voice.",
+      "eleven_voice_id": "Aw4FAjKCGjjNkVhN1Xmq"
+    }
+  ],
+  "turns": [
+    {
+      "id": "ece-message",
+      "speaker": "ece",
+      "text": "Duru, seçmelerin saati değişti. On birde buradayız.",
+      "direction": "You are in a hurry and do not yet know this is bad news.",
+      "audio_tags": [
+        "curious"
+      ]
+    },
+    {
+      "id": "duru-reply",
+      "speaker": "duru",
+      "text": "On bir mi? Denemenin son oturumu o.",
+      "direction": "The first question slips out in surprise. Lower your voice for the second sentence.",
+      "audio_tags": [
+        "whispering"
+      ]
+    }
+  ],
+  "eleven_language_code": "tr"
+}

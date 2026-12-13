@@ -1,0 +1,11 @@
+{
+  "extent": 1.35, "cells": 30, "section_z": 0.0,
+  "nodes": [
+    {"op":"box","half":[0.88,0.88,0.45],"round":0.24},
+    {"op":"ball","radius":0.64},
+    {"op":"scale","input":1,"factors":[1.0,1.0,2.0]},
+    {"op":"subtract","left":0,"right":2},
+    {"op":"ball","radius":0.32},
+    {"op":"union","left":3,"right":4,"smooth":0.0}
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "authoring_version": 1,
+  "recipe": {
+    "id": "liquid-study",
+    "revision": 2
+  },
+  "instance_id": "ember",
+  "name": "ember liquid recipe",
+  "canvas": {
+    "width": 720,
+    "height": 480,
+    "fps": {
+      "numerator": 30,
+      "denominator": 1
+    }
+  },
+  "timeline": {
+    "duration_frames": 300,
+    "events": {
+      "tilt_start": 55,
+      "tilt_peak": 150,
+      "tilt_return": 265
+    }
+  },
+  "content": {
+    "text": {
+      "eyebrow": "MOTION STUDIES / 02",
+      "title": "EMBER / FLOW",
+      "caption": "A STUDY IN MERGING FORMS"
+    },
+    "items": {}
+  },
+  "theme": {
+    "background": [
+      0.08,
+      0.025,
+      0.055,
+      1
+    ],
+    "liquid": [
+      1,
+      0.36,
+      0.23,
+      1
+    ],
+    "primary": [
+      0.94,
+      0.97,
+      0.96,
+      1
+    ],
+    "muted": [
+      0.65,
+      0.77,
+      0.78,
+      1
+    ]
+  },
+  "parameters": {
+    "tilt_degrees": -14
+  },
+  "seed": 414,
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "assets": []
+}

@@ -1,0 +1,8 @@
+asset: static-textured.glb
+title: Static textured glTF quad
+author: EffectCraft contributors; RustVideo project
+source: Original EffectCraft fixture gui/crates/model/tests/fixtures/quad.glb
+license: MIT OR Apache-2.0
+license-file: ../../LICENSE-MIT, ../../LICENSE-APACHE
+added: 2026-11-22 by RustVideo project
+notes: Static derivative of the original hand-authored quad, preserving the embedded four-colour opaque PNG and vertex data. Removed animation and emissive factor; selected explicit clamp-to-edge and linear sampling.

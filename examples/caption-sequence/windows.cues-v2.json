@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "bindings": [
+    {
+      "role": "first",
+      "first_cue": 0,
+      "last_cue": 0,
+      "entrance_frames": 2,
+      "exit_frames": 2
+    },
+    {
+      "role": "second",
+      "first_cue": 1,
+      "last_cue": 1,
+      "entrance_frames": 2,
+      "exit_frames": 2
+    },
+    {
+      "role": "third",
+      "first_cue": 2,
+      "last_cue": 2,
+      "entrance_frames": 2,
+      "exit_frames": 2
+    },
+    {
+      "role": "fourth",
+      "first_cue": 3,
+      "last_cue": 3,
+      "entrance_frames": 2,
+      "exit_frames": 2
+    }
+  ]
+}

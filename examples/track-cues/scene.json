@@ -1,0 +1,27 @@
+{
+  "schema_version": 35,
+  "name": "Explicit source cue projection",
+  "width": 64,
+  "height": 64,
+  "fps": {"numerator": 30, "denominator": 1},
+  "duration_frames": 4,
+  "background": [0, 0, 0, 1],
+  "fonts": [],
+  "layers": [],
+  "audio": {
+    "sample_rate": 48000,
+    "channels": 1,
+    "assets": [{"id": "a", "path": "source.wav"}],
+    "tracks": [{
+      "id": "voice",
+      "asset": "a",
+      "start_frame": 1,
+      "end_frame": 3,
+      "source_start_sample": 800,
+      "source_end_sample": 2400,
+      "loop": true,
+      "channel_map": [[1]]
+    }],
+    "word_cues": [{"text": "existing", "start_sample": 100, "end_sample": 200}]
+  }
+}

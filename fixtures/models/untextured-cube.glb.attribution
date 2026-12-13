@@ -1,0 +1,8 @@
+asset: untextured-cube.glb
+title: Static orange cube for native model import checks
+author: RustVideo project
+source: original work, examples/gltf-import/cube.gltf
+license: MIT OR Apache-2.0
+license-file: ../../../../LICENSE-MIT, ../../../../LICENSE-APACHE
+added: 2026-11-22 by RustVideo project
+notes: GLB container of the hand-authored fixture, preserving its JSON model and 648-byte geometry buffer.

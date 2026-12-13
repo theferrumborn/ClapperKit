@@ -1,0 +1,373 @@
+{
+  "background": [
+    0.9647058844566345,
+    0.9529411792755127,
+    0.9254902005195618,
+    1.0
+  ],
+  "duration_frames": 123,
+  "fonts": [
+    {
+      "family": "Noto Sans",
+      "id": "motion-font",
+      "path": "assets/NotoSans-Regular.ttf"
+    }
+  ],
+  "fps": {
+    "denominator": 1,
+    "numerator": 30
+  },
+  "height": 360,
+  "layers": [
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.16,
+                "x2": 0.3,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 0,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.16,
+                "x2": 0.3,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 18,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 63,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 69,
+              "value": 0.0
+            }
+          ],
+          "property": "opacity"
+        },
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.16,
+                "x2": 0.3,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 0,
+              "value": 132.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.16,
+                "x2": 0.3,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 18,
+              "value": 96.0
+            }
+          ],
+          "property": "y"
+        }
+      ],
+      "color": [
+        0.08235294371843338,
+        0.08627451211214066,
+        0.10196078568696976,
+        1.0
+      ],
+      "content": {
+        "font": "motion-font",
+        "max_width": 550.0,
+        "size": 68.0,
+        "text": "PURE RUST",
+        "type": "text"
+      },
+      "end_frame": 75,
+      "id": "product-title",
+      "start_frame": 0,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 48.0,
+        "y": 96.0
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.16,
+                "x2": 0.3,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 6,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.16,
+                "x2": 0.3,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 21,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 63,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 69,
+              "value": 0.0
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "color": [
+        0.41960784792900085,
+        0.43529412150382996,
+        0.4627451002597809,
+        1.0
+      ],
+      "content": {
+        "font": "motion-font",
+        "max_width": 550.0,
+        "size": 18.0,
+        "text": "MOTION GRAPHICS",
+        "type": "text"
+      },
+      "end_frame": 75,
+      "id": "product-subtitle",
+      "start_frame": 0,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 50.0,
+        "y": 180.0
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 63,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 69,
+              "value": 0.0
+            }
+          ],
+          "property": "opacity"
+        },
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.42,
+                "x2": 0.58,
+                "y1": 0.0,
+                "y2": 1.0
+              },
+              "frame": 12,
+              "value": 50.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.42,
+                "x2": 0.58,
+                "y1": 0.0,
+                "y2": 1.0
+              },
+              "frame": 62,
+              "value": 310.0
+            }
+          ],
+          "property": "x"
+        }
+      ],
+      "color": [
+        0.7607843279838562,
+        0.2549019753932953,
+        0.0470588244497776,
+        1.0
+      ],
+      "content": {
+        "height": 5.0,
+        "radius": 2.5,
+        "type": "rect",
+        "width": 120.0
+      },
+      "end_frame": 75,
+      "id": "product-rule",
+      "start_frame": 0,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 50.0,
+        "y": 222.0
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.16,
+                "x2": 0.3,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 73,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.16,
+                "x2": 0.3,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 89,
+              "value": 1.0
+            }
+          ],
+          "property": "opacity"
+        },
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.16,
+                "x2": 0.3,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 73,
+              "value": 0.9
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.16,
+                "x2": 0.3,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 89,
+              "value": 1.0
+            }
+          ],
+          "property": "scale_x"
+        },
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.16,
+                "x2": 0.3,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 73,
+              "value": 0.9
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.16,
+                "x2": 0.3,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 89,
+              "value": 1.0
+            }
+          ],
+          "property": "scale_y"
+        }
+      ],
+      "color": [
+        0.7607843279838562,
+        0.2549019753932953,
+        0.0470588244497776,
+        1.0
+      ],
+      "content": {
+        "font": "motion-font",
+        "max_width": 550.0,
+        "size": 72.0,
+        "text": "NATIVE.",
+        "type": "text"
+      },
+      "end_frame": 123,
+      "id": "product-native",
+      "start_frame": 63,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 48.0,
+        "y": 158.0
+      }
+    }
+  ],
+  "name": "product template",
+  "schema_version": 35,
+  "width": 640
+}

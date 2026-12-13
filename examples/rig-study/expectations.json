@@ -1,0 +1,119 @@
+{
+  "audio": false,
+  "authorship": "original geometric robot, acting, layout and token; no reference assets or character source copied",
+  "blink_half_open_frames": [
+    184,
+    190
+  ],
+  "bones_in_robot": 15,
+  "font_sha256": "b85c38ecea8a7cfb39c24e395a4007474fa5a4fc864f6ee33309eb4948d232d5",
+  "fps": [
+    60,
+    1
+  ],
+  "frames": 240,
+  "limits": "Manual analytic landmarks and authored state keys only; no IK, skinning, full3D, lip sync, copied mascot, human review or real-time claim. Silent sample; root-cue integration has separate engine tests.",
+  "main_expression_frames": [
+    0,
+    32,
+    60,
+    84,
+    184,
+    190
+  ],
+  "main_instance": {
+    "origin": [
+      104,
+      147
+    ],
+    "scale_at_frame60": 1.003765690376569
+  },
+  "main_pose_frames": [
+    0,
+    24,
+    60,
+    64,
+    96,
+    120,
+    148,
+    176,
+    208,
+    239
+  ],
+  "pickup_derivation": "shoulder=(230,165), two45px segments at -60deg: hand=(230+45sqrt3,210); token=(0,-18) in that hand frame gives (230+36sqrt3,201)",
+  "pickup_frame": 60,
+  "pickup_hand_local": [
+    307.9422863405995,
+    210.0
+  ],
+  "pickup_hand_root": [
+    413.10190164481094,
+    357.79079497907946
+  ],
+  "pickup_token_local": [
+    292.3538290724796,
+    201.0
+  ],
+  "pickup_token_root": [
+    397.45474307317096,
+    348.75690376569037
+  ],
+  "recommended_frames": [
+    0,
+    24,
+    59,
+    60,
+    64,
+    96,
+    120,
+    148,
+    176,
+    184,
+    190,
+    208,
+    239
+  ],
+  "schema_version": 35,
+  "second_instance": {
+    "group_opacity": 0.5,
+    "origin": [
+      652,
+      137
+    ],
+    "playback_override": true,
+    "scale": 0.55
+  },
+  "shear": {
+    "column_dot": -1.5,
+    "columns": [
+      [
+        1.4142135623730951,
+        0.7071067811865475
+      ],
+      [
+        -1.4142135623730951,
+        0.7071067811865475
+      ]
+    ],
+    "native_origin": [
+      58,
+      42
+    ],
+    "tip_local": [
+      10,
+      0
+    ],
+    "tip_native": [
+      72.14213562373095,
+      49.071067811865476
+    ],
+    "tip_root": [
+      706.142135623731,
+      426.0710678118655
+    ]
+  },
+  "size": [
+    960,
+    540
+  ]
+}

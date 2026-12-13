@@ -1,0 +1,549 @@
+{
+  "$defs": {
+    "Asset": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "kind": {
+          "$ref": "#/$defs/AssetKind"
+        },
+        "path": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "path",
+        "kind"
+      ],
+      "type": "object"
+    },
+    "AssetKind": {
+      "enum": [
+        "svg",
+        "png"
+      ],
+      "type": "string"
+    },
+    "AudioAsset": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "path"
+      ],
+      "type": "object"
+    },
+    "AudioTimeline": {
+      "additionalProperties": false,
+      "properties": {
+        "assets": {
+          "items": {
+            "$ref": "#/$defs/AudioAsset"
+          },
+          "type": "array"
+        },
+        "channels": {
+          "format": "uint16",
+          "maximum": 65535,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "sample_rate": {
+          "format": "uint32",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "tracks": {
+          "items": {
+            "$ref": "#/$defs/AudioTrack"
+          },
+          "type": "array"
+        },
+        "word_cues": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/AudioWordCue"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "sample_rate",
+        "channels",
+        "assets",
+        "tracks"
+      ],
+      "type": "object"
+    },
+    "AudioTrack": {
+      "additionalProperties": false,
+      "properties": {
+        "asset": {
+          "type": "string"
+        },
+        "channel_map": {
+          "items": {
+            "items": {
+              "format": "float",
+              "type": "number"
+            },
+            "type": "array"
+          },
+          "type": "array"
+        },
+        "end_frame": {
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "fade_in_samples": {
+          "default": 0,
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "fade_out_samples": {
+          "default": 0,
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "gain": {
+          "default": 1.0,
+          "format": "float",
+          "type": "number"
+        },
+        "id": {
+          "type": "string"
+        },
+        "loop": {
+          "default": false,
+          "type": "boolean"
+        },
+        "source_end_sample": {
+          "format": "uint64",
+          "minimum": 0,
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "source_start_sample": {
+          "default": 0,
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "start_frame": {
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "asset",
+        "start_frame",
+        "end_frame",
+        "channel_map"
+      ],
+      "type": "object"
+    },
+    "AudioWordCue": {
+      "additionalProperties": false,
+      "properties": {
+        "end_sample": {
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "start_sample": {
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "text": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "text",
+        "start_sample",
+        "end_sample"
+      ],
+      "type": "object"
+    },
+    "FontAsset": {
+      "additionalProperties": false,
+      "properties": {
+        "family": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "path",
+        "family"
+      ],
+      "type": "object"
+    },
+    "FrameRate": {
+      "additionalProperties": false,
+      "properties": {
+        "denominator": {
+          "format": "uint32",
+          "minimum": 1,
+          "type": "integer"
+        },
+        "numerator": {
+          "format": "uint32",
+          "minimum": 1,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "numerator",
+        "denominator"
+      ],
+      "type": "object"
+    },
+    "OutputDither": {
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "const": "ordered_bayer8",
+              "type": "string"
+            }
+          },
+          "required": [
+            "type"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "OutputSettings": {
+      "additionalProperties": false,
+      "properties": {
+        "dither": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/OutputDither"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "temporal": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/TemporalOutput"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "type": "object"
+    },
+    "RecipeCanvas": {
+      "additionalProperties": false,
+      "properties": {
+        "fps": {
+          "$ref": "#/$defs/FrameRate"
+        },
+        "height": {
+          "format": "uint32",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "width": {
+          "format": "uint32",
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "width",
+        "height",
+        "fps"
+      ],
+      "type": "object"
+    },
+    "RecipeContentInputs": {
+      "additionalProperties": false,
+      "properties": {
+        "items": {
+          "additionalProperties": {
+            "items": {
+              "$ref": "#/$defs/RecipeItem"
+            },
+            "type": "array"
+          },
+          "default": {},
+          "type": "object"
+        },
+        "text": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "default": {},
+          "type": "object"
+        }
+      },
+      "type": "object"
+    },
+    "RecipeItem": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "numbers": {
+          "additionalProperties": {
+            "format": "double",
+            "type": "number"
+          },
+          "default": {},
+          "type": "object"
+        },
+        "text": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "default": {},
+          "type": "object"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "type": "object"
+    },
+    "RecipeRef": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "revision": {
+          "format": "uint32",
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "revision"
+      ],
+      "type": "object"
+    },
+    "RecipeTimeline": {
+      "additionalProperties": false,
+      "properties": {
+        "duration_frames": {
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "events": {
+          "additionalProperties": {
+            "format": "uint64",
+            "minimum": 0,
+            "type": "integer"
+          },
+          "default": {},
+          "description": "Exact integer-frame values interpreted in the owner visual's clock wherever referenced.\nA group's own tracks/windows use its parent's clock; children use the group's local clock.\nThese values are not automatically retimed from root time. Karaoke's explicit\n`RootAudioWordCues` clock remains a separate root audio clock.",
+          "type": "object"
+        }
+      },
+      "required": [
+        "duration_frames"
+      ],
+      "type": "object"
+    },
+    "ShutterFraction": {
+      "additionalProperties": false,
+      "properties": {
+        "denominator": {
+          "format": "uint32",
+          "maximum": 1024,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "numerator": {
+          "format": "uint32",
+          "maximum": 1024,
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "numerator",
+        "denominator"
+      ],
+      "type": "object"
+    },
+    "TemporalBoundary": {
+      "enum": [
+        "clamp"
+      ],
+      "type": "string"
+    },
+    "TemporalOutput": {
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "properties": {
+            "boundary": {
+              "$ref": "#/$defs/TemporalBoundary",
+              "default": "clamp"
+            },
+            "samples": {
+              "format": "uint8",
+              "maximum": 16,
+              "minimum": 2,
+              "type": "integer"
+            },
+            "shutter": {
+              "$ref": "#/$defs/ShutterFraction"
+            },
+            "type": {
+              "const": "motion_blur",
+              "type": "string"
+            }
+          },
+          "required": [
+            "type",
+            "samples",
+            "shutter"
+          ],
+          "type": "object"
+        }
+      ]
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "assets": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Asset"
+      },
+      "type": "array"
+    },
+    "audio": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/AudioTimeline"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "authoring_version": {
+      "format": "uint32",
+      "maximum": 1,
+      "minimum": 1,
+      "type": "integer"
+    },
+    "canvas": {
+      "$ref": "#/$defs/RecipeCanvas"
+    },
+    "content": {
+      "$ref": "#/$defs/RecipeContentInputs",
+      "default": {
+        "items": {},
+        "text": {}
+      }
+    },
+    "fonts": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/FontAsset"
+      },
+      "type": "array"
+    },
+    "instance_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "output": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/OutputSettings"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "parameters": {
+      "additionalProperties": {
+        "format": "double",
+        "type": "number"
+      },
+      "default": {},
+      "type": "object"
+    },
+    "recipe": {
+      "$ref": "#/$defs/RecipeRef"
+    },
+    "seed": {
+      "default": 0,
+      "format": "uint64",
+      "minimum": 0,
+      "type": "integer"
+    },
+    "theme": {
+      "additionalProperties": {
+        "items": {
+          "format": "float",
+          "type": "number"
+        },
+        "maxItems": 4,
+        "minItems": 4,
+        "type": "array"
+      },
+      "type": "object"
+    },
+    "timeline": {
+      "$ref": "#/$defs/RecipeTimeline"
+    }
+  },
+  "required": [
+    "authoring_version",
+    "recipe",
+    "instance_id",
+    "name",
+    "canvas",
+    "timeline",
+    "theme"
+  ],
+  "title": "RecipeRequest",
+  "type": "object"
+}

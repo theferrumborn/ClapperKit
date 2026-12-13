@@ -1,0 +1,882 @@
+{
+  "background": [
+    0.043137254901960784,
+    0.043137254901960784,
+    0.058823529411764705,
+    1.0
+  ],
+  "duration_frames": 510,
+  "fonts": [
+    {
+      "family": "Noto Sans",
+      "id": "sans",
+      "path": "assets/NotoSans-Regular.ttf"
+    }
+  ],
+  "fps": {
+    "denominator": 1,
+    "numerator": 60
+  },
+  "height": 1080,
+  "layers": [
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 0,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 120,
+              "value": 1.0
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "color": [
+        0.06274509803921569,
+        0.07450980392156863,
+        0.10588235294117647,
+        1.0
+      ],
+      "content": {
+        "height": 1080.0,
+        "radius": 0.0,
+        "type": "rect",
+        "width": 1920.0
+      },
+      "end_frame": 120,
+      "id": "shot-0-bg",
+      "start_frame": 0,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 0.0,
+        "y": 0.0
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 0,
+              "value": 153.6
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 120,
+              "value": 614.4
+            }
+          ],
+          "property": "x"
+        }
+      ],
+      "color": [
+        1.0,
+        0.7176470588235294,
+        0.4196078431372549,
+        1.0
+      ],
+      "content": {
+        "height": 6.0,
+        "radius": 0.0,
+        "type": "rect",
+        "width": 230.39999999999998
+      },
+      "end_frame": 120,
+      "id": "shot-0-accent",
+      "start_frame": 0,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 153.6,
+        "y": 777.6
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 0,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 8,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 112,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 120,
+              "value": 0.0
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "color": [
+        0.9568627450980393,
+        0.9450980392156862,
+        0.9098039215686274,
+        1.0
+      ],
+      "content": {
+        "font": "sans",
+        "max_width": 900.0,
+        "size": 108.0,
+        "text": "FLOOR 13",
+        "type": "text"
+      },
+      "end_frame": 120,
+      "id": "shot-0-title",
+      "start_frame": 0,
+      "transform": {
+        "opacity": 0.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 614.4,
+        "y": 388.8
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 0,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 8,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 112,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 120,
+              "value": 0.0
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "color": [
+        0.5607843137254902,
+        0.8627450980392157,
+        0.9098039215686274,
+        1.0
+      ],
+      "content": {
+        "font": "sans",
+        "max_width": 900.0,
+        "size": 34.56,
+        "text": "CONTAINMENT BREACH",
+        "type": "text"
+      },
+      "end_frame": 120,
+      "id": "shot-0-sub",
+      "start_frame": 0,
+      "transform": {
+        "opacity": 0.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 614.4,
+        "y": 529.2
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 120,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 270,
+              "value": 1.0
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "color": [
+        0.06274509803921569,
+        0.07450980392156863,
+        0.10588235294117647,
+        1.0
+      ],
+      "content": {
+        "height": 1080.0,
+        "radius": 0.0,
+        "type": "rect",
+        "width": 1920.0
+      },
+      "end_frame": 270,
+      "id": "shot-1-bg",
+      "start_frame": 120,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 0.0,
+        "y": 0.0
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 120,
+              "value": 153.6
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 270,
+              "value": 614.4
+            }
+          ],
+          "property": "x"
+        }
+      ],
+      "color": [
+        1.0,
+        0.7176470588235294,
+        0.4196078431372549,
+        1.0
+      ],
+      "content": {
+        "height": 6.0,
+        "radius": 0.0,
+        "type": "rect",
+        "width": 230.39999999999998
+      },
+      "end_frame": 270,
+      "id": "shot-1-accent",
+      "start_frame": 120,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 153.6,
+        "y": 777.6
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 120,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 128,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 262,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 270,
+              "value": 0.0
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "color": [
+        0.9568627450980393,
+        0.9450980392156862,
+        0.9098039215686274,
+        1.0
+      ],
+      "content": {
+        "font": "sans",
+        "max_width": 900.0,
+        "size": 81.0,
+        "text": "NO BROWSER. NO NODE.",
+        "type": "text"
+      },
+      "end_frame": 270,
+      "id": "shot-1-text",
+      "start_frame": 120,
+      "transform": {
+        "opacity": 0.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 307.2,
+        "y": 367.20000000000005
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 120,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 128,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 262,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 270,
+              "value": 0.0
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "color": [
+        0.5607843137254902,
+        0.596078431372549,
+        0.6509803921568628,
+        1.0
+      ],
+      "content": {
+        "font": "sans",
+        "max_width": 900.0,
+        "size": 28.08,
+        "text": "PURE RUST MOTION.",
+        "type": "text"
+      },
+      "end_frame": 270,
+      "id": "shot-1-caption",
+      "start_frame": 120,
+      "transform": {
+        "opacity": 0.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 307.2,
+        "y": 626.4
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 270,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 420,
+              "value": 1.0
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "color": [
+        0.06274509803921569,
+        0.07450980392156863,
+        0.10588235294117647,
+        1.0
+      ],
+      "content": {
+        "height": 1080.0,
+        "radius": 0.0,
+        "type": "rect",
+        "width": 1920.0
+      },
+      "end_frame": 420,
+      "id": "shot-2-bg",
+      "start_frame": 270,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 0.0,
+        "y": 0.0
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 270,
+              "value": 153.6
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 420,
+              "value": 614.4
+            }
+          ],
+          "property": "x"
+        }
+      ],
+      "color": [
+        1.0,
+        0.7176470588235294,
+        0.4196078431372549,
+        1.0
+      ],
+      "content": {
+        "height": 6.0,
+        "radius": 0.0,
+        "type": "rect",
+        "width": 230.39999999999998
+      },
+      "end_frame": 420,
+      "id": "shot-2-accent",
+      "start_frame": 270,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 153.6,
+        "y": 777.6
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 270,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 278,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 412,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 420,
+              "value": 0.0
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "color": [
+        0.9568627450980393,
+        0.9450980392156862,
+        0.9098039215686274,
+        1.0
+      ],
+      "content": {
+        "font": "sans",
+        "max_width": 900.0,
+        "size": 81.0,
+        "text": "EVERY FRAME IS CODE.",
+        "type": "text"
+      },
+      "end_frame": 420,
+      "id": "shot-2-text",
+      "start_frame": 270,
+      "transform": {
+        "opacity": 0.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 307.2,
+        "y": 367.20000000000005
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 270,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 278,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 412,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 420,
+              "value": 0.0
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "color": [
+        0.5607843137254902,
+        0.596078431372549,
+        0.6509803921568628,
+        1.0
+      ],
+      "content": {
+        "font": "sans",
+        "max_width": 900.0,
+        "size": 28.08,
+        "text": "DETERMINISTIC AND OFFLINE.",
+        "type": "text"
+      },
+      "end_frame": 420,
+      "id": "shot-2-caption",
+      "start_frame": 270,
+      "transform": {
+        "opacity": 0.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 307.2,
+        "y": 626.4
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 420,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 510,
+              "value": 1.0
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "color": [
+        0.06274509803921569,
+        0.07450980392156863,
+        0.10588235294117647,
+        1.0
+      ],
+      "content": {
+        "height": 1080.0,
+        "radius": 0.0,
+        "type": "rect",
+        "width": 1920.0
+      },
+      "end_frame": 510,
+      "id": "shot-3-bg",
+      "start_frame": 420,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 0.0,
+        "y": 0.0
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 420,
+              "value": 153.6
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 510,
+              "value": 614.4
+            }
+          ],
+          "property": "x"
+        }
+      ],
+      "color": [
+        1.0,
+        0.7176470588235294,
+        0.4196078431372549,
+        1.0
+      ],
+      "content": {
+        "height": 6.0,
+        "radius": 0.0,
+        "type": "rect",
+        "width": 230.39999999999998
+      },
+      "end_frame": 510,
+      "id": "shot-3-accent",
+      "start_frame": 420,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 153.6,
+        "y": 777.6
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 420,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 428,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 502,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 510,
+              "value": 0.0
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "color": [
+        0.9568627450980393,
+        0.9450980392156862,
+        0.9098039215686274,
+        1.0
+      ],
+      "content": {
+        "font": "sans",
+        "max_width": 900.0,
+        "size": 91.80000000000001,
+        "text": "NO EXIT.",
+        "type": "text"
+      },
+      "end_frame": 510,
+      "id": "shot-3-title",
+      "start_frame": 420,
+      "transform": {
+        "opacity": 0.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 576.0,
+        "y": 432.0
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 420,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 428,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 502,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 510,
+              "value": 0.0
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "color": [
+        1.0,
+        0.7176470588235294,
+        0.4196078431372549,
+        1.0
+      ],
+      "content": {
+        "font": "sans",
+        "max_width": 900.0,
+        "size": 27.0,
+        "text": "FLOOR 13",
+        "type": "text"
+      },
+      "end_frame": 510,
+      "id": "shot-3-sub",
+      "start_frame": 420,
+      "transform": {
+        "opacity": 0.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 576.0,
+        "y": 561.6
+      }
+    }
+  ],
+  "name": "Untitled Rust composition",
+  "schema_version": 35,
+  "width": 1920
+}

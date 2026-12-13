@@ -1,0 +1,173 @@
+{
+  "overlay_version": 1,
+  "bindings": [
+    {
+      "member_path": [
+        "buoy",
+        "held-wake"
+      ],
+      "geometry": {
+        "source_boil": {
+          "path_id": "held-wake",
+          "drawing_rate_hz": {
+            "numerator": 8,
+            "denominator": 1
+          },
+          "amplitude": [
+            5.2,
+            5.2
+          ],
+          "seed": 21730,
+          "point_ids": [
+            "wake.start",
+            "wake.left.up",
+            "wake.left.down",
+            "wake.middle",
+            "wake.right.up",
+            "wake.right.down",
+            "wake.end"
+          ]
+        }
+      }
+    },
+    {
+      "member_path": [
+        "buoy",
+        "buoy-shell"
+      ],
+      "geometry": {
+        "source_boil": {
+          "path_id": "buoy-shell",
+          "drawing_rate_hz": {
+            "numerator": 8,
+            "denominator": 1
+          },
+          "amplitude": [
+            6.5,
+            6.5
+          ],
+          "seed": 21696,
+          "point_ids": [
+            "outer.start",
+            "outer.left.upper",
+            "outer.left.neck",
+            "outer.tip",
+            "outer.right.neck",
+            "outer.right.upper",
+            "outer.right.shoulder",
+            "outer.right.lower",
+            "outer.right.base",
+            "outer.bottom",
+            "outer.left.base",
+            "outer.left.lower",
+            "outer.start",
+            "hole.start",
+            "hole.bottom.right",
+            "hole.bottom.left",
+            "hole.left",
+            "hole.top.left",
+            "hole.top.right",
+            "hole.start"
+          ]
+        }
+      }
+    },
+    {
+      "member_path": [
+        "buoy",
+        "signal-mast"
+      ],
+      "geometry": {
+        "source_boil": {
+          "path_id": "signal-mast",
+          "drawing_rate_hz": {
+            "numerator": 8,
+            "denominator": 1
+          },
+          "amplitude": [
+            5.2,
+            5.2
+          ],
+          "seed": 21715,
+          "point_ids": [
+            "mast.foot",
+            "mast.tip",
+            "flag.tip",
+            "flag.heel"
+          ]
+        }
+      }
+    },
+    {
+      "member_path": [
+        "weather",
+        "weather-band"
+      ],
+      "geometry": {
+        "source_boil": {
+          "path_id": "weather-band",
+          "drawing_rate_hz": {
+            "numerator": 8,
+            "denominator": 1
+          },
+          "amplitude": [
+            6.5,
+            6.5
+          ],
+          "seed": 25792,
+          "point_ids": [
+            "band.start",
+            "band.top.left",
+            "band.top.right",
+            "band.right.top",
+            "band.right.bottom",
+            "band.bottom.right",
+            "band.bottom.left",
+            "band.left.bottom",
+            "band.start"
+          ]
+        },
+        "mask_boil": {
+          "path_id": "weather-window",
+          "drawing_rate_hz": {
+            "numerator": 8,
+            "denominator": 1
+          },
+          "amplitude": [
+            5.2,
+            5.2
+          ],
+          "seed": 25811,
+          "point_ids": [
+            "window.start",
+            "window.lower.right",
+            "window.bottom.right",
+            "window.bottom",
+            "window.bottom.left",
+            "window.lower.left",
+            "window.left",
+            "window.upper.left",
+            "window.top.left",
+            "window.top",
+            "window.top.right",
+            "window.upper.right",
+            "window.start",
+            "aperture.start",
+            "aperture.lower.right",
+            "aperture.bottom.right",
+            "aperture.bottom",
+            "aperture.bottom.left",
+            "aperture.lower.left",
+            "aperture.left",
+            "aperture.upper.left",
+            "aperture.top.left",
+            "aperture.top",
+            "aperture.top.right",
+            "aperture.upper.right",
+            "aperture.start"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+asset: punctual-box.glb
+title: Textured box with a warm point, cool spotlight and directional fill
+author: RustVideo project
+source: original RustVideo uv-box geometry, UVs and texture, with an original hierarchical light rig
+license: MIT OR Apache-2.0
+license-file: ../../LICENSE-MIT, ../../LICENSE-APACHE
+generator: ./dev/cargo-ssd run -p rve-compose --example gltf_fixtures -- NEW_DIRECTORY

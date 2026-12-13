@@ -1,0 +1,266 @@
+{
+  "schema_version": 35,
+  "name": "Current line study",
+  "width": 720,
+  "height": 480,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "duration_frames": 300,
+  "seed": 414,
+  "background": [
+    0.96,
+    0.93,
+    0.85,
+    1.0
+  ],
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "assets": [
+    {
+      "id": "drawing",
+      "path": "assets/current.svg",
+      "kind": "svg"
+    }
+  ],
+  "layers": [
+    {
+      "id": "r.current.eyebrow",
+      "content": {
+        "type": "text",
+        "text": "FIELD / 02",
+        "font": "sans",
+        "size": 16.8,
+        "max_width": 280.8
+      },
+      "color": [
+        0.78,
+        0.22,
+        0.16,
+        1.0
+      ],
+      "transform": {
+        "x": 50.400000000000006,
+        "y": 48.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.current.headline",
+      "content": {
+        "type": "composition",
+        "composition": "c.r.current.headline"
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 50,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.current.drawing",
+      "content": {
+        "type": "vector",
+        "shape": {
+          "source": {
+            "type": "svg_path",
+            "asset": "drawing",
+            "path_id": "trace"
+          },
+          "fill": false,
+          "stroke": {
+            "width": 4.0,
+            "line_cap": "round",
+            "line_join": "round",
+            "miter_limit": 4.0,
+            "dash_array": [],
+            "dash_offset": 0.0
+          },
+          "reveal": {
+            "keyframes": [
+              {
+                "frame": 60,
+                "range": {
+                  "start": 0.0,
+                  "end": 0.0
+                },
+                "easing": {
+                  "type": "linear"
+                }
+              },
+              {
+                "frame": 220,
+                "range": {
+                  "start": 0.0,
+                  "end": 1.0
+                },
+                "easing": {
+                  "type": "linear"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "color": [
+        0.78,
+        0.22,
+        0.16,
+        1.0
+      ],
+      "transform": {
+        "x": 374.4,
+        "y": 134.4,
+        "scale_x": 1.125,
+        "scale_y": 1.125,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.current.footer",
+      "content": {
+        "type": "text",
+        "text": "LINE STUDY / ORIGINAL GEOMETRY",
+        "font": "sans",
+        "size": 13.44,
+        "max_width": 590.4
+      },
+      "color": [
+        0.35,
+        0.39,
+        0.4,
+        1.0
+      ],
+      "transform": {
+        "x": 50.400000000000006,
+        "y": 436.8,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    }
+  ],
+  "compositions": [
+    {
+      "id": "c.r.current.headline",
+      "width": 720,
+      "height": 480,
+      "duration_frames": 300,
+      "seed": 6798528672848593210,
+      "background": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layers": [
+        {
+          "id": "r.current.headline.title",
+          "content": {
+            "type": "text",
+            "text": "READ THE\nCURRENT",
+            "font": "sans",
+            "size": 38.4,
+            "max_width": 288.0
+          },
+          "color": [
+            0.12,
+            0.15,
+            0.2,
+            1.0
+          ],
+          "transform": {
+            "x": 50.400000000000006,
+            "y": 105.6,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "r.current.headline.subtitle",
+          "content": {
+            "type": "text",
+            "text": "An invented flowing signal.",
+            "font": "sans",
+            "size": 17.759999999999998,
+            "max_width": 273.6
+          },
+          "color": [
+            0.35,
+            0.39,
+            0.4,
+            1.0
+          ],
+          "transform": {
+            "x": 50.400000000000006,
+            "y": 249.6,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        }
+      ]
+    }
+  ]
+}

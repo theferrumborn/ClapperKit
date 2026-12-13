@@ -1,0 +1,1241 @@
+{
+  "assets": [
+    {
+      "id": "plate",
+      "kind": "svg",
+      "path": "assets/plate.svg"
+    }
+  ],
+  "background": [
+    0.004,
+    0.008,
+    0.02,
+    1
+  ],
+  "duration_frames": 360,
+  "fonts": [
+    {
+      "family": "Noto Sans",
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf"
+    }
+  ],
+  "fps": {
+    "denominator": 1,
+    "numerator": 30
+  },
+  "height": 1080,
+  "layers": [
+    {
+      "animations": [],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "content": {
+        "asset": "plate",
+        "height": 1080,
+        "type": "svg",
+        "width": 1920
+      },
+      "id": "plate",
+      "start_frame": 0,
+      "transform": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 4,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 28,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 359,
+              "value": 1.0
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "color": [
+        0.48,
+        0.8,
+        0.85,
+        1.0
+      ],
+      "content": {
+        "font": "sans",
+        "max_width": 950,
+        "size": 25,
+        "text": "STUDIO / 01     —     DESIGN IN MOTION",
+        "type": "text"
+      },
+      "id": "eyebrow",
+      "start_frame": 0,
+      "transform": {
+        "x": 112,
+        "y": 122
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 20,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 44,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 359,
+              "value": 1.0
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "color": [
+        0.7,
+        0.82,
+        0.8,
+        1.0
+      ],
+      "content": {
+        "font": "sans",
+        "max_width": 250,
+        "size": 25,
+        "text": "01 / 03",
+        "type": "text"
+      },
+      "id": "index",
+      "start_frame": 0,
+      "transform": {
+        "x": 1650,
+        "y": 951
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 0,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 18,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 102,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 120,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 359,
+              "value": 0.0
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "color": [
+        0.95,
+        0.96,
+        0.92,
+        1.0
+      ],
+      "content": {
+        "font": "sans",
+        "max_width": 1120,
+        "size": 116,
+        "text": "MAKE SPACE",
+        "type": "text"
+      },
+      "id": "title-0",
+      "start_frame": 0,
+      "transform": {
+        "x": 106,
+        "y": 265
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 0,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 18,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 102,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 120,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 359,
+              "value": 0.0
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "color": [
+        0.95,
+        0.96,
+        0.92,
+        1.0
+      ],
+      "content": {
+        "font": "sans",
+        "max_width": 1120,
+        "size": 116,
+        "text": "FOR IDEAS.",
+        "type": "text"
+      },
+      "id": "second-0",
+      "start_frame": 0,
+      "transform": {
+        "x": 106,
+        "y": 402
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 0,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 18,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 102,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 120,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 359,
+              "value": 0.0
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "color": [
+        0.68,
+        0.79,
+        0.81,
+        1.0
+      ],
+      "content": {
+        "font": "sans",
+        "max_width": 920,
+        "size": 35,
+        "text": "Ideas move further when we give them room.",
+        "type": "text"
+      },
+      "id": "subtitle-0",
+      "start_frame": 0,
+      "transform": {
+        "x": 112,
+        "y": 588
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 0,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 120,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 138,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 222,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 240,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 359,
+              "value": 0.0
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "color": [
+        0.95,
+        0.96,
+        0.92,
+        1.0
+      ],
+      "content": {
+        "font": "sans",
+        "max_width": 1120,
+        "size": 116,
+        "text": "LIGHT INTO",
+        "type": "text"
+      },
+      "id": "title-1",
+      "start_frame": 0,
+      "transform": {
+        "x": 106,
+        "y": 265
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 0,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 120,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 138,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 222,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 240,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 359,
+              "value": 0.0
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "color": [
+        0.95,
+        0.96,
+        0.92,
+        1.0
+      ],
+      "content": {
+        "font": "sans",
+        "max_width": 1120,
+        "size": 116,
+        "text": "FORM.",
+        "type": "text"
+      },
+      "id": "second-1",
+      "start_frame": 0,
+      "transform": {
+        "x": 106,
+        "y": 402
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 0,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 120,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 138,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 222,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 240,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 359,
+              "value": 0.0
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "color": [
+        0.68,
+        0.79,
+        0.81,
+        1.0
+      ],
+      "content": {
+        "font": "sans",
+        "max_width": 920,
+        "size": 35,
+        "text": "A considered balance of contrast and calm.",
+        "type": "text"
+      },
+      "id": "subtitle-1",
+      "start_frame": 0,
+      "transform": {
+        "x": 112,
+        "y": 588
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 0,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 240,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 258,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 341,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 359,
+              "value": 0.0
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "color": [
+        0.95,
+        0.96,
+        0.92,
+        1.0
+      ],
+      "content": {
+        "font": "sans",
+        "max_width": 1120,
+        "size": 116,
+        "text": "STORIES",
+        "type": "text"
+      },
+      "id": "title-2",
+      "start_frame": 0,
+      "transform": {
+        "x": 106,
+        "y": 265
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 0,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 240,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 258,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 341,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 359,
+              "value": 0.0
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "color": [
+        0.95,
+        0.96,
+        0.92,
+        1.0
+      ],
+      "content": {
+        "font": "sans",
+        "max_width": 1120,
+        "size": 116,
+        "text": "THAT MOVE.",
+        "type": "text"
+      },
+      "id": "second-2",
+      "start_frame": 0,
+      "transform": {
+        "x": 106,
+        "y": 402
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 0,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 240,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 258,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 341,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 359,
+              "value": 0.0
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "color": [
+        0.68,
+        0.79,
+        0.81,
+        1.0
+      ],
+      "content": {
+        "font": "sans",
+        "max_width": 920,
+        "size": 35,
+        "text": "Precision in every detail. Space for possibility.",
+        "type": "text"
+      },
+      "id": "subtitle-2",
+      "start_frame": 0,
+      "transform": {
+        "x": 112,
+        "y": 588
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 40,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 64,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 359,
+              "value": 1.0
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "color": [
+        0.42,
+        0.65,
+        0.68,
+        1.0
+      ],
+      "content": {
+        "font": "sans",
+        "max_width": 920,
+        "size": 20,
+        "text": "A STUDY IN LIGHT, FORM AND RHYTHM",
+        "type": "text"
+      },
+      "id": "note",
+      "start_frame": 0,
+      "transform": {
+        "x": 112,
+        "y": 673
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 0,
+              "value": 0.01
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 359,
+              "value": 1.0
+            }
+          ],
+          "property": "scale_x"
+        }
+      ],
+      "color": [
+        0.35,
+        0.87,
+        0.88,
+        1.0
+      ],
+      "content": {
+        "height": 5,
+        "radius": 0,
+        "type": "rect",
+        "width": 450
+      },
+      "id": "progress",
+      "start_frame": 0,
+      "transform": {
+        "x": 112,
+        "y": 894
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 0,
+              "value": 350.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 180,
+              "value": 390.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 359,
+              "value": 350.0
+            }
+          ],
+          "property": "y"
+        }
+      ],
+      "color": [
+        0.5,
+        0.9,
+        0.88,
+        0.8
+      ],
+      "content": {
+        "radius": 5,
+        "type": "circle"
+      },
+      "id": "satellite-0",
+      "start_frame": 0,
+      "transform": {
+        "x": 1290,
+        "y": 350
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 0,
+              "value": 465.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 180,
+              "value": 505.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 359,
+              "value": 465.0
+            }
+          ],
+          "property": "y"
+        }
+      ],
+      "color": [
+        0.5,
+        0.9,
+        0.88,
+        0.8
+      ],
+      "content": {
+        "radius": 7,
+        "type": "circle"
+      },
+      "id": "satellite-1",
+      "start_frame": 0,
+      "transform": {
+        "x": 1435,
+        "y": 465
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 0,
+              "value": 580.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 180,
+              "value": 620.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.2,
+                "y1": 0,
+                "y2": 1
+              },
+              "frame": 359,
+              "value": 580.0
+            }
+          ],
+          "property": "y"
+        }
+      ],
+      "color": [
+        0.5,
+        0.9,
+        0.88,
+        0.8
+      ],
+      "content": {
+        "radius": 9,
+        "type": "circle"
+      },
+      "id": "satellite-2",
+      "start_frame": 0,
+      "transform": {
+        "x": 1580,
+        "y": 580
+      }
+    }
+  ],
+  "name": "Make Space — editorial motion",
+  "schema_version": 35,
+  "seed": 20261102,
+  "width": 1920
+}

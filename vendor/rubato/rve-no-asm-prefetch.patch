@@ -1,0 +1,45 @@
+--- .tmp/rubato-source/rubato-5.0.1/src/sinc_interpolator/sinc_interpolator_neon.rs	2006-07-24 04:21:28
++++ vendor/rubato/src/sinc_interpolator/sinc_interpolator_neon.rs	2026-10-30 03:31:47
+@@ -197,19 +197,7 @@
+         self.nbr_sincs
+     }
+ 
+-    #[inline]
+-    fn prefetch_sinc(&self, subindex: usize) {
+-        if subindex < self.nbr_sincs {
+-            unsafe {
+-                let ptr = self.sincs.get_unchecked(subindex).as_ptr();
+-                core::arch::asm!(
+-                    "prfm pldl1keep, [{ptr}]",
+-                    ptr = in(reg) ptr,
+-                    options(nostack, readonly, preserves_flags)
+-                );
+-            }
+-        }
+-    }
++    // RVE: use SincInterpolator's existing Rust no-op prefetch; retain NEON arithmetic intrinsics.
+ 
+     fn make_combined_sinc(
+         &self,
+@@ -342,5 +330,21 @@
+         let value = interpolator.get_sinc_interpolated(&wave, 333, 123);
+         let check = get_sinc_interpolated(&wave, 333, &sincs[123]);
+         assert!((value - check).abs() < 1.0e-5);
++    }
++
++    #[test]
++    fn test_rve_prefetch_inherits_noop_f32_f64() {
++        // Valid and out-of-range cache hints must leave both NEON arithmetic paths unchanged.
++        let wave64: Vec<f64> = (0..128).map(|index| index as f64 * 0.01).collect();
++        let interpolator64 = NeonInterpolator::<f64>::new(32, 8, 0.9, WindowFunction::BlackmanHarris2).unwrap();
++        let expected64 = interpolator64.get_sinc_interpolated(&wave64, 3, 2);
++        for index in [0, 2, usize::MAX] { interpolator64.prefetch_sinc(index); }
++        assert_eq!(interpolator64.get_sinc_interpolated(&wave64, 3, 2), expected64);
++
++        let wave32: Vec<f32> = wave64.iter().map(|value| *value as f32).collect();
++        let interpolator32 = NeonInterpolator::<f32>::new(32, 8, 0.9, WindowFunction::BlackmanHarris2).unwrap();
++        let expected32 = interpolator32.get_sinc_interpolated(&wave32, 3, 2);
++        for index in [0, 2, usize::MAX] { interpolator32.prefetch_sinc(index); }
++        assert_eq!(interpolator32.get_sinc_interpolated(&wave32, 3, 2), expected32);
+     }
+ }

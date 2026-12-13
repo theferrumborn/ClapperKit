@@ -1,0 +1,5 @@
+{
+  "version":1,"points":[[0,0],[1,2],[2,1],[3,3]],
+  "x_domain":[0,3],"y_domain":[0,3],"plot":[40,20,240,140],
+  "stroke_width":2,"marker_radius":3,"reveal_start_frame":10,"reveal_end_frame":70
+}

@@ -1,0 +1,84 @@
+{
+  "format_version": 1,
+  "name": "Count thresholds",
+  "width": 1920,
+  "height": 1080,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "background": "#101521",
+  "theme": {
+    "text": "#f7fafc",
+    "accent": "#f7cc67",
+    "muted": "#b6c6d7"
+  },
+  "font": {
+    "path": "assets/NotoSans-Regular.ttf",
+    "family": "Noto Sans"
+  },
+  "scenes": [
+    {
+      "id": "count-scene",
+      "duration_frames": 60,
+      "elements": [
+        {
+          "id": "count-heading",
+          "kind": "text",
+          "text": "COUNTER / ROUNDED VALUES",
+          "x": 130,
+          "y": 105,
+          "size": 56,
+          "max_width": 1300,
+          "color": "text"
+        },
+        {
+          "id": "count-rule",
+          "kind": "rect",
+          "x": 130,
+          "y": 200,
+          "width": 1380,
+          "height": 8,
+          "color": "#82caba"
+        },
+        {
+          "id": "count-value",
+          "kind": "text",
+          "text": "",
+          "x": 155,
+          "y": 280,
+          "size": 230,
+          "max_width": 1300,
+          "color": "accent",
+          "count": {
+            "from": 0,
+            "to": 3,
+            "start_frame": 10,
+            "end_frame": 40,
+            "suffix": "%"
+          }
+        },
+        {
+          "id": "count-note",
+          "kind": "text",
+          "text": "CHANGE AT FRAMES 15 / 25 / 35",
+          "x": 135,
+          "y": 700,
+          "size": 48,
+          "max_width": 1300,
+          "color": "muted"
+        },
+        {
+          "id": "count-window",
+          "kind": "text",
+          "text": "BEFORE 10  /  AFTER 40",
+          "x": 135,
+          "y": 790,
+          "size": 40,
+          "max_width": 1300,
+          "color": "muted"
+        }
+      ]
+    }
+  ]
+}

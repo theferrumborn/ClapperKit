@@ -1,0 +1,1352 @@
+{
+  "$defs": {
+    "Affine2": {
+      "additionalProperties": false,
+      "description": "Column-vector affine coefficients [a,b,c,d,tx,ty]: x'=ax+cy+tx, y'=bx+dy+ty.",
+      "properties": {
+        "matrix": {
+          "items": {
+            "format": "double",
+            "type": "number"
+          },
+          "maxItems": 6,
+          "minItems": 6,
+          "type": "array"
+        }
+      },
+      "required": [
+        "matrix"
+      ],
+      "type": "object"
+    },
+    "Asset": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "kind": {
+          "$ref": "#/$defs/AssetKind"
+        },
+        "path": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "path",
+        "kind"
+      ],
+      "type": "object"
+    },
+    "AssetKind": {
+      "enum": [
+        "svg",
+        "png"
+      ],
+      "type": "string"
+    },
+    "AudioAsset": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "path"
+      ],
+      "type": "object"
+    },
+    "AudioTimeline": {
+      "additionalProperties": false,
+      "properties": {
+        "assets": {
+          "items": {
+            "$ref": "#/$defs/AudioAsset"
+          },
+          "type": "array"
+        },
+        "channels": {
+          "format": "uint16",
+          "maximum": 65535,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "sample_rate": {
+          "format": "uint32",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "tracks": {
+          "items": {
+            "$ref": "#/$defs/AudioTrack"
+          },
+          "type": "array"
+        },
+        "word_cues": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/AudioWordCue"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "sample_rate",
+        "channels",
+        "assets",
+        "tracks"
+      ],
+      "type": "object"
+    },
+    "AudioTrack": {
+      "additionalProperties": false,
+      "properties": {
+        "asset": {
+          "type": "string"
+        },
+        "channel_map": {
+          "items": {
+            "items": {
+              "format": "float",
+              "type": "number"
+            },
+            "type": "array"
+          },
+          "type": "array"
+        },
+        "end_frame": {
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "fade_in_samples": {
+          "default": 0,
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "fade_out_samples": {
+          "default": 0,
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "gain": {
+          "default": 1.0,
+          "format": "float",
+          "type": "number"
+        },
+        "id": {
+          "type": "string"
+        },
+        "loop": {
+          "default": false,
+          "type": "boolean"
+        },
+        "source_end_sample": {
+          "format": "uint64",
+          "minimum": 0,
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "source_start_sample": {
+          "default": 0,
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "start_frame": {
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "asset",
+        "start_frame",
+        "end_frame",
+        "channel_map"
+      ],
+      "type": "object"
+    },
+    "AudioWordCue": {
+      "additionalProperties": false,
+      "properties": {
+        "end_sample": {
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "start_sample": {
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "text": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "text",
+        "start_sample",
+        "end_sample"
+      ],
+      "type": "object"
+    },
+    "Content": {
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "properties": {
+            "height": {
+              "format": "double",
+              "type": "number"
+            },
+            "radius": {
+              "default": 0.0,
+              "format": "double",
+              "type": "number"
+            },
+            "type": {
+              "const": "rect",
+              "type": "string"
+            },
+            "width": {
+              "format": "double",
+              "type": "number"
+            }
+          },
+          "required": [
+            "type",
+            "width",
+            "height"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "radius": {
+              "format": "double",
+              "type": "number"
+            },
+            "type": {
+              "const": "circle",
+              "type": "string"
+            }
+          },
+          "required": [
+            "type",
+            "radius"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "font": {
+              "type": "string"
+            },
+            "max_width": {
+              "format": "double",
+              "type": "number"
+            },
+            "size": {
+              "format": "double",
+              "type": "number"
+            },
+            "text": {
+              "type": "string"
+            },
+            "type": {
+              "const": "text",
+              "type": "string"
+            }
+          },
+          "required": [
+            "type",
+            "text",
+            "font",
+            "size",
+            "max_width"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "asset": {
+              "type": "string"
+            },
+            "height": {
+              "format": "double",
+              "type": "number"
+            },
+            "type": {
+              "const": "svg",
+              "type": "string"
+            },
+            "width": {
+              "format": "double",
+              "type": "number"
+            }
+          },
+          "required": [
+            "type",
+            "asset",
+            "width",
+            "height"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "asset": {
+              "type": "string"
+            },
+            "height": {
+              "format": "double",
+              "type": "number"
+            },
+            "type": {
+              "const": "image",
+              "type": "string"
+            },
+            "width": {
+              "format": "double",
+              "type": "number"
+            }
+          },
+          "required": [
+            "type",
+            "asset",
+            "width",
+            "height"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "emitter": {
+              "$ref": "#/$defs/ParticleEmitter"
+            },
+            "radius": {
+              "format": "double",
+              "type": "number"
+            },
+            "type": {
+              "const": "particles",
+              "type": "string"
+            }
+          },
+          "required": [
+            "type",
+            "emitter",
+            "radius"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "Easing": {
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "const": "linear",
+              "type": "string"
+            }
+          },
+          "required": [
+            "type"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "const": "step",
+              "type": "string"
+            }
+          },
+          "required": [
+            "type"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "const": "cubic_bezier",
+              "type": "string"
+            },
+            "x1": {
+              "format": "double",
+              "type": "number"
+            },
+            "x2": {
+              "format": "double",
+              "type": "number"
+            },
+            "y1": {
+              "format": "double",
+              "type": "number"
+            },
+            "y2": {
+              "format": "double",
+              "type": "number"
+            }
+          },
+          "required": [
+            "type",
+            "x1",
+            "y1",
+            "x2",
+            "y2"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "damping": {
+              "format": "double",
+              "type": "number"
+            },
+            "initial_velocity": {
+              "format": "double",
+              "type": "number"
+            },
+            "mass": {
+              "format": "double",
+              "type": "number"
+            },
+            "stiffness": {
+              "format": "double",
+              "type": "number"
+            },
+            "type": {
+              "const": "spring",
+              "type": "string"
+            }
+          },
+          "required": [
+            "type",
+            "mass",
+            "stiffness",
+            "damping",
+            "initial_velocity"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "const": "elastic",
+              "type": "string"
+            }
+          },
+          "required": [
+            "type"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "const": "bounce",
+              "type": "string"
+            }
+          },
+          "required": [
+            "type"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "Effect": {
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "properties": {
+            "sigma": {
+              "format": "double",
+              "maximum": 64,
+              "minimum": 0,
+              "type": "number"
+            },
+            "type": {
+              "const": "blur",
+              "type": "string"
+            }
+          },
+          "required": [
+            "type",
+            "sigma"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "color": {
+              "items": {
+                "format": "float",
+                "type": "number"
+              },
+              "maxItems": 4,
+              "minItems": 4,
+              "type": "array"
+            },
+            "intensity": {
+              "default": 1.0,
+              "format": "double",
+              "maximum": 16,
+              "minimum": 0,
+              "type": "number"
+            },
+            "sigma": {
+              "format": "double",
+              "maximum": 64,
+              "minimum": 0,
+              "type": "number"
+            },
+            "type": {
+              "const": "glow",
+              "type": "string"
+            }
+          },
+          "required": [
+            "type",
+            "sigma",
+            "color"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "FontAsset": {
+      "additionalProperties": false,
+      "properties": {
+        "family": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "path",
+        "family"
+      ],
+      "type": "object"
+    },
+    "FrameRate": {
+      "additionalProperties": false,
+      "properties": {
+        "denominator": {
+          "format": "uint32",
+          "minimum": 1,
+          "type": "integer"
+        },
+        "numerator": {
+          "format": "uint32",
+          "minimum": 1,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "numerator",
+        "denominator"
+      ],
+      "type": "object"
+    },
+    "Gradient": {
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "properties": {
+            "end": {
+              "items": {
+                "format": "double",
+                "type": "number"
+              },
+              "maxItems": 2,
+              "minItems": 2,
+              "type": "array"
+            },
+            "start": {
+              "items": {
+                "format": "double",
+                "type": "number"
+              },
+              "maxItems": 2,
+              "minItems": 2,
+              "type": "array"
+            },
+            "stops": {
+              "items": {
+                "$ref": "#/$defs/GradientStop"
+              },
+              "maxItems": 16,
+              "minItems": 2,
+              "type": "array"
+            },
+            "type": {
+              "const": "linear",
+              "type": "string"
+            }
+          },
+          "required": [
+            "type",
+            "start",
+            "end",
+            "stops"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "center": {
+              "items": {
+                "format": "double",
+                "type": "number"
+              },
+              "maxItems": 2,
+              "minItems": 2,
+              "type": "array"
+            },
+            "radius": {
+              "format": "double",
+              "type": "number"
+            },
+            "stops": {
+              "items": {
+                "$ref": "#/$defs/GradientStop"
+              },
+              "maxItems": 16,
+              "minItems": 2,
+              "type": "array"
+            },
+            "type": {
+              "const": "radial",
+              "type": "string"
+            }
+          },
+          "required": [
+            "type",
+            "center",
+            "radius",
+            "stops"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "GradientStop": {
+      "additionalProperties": false,
+      "properties": {
+        "color": {
+          "items": {
+            "format": "float",
+            "type": "number"
+          },
+          "maxItems": 4,
+          "minItems": 4,
+          "type": "array"
+        },
+        "offset": {
+          "format": "double",
+          "maximum": 1,
+          "minimum": 0,
+          "type": "number"
+        }
+      },
+      "required": [
+        "offset",
+        "color"
+      ],
+      "type": "object"
+    },
+    "Keyframe": {
+      "additionalProperties": false,
+      "properties": {
+        "easing": {
+          "$ref": "#/$defs/Easing",
+          "default": {
+            "type": "linear"
+          }
+        },
+        "frame": {
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "value": {
+          "format": "double",
+          "type": "number"
+        }
+      },
+      "required": [
+        "frame",
+        "value"
+      ],
+      "type": "object"
+    },
+    "Layer": {
+      "additionalProperties": false,
+      "properties": {
+        "animations": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Track"
+          },
+          "type": "array"
+        },
+        "color": {
+          "items": {
+            "format": "float",
+            "type": "number"
+          },
+          "maxItems": 4,
+          "minItems": 4,
+          "type": "array"
+        },
+        "content": {
+          "$ref": "#/$defs/Content"
+        },
+        "effects": {
+          "items": {
+            "$ref": "#/$defs/Effect"
+          },
+          "type": "array"
+        },
+        "end_frame": {
+          "format": "uint64",
+          "minimum": 0,
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "gradient": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Gradient"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "id": {
+          "type": "string"
+        },
+        "mask": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Mask"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "motion_path": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/MotionPathAnimation"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "start_frame": {
+          "default": 0,
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "timeline": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/TimelineChain"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "transform": {
+          "$ref": "#/$defs/Transform",
+          "default": {
+            "opacity": 1.0,
+            "rotation_degrees": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "x": 0.0,
+            "y": 0.0
+          }
+        }
+      },
+      "required": [
+        "id",
+        "content",
+        "color"
+      ],
+      "type": "object"
+    },
+    "Mask": {
+      "additionalProperties": false,
+      "properties": {
+        "animations": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Track"
+          },
+          "type": "array"
+        },
+        "content": {
+          "$ref": "#/$defs/Content"
+        },
+        "invert": {
+          "default": false,
+          "type": "boolean"
+        },
+        "transform": {
+          "$ref": "#/$defs/Transform",
+          "default": {
+            "opacity": 1.0,
+            "rotation_degrees": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "x": 0.0,
+            "y": 0.0
+          }
+        }
+      },
+      "required": [
+        "content"
+      ],
+      "type": "object"
+    },
+    "MotionPath": {
+      "additionalProperties": false,
+      "properties": {
+        "segments": {
+          "items": {
+            "$ref": "#/$defs/PathSegment"
+          },
+          "type": "array"
+        },
+        "transform": {
+          "$ref": "#/$defs/Affine2",
+          "default": {
+            "matrix": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "required": [
+        "segments"
+      ],
+      "type": "object"
+    },
+    "MotionPathAnimation": {
+      "additionalProperties": false,
+      "properties": {
+        "easing": {
+          "$ref": "#/$defs/Easing",
+          "default": {
+            "type": "linear"
+          }
+        },
+        "end_frame": {
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "orient_to_path": {
+          "default": false,
+          "type": "boolean"
+        },
+        "path": {
+          "$ref": "#/$defs/MotionPath"
+        },
+        "start_frame": {
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "path",
+        "start_frame",
+        "end_frame"
+      ],
+      "type": "object"
+    },
+    "ParticleEmitter": {
+      "additionalProperties": false,
+      "description": "Analytical particles use frame units: velocity is units/frame and acceleration units/frame².",
+      "properties": {
+        "acceleration": {
+          "items": {
+            "format": "double",
+            "type": "number"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "type": "array"
+        },
+        "burst_count": {
+          "format": "uint32",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "emissions": {
+          "description": "None emits indefinitely; no maximum composition duration is imposed.",
+          "format": "uint64",
+          "minimum": 0,
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "interval_frames": {
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "lifetime_frames": {
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "origin": {
+          "items": {
+            "format": "double",
+            "type": "number"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "type": "array"
+        },
+        "position_spread": {
+          "description": "Each axis is a symmetric uniform offset around origin, sampled once at birth.",
+          "items": {
+            "format": "double",
+            "type": "number"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "type": "array"
+        },
+        "seed": {
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "start_frame": {
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "velocity_max": {
+          "items": {
+            "format": "double",
+            "type": "number"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "type": "array"
+        },
+        "velocity_min": {
+          "items": {
+            "format": "double",
+            "type": "number"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "type": "array"
+        }
+      },
+      "required": [
+        "seed",
+        "start_frame",
+        "interval_frames",
+        "burst_count",
+        "lifetime_frames",
+        "origin",
+        "position_spread",
+        "velocity_min",
+        "velocity_max",
+        "acceleration"
+      ],
+      "type": "object"
+    },
+    "PathSegment": {
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "properties": {
+            "end": {
+              "items": {
+                "format": "double",
+                "type": "number"
+              },
+              "maxItems": 2,
+              "minItems": 2,
+              "type": "array"
+            },
+            "start": {
+              "items": {
+                "format": "double",
+                "type": "number"
+              },
+              "maxItems": 2,
+              "minItems": 2,
+              "type": "array"
+            },
+            "type": {
+              "const": "line",
+              "type": "string"
+            }
+          },
+          "required": [
+            "type",
+            "start",
+            "end"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "control1": {
+              "items": {
+                "format": "double",
+                "type": "number"
+              },
+              "maxItems": 2,
+              "minItems": 2,
+              "type": "array"
+            },
+            "control2": {
+              "items": {
+                "format": "double",
+                "type": "number"
+              },
+              "maxItems": 2,
+              "minItems": 2,
+              "type": "array"
+            },
+            "end": {
+              "items": {
+                "format": "double",
+                "type": "number"
+              },
+              "maxItems": 2,
+              "minItems": 2,
+              "type": "array"
+            },
+            "start": {
+              "items": {
+                "format": "double",
+                "type": "number"
+              },
+              "maxItems": 2,
+              "minItems": 2,
+              "type": "array"
+            },
+            "type": {
+              "const": "cubic_bezier",
+              "type": "string"
+            }
+          },
+          "required": [
+            "type",
+            "start",
+            "control1",
+            "control2",
+            "end"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "PlaybackDirection": {
+      "enum": [
+        "normal",
+        "reverse",
+        "alternate",
+        "alternate_reverse"
+      ],
+      "type": "string"
+    },
+    "Property": {
+      "enum": [
+        "x",
+        "y",
+        "scale_x",
+        "scale_y",
+        "rotation_degrees",
+        "opacity"
+      ],
+      "type": "string"
+    },
+    "TimelineChain": {
+      "additionalProperties": false,
+      "description": "Stages are evaluated outermost first; inactive parents make every descendant inactive.",
+      "properties": {
+        "stages": {
+          "items": {
+            "$ref": "#/$defs/TimelineStage"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "stages"
+      ],
+      "type": "object"
+    },
+    "TimelineMapping": {
+      "additionalProperties": false,
+      "description": "An integer-frame clip with half-open iterations and an optional unbounded repeat count.",
+      "properties": {
+        "delay_frames": {
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "direction": {
+          "$ref": "#/$defs/PlaybackDirection"
+        },
+        "duration_frames": {
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "iterations": {
+          "description": "None repeats for every representable input frame; Some(0) is invalid.",
+          "format": "uint64",
+          "minimum": 0,
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "stagger_frames": {
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "start_frame": {
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "start_frame",
+        "delay_frames",
+        "stagger_frames",
+        "duration_frames",
+        "direction"
+      ],
+      "type": "object"
+    },
+    "TimelineStage": {
+      "additionalProperties": false,
+      "properties": {
+        "mapping": {
+          "$ref": "#/$defs/TimelineMapping"
+        },
+        "stagger_index": {
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "mapping",
+        "stagger_index"
+      ],
+      "type": "object"
+    },
+    "Track": {
+      "additionalProperties": false,
+      "properties": {
+        "keyframes": {
+          "items": {
+            "$ref": "#/$defs/Keyframe"
+          },
+          "type": "array"
+        },
+        "property": {
+          "$ref": "#/$defs/Property"
+        }
+      },
+      "required": [
+        "property",
+        "keyframes"
+      ],
+      "type": "object"
+    },
+    "Transform": {
+      "additionalProperties": false,
+      "properties": {
+        "opacity": {
+          "default": 1.0,
+          "format": "double",
+          "type": "number"
+        },
+        "rotation_degrees": {
+          "default": 0.0,
+          "format": "double",
+          "type": "number"
+        },
+        "scale_x": {
+          "default": 1.0,
+          "format": "double",
+          "type": "number"
+        },
+        "scale_y": {
+          "default": 1.0,
+          "format": "double",
+          "type": "number"
+        },
+        "x": {
+          "default": 0.0,
+          "format": "double",
+          "type": "number"
+        },
+        "y": {
+          "default": 0.0,
+          "format": "double",
+          "type": "number"
+        }
+      },
+      "type": "object"
+    }
+  },
+  "$id": "https://rve.local/schema/scene-v3.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "assets": {
+      "items": {
+        "$ref": "#/$defs/Asset"
+      },
+      "type": "array"
+    },
+    "audio": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/AudioTimeline"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "background": {
+      "items": {
+        "format": "float",
+        "type": "number"
+      },
+      "maxItems": 4,
+      "minItems": 4,
+      "type": "array"
+    },
+    "duration_frames": {
+      "format": "uint64",
+      "minimum": 1,
+      "type": "integer"
+    },
+    "fonts": {
+      "items": {
+        "$ref": "#/$defs/FontAsset"
+      },
+      "type": "array"
+    },
+    "fps": {
+      "$ref": "#/$defs/FrameRate"
+    },
+    "height": {
+      "format": "uint32",
+      "minimum": 1,
+      "type": "integer"
+    },
+    "layers": {
+      "items": {
+        "$ref": "#/$defs/Layer"
+      },
+      "type": "array"
+    },
+    "name": {
+      "type": "string"
+    },
+    "schema_version": {
+      "const": 3,
+      "format": "uint32",
+      "maximum": 3,
+      "minimum": 3,
+      "type": "integer"
+    },
+    "seed": {
+      "default": 0,
+      "format": "uint64",
+      "minimum": 0,
+      "type": "integer"
+    },
+    "width": {
+      "format": "uint32",
+      "minimum": 1,
+      "type": "integer"
+    }
+  },
+  "required": [
+    "schema_version",
+    "name",
+    "width",
+    "height",
+    "fps",
+    "duration_frames",
+    "background",
+    "fonts",
+    "layers"
+  ],
+  "title": "Scene",
+  "type": "object"
+}

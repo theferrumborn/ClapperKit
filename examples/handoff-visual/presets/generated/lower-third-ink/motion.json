@@ -1,0 +1,99 @@
+{
+  "background": "#0a0f1c",
+  "font": {
+    "family": "Noto Sans",
+    "path": "assets/NotoSans-Regular.ttf"
+  },
+  "format_version": 1,
+  "fps": {
+    "denominator": 1,
+    "numerator": 30
+  },
+  "height": 360,
+  "name": "lower-third template",
+  "scenes": [
+    {
+      "chains": [
+        [
+          "lt-plate",
+          "lt-name",
+          "lt-role"
+        ]
+      ],
+      "duration_frames": 120,
+      "elements": [
+        {
+          "color": "accent",
+          "enter": {
+            "duration_frames": 12,
+            "easing": "back_out",
+            "kind": "pop"
+          },
+          "exit": {
+            "duration_frames": 10,
+            "kind": "pop"
+          },
+          "height": 68.0,
+          "id": "lt-plate",
+          "kind": "rect",
+          "pivot": "center",
+          "radius": 4.0,
+          "width": 8.0,
+          "x": 40.0,
+          "y": 248.0
+        },
+        {
+          "color": "text",
+          "enter": {
+            "duration_frames": 10,
+            "kind": "slide_right"
+          },
+          "exit": {
+            "duration_frames": 8,
+            "kind": "fade"
+          },
+          "id": "lt-name",
+          "kind": "text",
+          "max_width": 520.0,
+          "size": 28.0,
+          "text": "ADA LOVELACE",
+          "x": 58.0,
+          "y": 254.0
+        },
+        {
+          "color": "muted",
+          "enter": {
+            "delay_frames": 2,
+            "duration_frames": 10,
+            "kind": "fade"
+          },
+          "exit": {
+            "duration_frames": 8,
+            "kind": "fade"
+          },
+          "id": "lt-role",
+          "kind": "text",
+          "max_width": 520.0,
+          "size": 16.0,
+          "text": "First programmer",
+          "x": 58.0,
+          "y": 290.0
+        }
+      ],
+      "exit_chains": [
+        [
+          "lt-role",
+          "lt-name",
+          "lt-plate"
+        ]
+      ],
+      "id": "lower-third"
+    }
+  ],
+  "theme": {
+    "accent": "#5eead4",
+    "muted": "#7c8aa5",
+    "text": "#e8eefc"
+  },
+  "width": 640
+}

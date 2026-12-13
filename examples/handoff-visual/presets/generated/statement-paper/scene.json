@@ -1,0 +1,272 @@
+{
+  "background": [
+    0.9647058844566345,
+    0.9529411792755127,
+    0.9254902005195618,
+    1.0
+  ],
+  "duration_frames": 90,
+  "fonts": [
+    {
+      "family": "Noto Sans",
+      "id": "motion-font",
+      "path": "assets/NotoSans-Regular.ttf"
+    }
+  ],
+  "fps": {
+    "denominator": 1,
+    "numerator": 30
+  },
+  "height": 360,
+  "layers": [
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.16,
+                "x2": 0.3,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 0,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.16,
+                "x2": 0.3,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 16,
+              "value": 1.0
+            }
+          ],
+          "property": "opacity"
+        },
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.16,
+                "x2": 0.3,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 0,
+              "value": 84.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.16,
+                "x2": 0.3,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 16,
+              "value": 48.0
+            }
+          ],
+          "property": "x"
+        }
+      ],
+      "color": [
+        0.08235294371843338,
+        0.08627451211214066,
+        0.10196078568696976,
+        1.0
+      ],
+      "content": {
+        "font": "motion-font",
+        "max_width": 550.0,
+        "size": 54.0,
+        "text": "NO BROWSER.",
+        "type": "text"
+      },
+      "end_frame": 90,
+      "id": "line-1",
+      "start_frame": 0,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 48.0,
+        "y": 76.0
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.16,
+                "x2": 0.3,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 4,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.16,
+                "x2": 0.3,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 20,
+              "value": 1.0
+            }
+          ],
+          "property": "opacity"
+        },
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.16,
+                "x2": 0.3,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 4,
+              "value": 84.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.16,
+                "x2": 0.3,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 20,
+              "value": 48.0
+            }
+          ],
+          "property": "x"
+        }
+      ],
+      "color": [
+        0.08235294371843338,
+        0.08627451211214066,
+        0.10196078568696976,
+        1.0
+      ],
+      "content": {
+        "font": "motion-font",
+        "max_width": 550.0,
+        "size": 54.0,
+        "text": "NO NODE.",
+        "type": "text"
+      },
+      "end_frame": 90,
+      "id": "line-2",
+      "start_frame": 0,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 48.0,
+        "y": 145.0
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.16,
+                "x2": 0.3,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 8,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.16,
+                "x2": 0.3,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 24,
+              "value": 1.0
+            }
+          ],
+          "property": "opacity"
+        },
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.16,
+                "x2": 0.3,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 8,
+              "value": 84.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.16,
+                "x2": 0.3,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 24,
+              "value": 48.0
+            }
+          ],
+          "property": "x"
+        }
+      ],
+      "color": [
+        0.7607843279838562,
+        0.2549019753932953,
+        0.0470588244497776,
+        1.0
+      ],
+      "content": {
+        "font": "motion-font",
+        "max_width": 550.0,
+        "size": 54.0,
+        "text": "JUST RUST.",
+        "type": "text"
+      },
+      "end_frame": 90,
+      "id": "line-3",
+      "start_frame": 0,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 48.0,
+        "y": 214.0
+      }
+    }
+  ],
+  "name": "statement template",
+  "schema_version": 35,
+  "width": 640
+}

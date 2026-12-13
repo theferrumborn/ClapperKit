@@ -1,0 +1,3 @@
+Original RustVideo test asset, dual licensed under MIT or Apache-2.0 with the project.
+The locally generated receiver derives its base geometry from uv-box.glb.
+The generator authors the V-shaped grip normal map, tangent attributes and two-second key-light motion without external assets.

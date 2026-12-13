@@ -1,0 +1,192 @@
+[
+  {
+    "id": "scene",
+    "name": "A measure of morning / original nursery instruments",
+    "title": "A measure\nof morning.",
+    "subtitle": "Two small listeners. A little light in every leaf.",
+    "chapters": [
+      "01 / PUT DOWN ROOTS",
+      "02 / TURN TOWARD THE DAY"
+    ],
+    "width": 1920,
+    "height": 1080,
+    "seed": 131030,
+    "reveal_windows": [
+      [
+        3,
+        48
+      ],
+      [
+        54,
+        104
+      ],
+      [
+        110,
+        166
+      ]
+    ],
+    "chapter_frame": 190,
+    "blink_frame": 254,
+    "plants": [
+      {
+        "name": "DAWN GAUGE",
+        "height": 198.0,
+        "bend": -10.0,
+        "reach": 52.0,
+        "width": 30.0,
+        "lean": -5.0
+      },
+      {
+        "name": "DEW LISTENER",
+        "height": 166.0,
+        "bend": 12.0,
+        "reach": 48.0,
+        "width": 28.0,
+        "lean": 6.0
+      }
+    ],
+    "paper": [
+      0.95,
+      0.92,
+      0.84,
+      1.0
+    ],
+    "panel": [
+      0.99,
+      0.97,
+      0.91,
+      1.0
+    ],
+    "ink": [
+      0.13,
+      0.22,
+      0.19,
+      1.0
+    ],
+    "muted": [
+      0.38,
+      0.43,
+      0.35,
+      1.0
+    ],
+    "pigments": [
+      [
+        0.21,
+        0.43,
+        0.31,
+        1.0
+      ],
+      [
+        0.42,
+        0.61,
+        0.34,
+        1.0
+      ],
+      [
+        0.82,
+        0.38,
+        0.23,
+        1.0
+      ]
+    ]
+  },
+  {
+    "id": "moonhouse",
+    "name": "Slow light / original moonhouse nursery instruments",
+    "title": "Slow light.",
+    "subtitle": "Three quiet instruments for a growing evening.",
+    "chapters": [
+      "01 / KEEP A LITTLE LIGHT",
+      "02 / LEAN INTO EVENING"
+    ],
+    "width": 720,
+    "height": 960,
+    "seed": 131031,
+    "reveal_windows": [
+      [
+        3,
+        38
+      ],
+      [
+        44,
+        93
+      ],
+      [
+        100,
+        157
+      ]
+    ],
+    "chapter_frame": 200,
+    "blink_frame": 270,
+    "plants": [
+      {
+        "name": "MOON CUP",
+        "height": 150.0,
+        "bend": -7.0,
+        "reach": 37.0,
+        "width": 24.0,
+        "lean": -4.0
+      },
+      {
+        "name": "NIGHT NEEDLE",
+        "height": 206.0,
+        "bend": 5.0,
+        "reach": 35.0,
+        "width": 26.0,
+        "lean": 5.0
+      },
+      {
+        "name": "DUSK METER",
+        "height": 174.0,
+        "bend": -4.0,
+        "reach": 38.0,
+        "width": 24.0,
+        "lean": -6.0
+      }
+    ],
+    "paper": [
+      0.1,
+      0.14,
+      0.22,
+      1.0
+    ],
+    "panel": [
+      0.15,
+      0.2,
+      0.28,
+      1.0
+    ],
+    "ink": [
+      0.88,
+      0.91,
+      0.86,
+      1.0
+    ],
+    "muted": [
+      0.58,
+      0.67,
+      0.72,
+      1.0
+    ],
+    "pigments": [
+      [
+        0.37,
+        0.65,
+        0.65,
+        1.0
+      ],
+      [
+        0.62,
+        0.68,
+        0.8,
+        1.0
+      ],
+      [
+        0.88,
+        0.65,
+        0.35,
+        1.0
+      ]
+    ]
+  }
+]

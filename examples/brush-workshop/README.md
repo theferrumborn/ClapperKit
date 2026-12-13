@@ -1,0 +1,24 @@
+# The little nursery / original brush workshop
+
+Two independently authored nursery-instrument studies use one generic Rust generator and finite typed JSON packs. `scene.json` is a 1920×1080 daylight layout with two plants. `moonhouse.json` is a 720×960 evening layout with three different plants, different wording, palette, geometry and reveal/acting times. Both are silent 10-second, 300-frame, 30 FPS projects. The same generator accepts 1–8 packs with 1–3 plants each. No renderer branch recognizes a sample or theme ID.
+
+Each plant uses three sequential procedural `BrushStroke` paths: a stem, a returning left leaf and a returning right leaf. Soft elliptical dabs at opacity 0.48 overlap at local spacing 12 and normal-axis diameter 24–30. A leaf returns to its initial region, creating visible accumulation inside one stroke; differently tinted strokes also cross. Per-dab neutral RGB variation is [0.78,1], while continuous bilinear spatial value noise modulates pigment and alpha together. This is ordinary linear-premultiplied ordered source-over deposition. There are no prerendered brush textures, imported nib assets, fake SVG brush paintings or reference assets.
+
+The third stroke has a small topology-matched morph. All strokes use seven explicit stable control IDs and rational 12 Hz source boil with amplitude 0.35 local units. At output frames 0 and 1 the full scene is expected to match: reveals are empty, phase is zero and the remaining authored state is held. Frames 295 and 296 are a useful nonempty held drawing: all reveals/morphs are complete, the rig settled at frame 290, the blink ended, and both frames have boil phase floor(frame×12/30)=118. Subsequent reveal interpolation continues at the output clock. A simple data-only 2D rig tilts each plant for the second chapter and selects an explicit six-frame blink. The chapter caption changes separately with a short alpha ramp. Source/reveal geometry is local to each attached plant; rig mask placement is declared owner space, although these samples contain no masks.
+
+The artwork is rendered into an isolated **native 480×480 child canvas** and then placed in the output layout. This is a functional corpus with a deliberately bounded brush workload. The 1920×1080 output is **not a full-resolution painterly-style throughput benchmark**. The finite authoring bounds keep each path short and all six/nine strokes far below the 4096 potential-dab-per-stroke ceiling. Actual preparation/work/CPU/Metal measurements must be recorded separately; no estimate here certifies admission or performance.
+
+`*.expectations.json` records exact authored reveal endpoints, finite selected-frame state expectations at 0/60/150/299 and the shuffled seek order `[150,0,299,60,150,1,0,295,296,295]`. Repeated frames must reproduce their own bytes under identical backend/settings. These are expectations, not measured hashes, rendered-frame results or complete-storyboard inspection. Empty reveal at frame 0 is exact [0,0]; each completed reveal is exact [0,1]. The useful partial-build frame differs with pack timing.
+
+```sh
+cargo run --locked -p rve-cli --example create_brush_projects -- .tmp/scene13-corpus-reproduction
+cargo run --locked -p rve-cli --example create_brush_projects -- .tmp/scene13-corpus-custom examples/brush-workshop/packs.json
+rve preview examples/brush-workshop/scene.json --frame 150 --backend cpu --output .tmp/scene13-corpus-cpu-150.png
+rve preview examples/brush-workshop/scene.json --frame 150 --backend gpu --output .tmp/scene13-corpus-metal-150.png
+rve render examples/brush-workshop/scene.json --backend gpu --output .tmp/scene13-corpus-daylight.mp4 --speed 10 --quantizer 120 --threads 2
+artifacts/v3-release-bin/rve-verify-media .tmp/scene13-corpus-daylight.mp4 --expected-frames 300 --width 1920 --height 1080 --fps-num 30 --fps-den 1
+```
+
+Generation refuses an existing destination and opens generated scenes through ordinary immutable project admission. The commands above describe reproduction; they do not assert compilation, generation, CPU/Metal comparisons, exports, decode/PTS checks or timing results. Root font `assets/fonts/NotoSans-Regular.ttf` is reused unmodified with SIL OFL 1.1; its SHA-256 is `b85c38ecea8a7cfb39c24e395a4007474fa5a4fc864f6ee33309eb4948d232d5`, and the license is copied alongside it when generated.
+
+All geometry, plant/instrument concepts, composition, wording, colors, timing and poses were authored for this project. No PDoomVideo art/code/music, p5.brush assets/code or reference mascot was used. AI technical inspection of selected frames remains distinct from full-storyboard AI inspection and external human review. Human review is unperformed. This corpus does not certify physical pigment simulation, all painterly recipes, every original style/reference, full-resolution style performance, audio, or completion of the original Master goal.

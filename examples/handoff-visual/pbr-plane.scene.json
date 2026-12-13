@@ -1,0 +1,177 @@
+{
+  "schema_version": 35,
+  "name": "PBR reference plane",
+  "width": 160,
+  "height": 120,
+  "fps": {
+    "numerator": 12,
+    "denominator": 1
+  },
+  "duration_frames": 1,
+  "seed": 0,
+  "background": [
+    0.16,
+    0.17,
+    0.19,
+    1.0
+  ],
+  "fonts": [],
+  "layers": [
+    {
+      "id": "model",
+      "content": {
+        "type": "scene3d",
+        "scene": {
+          "width": 160,
+          "height": 120,
+          "clear_rgba": [
+            0.16,
+            0.17,
+            0.19,
+            1.0
+          ],
+          "samples": "fixed4",
+          "meshes": [
+            {
+              "id": "mesh0_p0",
+              "source": {
+                "type": "plane",
+                "size": [
+                  1.0,
+                  1.0
+                ]
+              }
+            }
+          ],
+          "materials": [
+            {
+              "id": "material0",
+              "base_rgba": [
+                0.95468706,
+                0.6262097,
+                0.34919018,
+                1.0
+              ],
+              "alpha": {
+                "type": "opaque"
+              },
+              "diffuse": 1.0,
+              "specular_rgb": [
+                0.04,
+                0.04,
+                0.04
+              ],
+              "shininess": 13.432096312566303,
+              "cull": "back",
+              "pbr": {
+                "metallic": 0.4,
+                "roughness": 0.5
+              }
+            }
+          ],
+          "objects": [
+            {
+              "id": "node0_p0",
+              "mesh": "mesh0_p0",
+              "material": "material0",
+              "transform": {
+                "translation": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_xyzw": [
+                  0.7071067811865476,
+                  0,
+                  0,
+                  0.7071067811865476
+                ],
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ]
+              },
+              "animations": {
+                "translation": [],
+                "scale": [],
+                "rotation": []
+              },
+              "casts_shadow": true,
+              "receives_shadow": true
+            }
+          ],
+          "camera": {
+            "pose": {
+              "translation": [
+                1.2621685312865296,
+                1.1771177040423118,
+                2.186140023902858
+              ],
+              "rotation_xyzw": [
+                -0.20906461293484896,
+                0.25268400030018495,
+                0.05601869420181802,
+                0.9430295273800398
+              ]
+            },
+            "animations": {
+              "translation": [],
+              "rotation": []
+            },
+            "projection": {
+              "type": "perspective",
+              "vertical_fov_degrees": 40.0
+            },
+            "near": 0.9596361855386567,
+            "far": 7.302646357292382
+          },
+          "ambient_rgb": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "lights": [
+            {
+              "id": "key",
+              "rotation_xyzw": [
+                -0.3033755722950362,
+                0.43390176451508783,
+                0.15792732687907507,
+                0.8335175344947354
+              ],
+              "rotation_keys": [],
+              "linear_rgb": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "intensity": 0.9,
+              "intensity_keys": [],
+              "shadow": {
+                "type": "none"
+              }
+            }
+          ]
+        }
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    }
+  ]
+}

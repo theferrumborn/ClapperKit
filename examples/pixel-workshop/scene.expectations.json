@@ -1,0 +1,198 @@
+{
+  "actors": 3,
+  "audio": false,
+  "authorship": "All rover indices, poses, tile data, words and direction independently authored in Rust; no reference assets or code copied",
+  "chart_appearance_first_frame": 90,
+  "chart_labels": [
+    "N1",
+    "N2",
+    "N3",
+    "N4"
+  ],
+  "chart_title": "CHARGE / TILE UNITS",
+  "chart_values_units": [
+    4,
+    7,
+    9,
+    12
+  ],
+  "cycle_range": {
+    "length": 4,
+    "start": 2
+  },
+  "different_pose_pair": [
+    0,
+    30
+  ],
+  "equal_semantic_frame_pair": [
+    0,
+    20
+  ],
+  "fps": {
+    "denominator": 1,
+    "numerator": 30
+  },
+  "frames": 300,
+  "integer_enlargement": 6,
+  "limits": "Whole storyboard is not asserted to loop. Only the palette has the exact 20-frame period; native shading is explicitly low resolution. No export/performance/human result is inferred.",
+  "native_size": [
+    320,
+    180
+  ],
+  "palette_cycle_hz": {
+    "denominator": 1,
+    "numerator": 6
+  },
+  "palette_loop_frames": 20,
+  "phase_oracle": [
+    {
+      "cycle_offset": 0,
+      "drawing_window": 0,
+      "frame": 0,
+      "held_tick": 0
+    },
+    {
+      "cycle_offset": 0,
+      "drawing_window": 0,
+      "frame": 4,
+      "held_tick": 0
+    },
+    {
+      "cycle_offset": 1,
+      "drawing_window": 0,
+      "frame": 5,
+      "held_tick": 1
+    },
+    {
+      "cycle_offset": 1,
+      "drawing_window": 0,
+      "frame": 9,
+      "held_tick": 1
+    },
+    {
+      "cycle_offset": 2,
+      "drawing_window": 0,
+      "frame": 10,
+      "held_tick": 2
+    },
+    {
+      "cycle_offset": 3,
+      "drawing_window": 0,
+      "frame": 15,
+      "held_tick": 3
+    },
+    {
+      "cycle_offset": 0,
+      "drawing_window": 0,
+      "frame": 20,
+      "held_tick": 4
+    },
+    {
+      "cycle_offset": 1,
+      "drawing_window": 0,
+      "frame": 29,
+      "held_tick": 5
+    },
+    {
+      "cycle_offset": 2,
+      "drawing_window": 1,
+      "frame": 30,
+      "held_tick": 6
+    },
+    {
+      "cycle_offset": 1,
+      "drawing_window": 4,
+      "frame": 149,
+      "held_tick": 29
+    },
+    {
+      "cycle_offset": 2,
+      "drawing_window": 5,
+      "frame": 150,
+      "held_tick": 30
+    },
+    {
+      "cycle_offset": 3,
+      "drawing_window": 9,
+      "frame": 299,
+      "held_tick": 59
+    }
+  ],
+  "pixel_text": {
+    "case": "uppercase",
+    "coverage": "per-text single-original-opaque-ink PaletteQuantize Binary threshold0.25 before owner composite",
+    "footer_y": 170,
+    "minimum_font_px": 9
+  },
+  "pose_hold_frames": 30,
+  "schema_version": 35,
+  "scope": "Original functional runtime fixture, not a completed recipe, human review or measured throughput",
+  "seconds": 10,
+  "shuffled_seek_order": [
+    20,
+    0,
+    5,
+    20,
+    30,
+    150
+  ],
+  "size": [
+    1920,
+    1080
+  ],
+  "sprite_native_size": [
+    32,
+    32
+  ],
+  "sprite_poses": 2,
+  "strict_palette_rgba8": [
+    [
+      14,
+      21,
+      43,
+      255
+    ],
+    [
+      66,
+      211,
+      220,
+      255
+    ],
+    [
+      118,
+      223,
+      132,
+      255
+    ],
+    [
+      255,
+      201,
+      80,
+      255
+    ],
+    [
+      248,
+      109,
+      114,
+      255
+    ],
+    [
+      248,
+      242,
+      218,
+      255
+    ],
+    [
+      187,
+      157,
+      237,
+      255
+    ],
+    [
+      36,
+      51,
+      76,
+      255
+    ]
+  ]
+}

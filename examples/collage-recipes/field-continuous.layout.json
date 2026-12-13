@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "cutouts": [
+    {
+      "layer": "r.field.a",
+      "pivot": [
+        95,
+        95
+      ],
+      "angles": [
+        {
+          "frame": 0,
+          "degrees": 0.0
+        },
+        {
+          "frame": 24,
+          "degrees": 8.0
+        },
+        {
+          "frame": 60,
+          "degrees": -6.0
+        },
+        {
+          "frame": 96,
+          "degrees": 0.0
+        },
+        {
+          "frame": 144,
+          "degrees": 6.0
+        },
+        {
+          "frame": 192,
+          "degrees": -8.0
+        },
+        {
+          "frame": 240,
+          "degrees": 3.0
+        },
+        {
+          "frame": 280,
+          "degrees": 0.0
+        }
+      ]
+    },
+    {
+      "layer": "r.field.b",
+      "pivot": [
+        42,
+        132
+      ],
+      "angles": [
+        {
+          "frame": 0,
+          "degrees": 0.0
+        },
+        {
+          "frame": 18,
+          "degrees": -9.0
+        },
+        {
+          "frame": 54,
+          "degrees": 6.0
+        },
+        {
+          "frame": 90,
+          "degrees": 0.0
+        },
+        {
+          "frame": 138,
+          "degrees": -5.0
+        },
+        {
+          "frame": 186,
+          "degrees": 8.0
+        },
+        {
+          "frame": 234,
+          "degrees": -4.0
+        },
+        {
+          "frame": 276,
+          "degrees": 0.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "background": [
+    0.062745101749897,
+    0.08235294371843338,
+    0.12941177189350128,
+    1.0
+  ],
+  "duration_frames": 60,
+  "fonts": [
+    {
+      "family": "Noto Sans",
+      "id": "motion-font",
+      "path": "assets/NotoSans-Regular.ttf"
+    }
+  ],
+  "fps": {
+    "denominator": 1,
+    "numerator": 30
+  },
+  "height": 1080,
+  "layers": [
+    {
+      "animations": [],
+      "color": [
+        0.9686274528503418,
+        0.9803921580314636,
+        0.9882352948188782,
+        1.0
+      ],
+      "content": {
+        "font": "motion-font",
+        "max_width": 1300.0,
+        "size": 56.0,
+        "text": "COUNTER / ROUNDED VALUES",
+        "type": "text"
+      },
+      "end_frame": 60,
+      "id": "count-heading",
+      "start_frame": 0,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 130.0,
+        "y": 105.0
+      }
+    },
+    {
+      "animations": [],
+      "color": [
+        0.5098039507865906,
+        0.7921568751335144,
+        0.729411780834198,
+        1.0
+      ],
+      "content": {
+        "height": 8.0,
+        "radius": 0.0,
+        "type": "rect",
+        "width": 1380.0
+      },
+      "end_frame": 60,
+      "id": "count-rule",
+      "start_frame": 0,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 130.0,
+        "y": 200.0
+      }
+    },
+    {
+      "animations": [],
+      "color": [
+        0.9686274528503418,
+        0.800000011920929,
+        0.40392157435417175,
+        1.0
+      ],
+      "content": {
+        "font": "motion-font",
+        "max_width": 1300.0,
+        "size": 230.0,
+        "text": "0%",
+        "type": "text"
+      },
+      "end_frame": 15,
+      "id": "count-value",
+      "start_frame": 0,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 155.0,
+        "y": 280.0
+      }
+    },
+    {
+      "animations": [],
+      "color": [
+        0.9686274528503418,
+        0.800000011920929,
+        0.40392157435417175,
+        1.0
+      ],
+      "content": {
+        "font": "motion-font",
+        "max_width": 1300.0,
+        "size": 230.0,
+        "text": "1%",
+        "type": "text"
+      },
+      "end_frame": 25,
+      "id": "count-value-count-1",
+      "start_frame": 15,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 155.0,
+        "y": 280.0
+      }
+    },
+    {
+      "animations": [],
+      "color": [
+        0.9686274528503418,
+        0.800000011920929,
+        0.40392157435417175,
+        1.0
+      ],
+      "content": {
+        "font": "motion-font",
+        "max_width": 1300.0,
+        "size": 230.0,
+        "text": "2%",
+        "type": "text"
+      },
+      "end_frame": 35,
+      "id": "count-value-count-2",
+      "start_frame": 25,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 155.0,
+        "y": 280.0
+      }
+    },
+    {
+      "animations": [],
+      "color": [
+        0.9686274528503418,
+        0.800000011920929,
+        0.40392157435417175,
+        1.0
+      ],
+      "content": {
+        "font": "motion-font",
+        "max_width": 1300.0,
+        "size": 230.0,
+        "text": "3%",
+        "type": "text"
+      },
+      "end_frame": 60,
+      "id": "count-value-count-3",
+      "start_frame": 35,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 155.0,
+        "y": 280.0
+      }
+    },
+    {
+      "animations": [],
+      "color": [
+        0.7137255072593689,
+        0.7764706015586853,
+        0.843137264251709,
+        1.0
+      ],
+      "content": {
+        "font": "motion-font",
+        "max_width": 1300.0,
+        "size": 48.0,
+        "text": "CHANGE AT FRAMES 15 / 25 / 35",
+        "type": "text"
+      },
+      "end_frame": 60,
+      "id": "count-note",
+      "start_frame": 0,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 135.0,
+        "y": 700.0
+      }
+    },
+    {
+      "animations": [],
+      "color": [
+        0.7137255072593689,
+        0.7764706015586853,
+        0.843137264251709,
+        1.0
+      ],
+      "content": {
+        "font": "motion-font",
+        "max_width": 1300.0,
+        "size": 40.0,
+        "text": "BEFORE 10  /  AFTER 40",
+        "type": "text"
+      },
+      "end_frame": 60,
+      "id": "count-window",
+      "start_frame": 0,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 135.0,
+        "y": 790.0
+      }
+    }
+  ],
+  "name": "Count thresholds",
+  "schema_version": 35,
+  "width": 1920
+}

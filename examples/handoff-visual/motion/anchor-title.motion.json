@@ -1,0 +1,88 @@
+{
+  "format_version": 1,
+  "name": "Measured title pivot",
+  "width": 640,
+  "height": 360,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "background": "#101521",
+  "theme": {
+    "text": "#f7fafc",
+    "accent": "#f7cc67",
+    "muted": "#b6c6d7"
+  },
+  "font": {
+    "path": "assets/NotoSans-Regular.ttf",
+    "family": "Noto Sans"
+  },
+  "scenes": [
+    {
+      "id": "rotation",
+      "duration_frames": 60,
+      "elements": [
+        {
+          "id": "plate",
+          "kind": "rect",
+          "x": 20,
+          "y": 20,
+          "width": 600,
+          "height": 320,
+          "color": "#182a3a",
+          "radius": 10
+        },
+        {
+          "id": "eyebrow",
+          "kind": "text",
+          "x": 48,
+          "y": 36,
+          "size": 18,
+          "text": "TYPE STUDY   /   LOCAL PIVOT",
+          "color": "accent"
+        },
+        {
+          "id": "guide",
+          "kind": "rect",
+          "x": 48,
+          "y": 266,
+          "width": 544,
+          "height": 2,
+          "color": "#567386"
+        },
+        {
+          "id": "title",
+          "kind": "text",
+          "text": "North\nAtlantic",
+          "x": 227,
+          "y": 75,
+          "size": 52,
+          "max_width": 340,
+          "color": "text",
+          "pivot": "center",
+          "enter": {
+            "kind": "rotate_in",
+            "duration_frames": 18,
+            "distance": 64,
+            "easing": "linear"
+          },
+          "exit": {
+            "kind": "rotate_out",
+            "duration_frames": 18,
+            "distance": 48,
+            "easing": "linear"
+          }
+        },
+        {
+          "id": "footer",
+          "kind": "text",
+          "x": 48,
+          "y": 286,
+          "size": 16,
+          "text": "NATIVE TEXT    /    30 FPS",
+          "color": "muted"
+        }
+      ]
+    }
+  ]
+}

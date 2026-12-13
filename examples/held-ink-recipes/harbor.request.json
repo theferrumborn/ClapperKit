@@ -1,0 +1,70 @@
+{
+  "authoring_version": 1,
+  "recipe": {
+    "id": "held-ink",
+    "revision": 1
+  },
+  "instance_id": "harbor",
+  "name": "Held ink harbor",
+  "canvas": {
+    "width": 640,
+    "height": 360,
+    "fps": {
+      "numerator": 30,
+      "denominator": 1
+    }
+  },
+  "timeline": {
+    "duration_frames": 300,
+    "events": {}
+  },
+  "content": {
+    "text": {
+      "title": "HELD / INK",
+      "footer": "ORIGINAL VECTOR STUDY  /  12 DRAWINGS PER SECOND"
+    },
+    "items": {}
+  },
+  "theme": {
+    "background": [
+      0.025,
+      0.04,
+      0.07,
+      1
+    ],
+    "text": [
+      0.95,
+      0.96,
+      0.92,
+      1
+    ],
+    "wake": [
+      0.65,
+      0.8,
+      0.85,
+      1
+    ],
+    "shell": [
+      0.2,
+      0.88,
+      0.72,
+      1
+    ],
+    "accent": [
+      0.98,
+      0.5,
+      0.24,
+      1
+    ]
+  },
+  "parameters": {},
+  "seed": 1969,
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "assets": []
+}

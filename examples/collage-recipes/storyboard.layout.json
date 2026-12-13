@@ -1,0 +1,4 @@
+{"version":1,"image":[0.1,0.08,0.4,0.5],"caption":[0.1,0.75,0.8],"font_size":0.04,"shots":[
+{"role":"opening","asset":"cut-a","caption_slot":"opening","matte_token":"first","start_event":"a_start","enter_end_event":"a_enter","exit_start_event":"a_exit","end_event":"a_end"},
+{"role":"change","asset":"cut-b","caption_slot":"change","matte_token":"second","start_event":"b_start","enter_end_event":"b_enter","exit_start_event":"b_exit","end_event":"b_end"},
+{"role":"resolve","asset":"cut-c","caption_slot":"resolve","matte_token":"third","start_event":"c_start","enter_end_event":"c_enter","exit_start_event":"c_exit","end_event":"c_end"}]}

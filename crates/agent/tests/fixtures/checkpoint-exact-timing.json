@@ -1,0 +1,72 @@
+{
+  "record_version": 1,
+  "status": {
+    "job_id": "fca01420892c5a5708da841d14b293ce",
+    "state": "completed",
+    "scene": "scene.json",
+    "output": "movie.mp4",
+    "content_hash": "a27082aa2d5fefcdc44d27d36d405a64bae56f16adea3968e04886f5d556583e",
+    "backend": "cpu",
+    "options": {
+      "speed": 10,
+      "quantizer": 100,
+      "threads": 2,
+      "fragment_frames": 30
+    },
+    "checkpoint": {
+      "version": 1,
+      "engine_build_identity": "0bf7bc3d17215ce496c2ef3836882b19cb3027f284a52b5b2c8c0c8a79f1abc7",
+      "source_identity": "c237efba0e494be4f8a299cf3eb3dbee256422f037582ba304eebd12b14eecca",
+      "width": 64,
+      "height": 64,
+      "fps_numerator": 60000,
+      "fps_denominator": 1001,
+      "duration_frames": 3,
+      "frames_encoded": 3,
+      "frames_requested": 3,
+      "cache_hits": 2,
+      "cache_misses": 1
+    },
+    "progress": {
+      "frames_encoded": 3,
+      "total_frames": 3,
+      "frames_requested": 3,
+      "cache_hits": 2,
+      "cache_misses": 1,
+      "rendered_output_frames": 1,
+      "temporal_samples_rendered": 1,
+      "gpu_readbacks": 0,
+      "max_temporal_buffer_bytes": 0,
+      "max_prepared_metadata_bytes": 10254,
+      "renderer_peak_admitted_gpu_bytes": 0
+    },
+    "stats": {
+      "frames_submitted": 3,
+      "frames_encoded": 3,
+      "bytes_written": 1127,
+      "elapsed_seconds": 0.219351875,
+      "fragments_written": 1,
+      "max_fragment_payload_bytes": 345,
+      "max_buffered_fragment_samples": 3,
+      "max_in_flight_frames": 3,
+      "frames_requested": 3,
+      "cache_hits": 2,
+      "cache_misses": 1,
+      "rendered_output_frames": 1,
+      "temporal_samples_rendered": 1,
+      "gpu_readbacks": 0,
+      "max_temporal_buffer_bytes": 0,
+      "max_prepared_metadata_bytes": 10254,
+      "renderer_peak_admitted_gpu_bytes": 0,
+      "render_seconds": 0.030850543,
+      "pixel_conversion_seconds": 0.008135958,
+      "encoder_seconds": 0.12624796,
+      "mux_seconds": 0.018710749000000002
+    },
+    "error": null,
+    "cancellation_requested": false,
+    "created_unix_ms": 1793433782294,
+    "updated_unix_ms": 1793433782581
+  },
+  "status_blake3": "256bccb1b1b3fc697ef024f571101c288152de98fad1512d3b8e4a64ab06fdc8"
+}

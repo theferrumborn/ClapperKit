@@ -1,0 +1,727 @@
+{
+  "schema_version": 35,
+  "name": "Archive counter / split edit",
+  "width": 640,
+  "height": 360,
+  "fps": {
+    "numerator": 24,
+    "denominator": 1
+  },
+  "duration_frames": 108,
+  "background": [
+    0.1882,
+    0.1843,
+    0.2196,
+    1
+  ],
+  "fonts": [],
+  "compositions": [
+    {
+      "id": "counter-wide",
+      "width": 640,
+      "height": 360,
+      "duration_frames": 60,
+      "background": [
+        0.1882,
+        0.1843,
+        0.2196,
+        1
+      ],
+      "layers": [
+        {
+          "id": "counter",
+          "content": {
+            "type": "rect",
+            "width": 720,
+            "height": 160
+          },
+          "transform": {
+            "x": 0,
+            "y": 205
+          },
+          "color": [
+            0.2196,
+            0.1843,
+            0.2039,
+            1
+          ]
+        },
+        {
+          "id": "shelf",
+          "content": {
+            "type": "rect",
+            "width": 720,
+            "height": 9
+          },
+          "transform": {
+            "x": 0,
+            "y": 105
+          },
+          "color": [
+            0.4,
+            0.3176,
+            0.2902,
+            1
+          ]
+        },
+        {
+          "id": "drawer-0",
+          "content": {
+            "type": "rect",
+            "width": 94,
+            "height": 87
+          },
+          "transform": {
+            "x": 2,
+            "y": 114
+          },
+          "color": [
+            0.3608,
+            0.3333,
+            0.3216,
+            1
+          ]
+        },
+        {
+          "id": "handle-0",
+          "content": {
+            "type": "rect",
+            "width": 26,
+            "height": 4
+          },
+          "transform": {
+            "x": 35,
+            "y": 144
+          },
+          "color": [
+            0.8235,
+            0.7137,
+            0.5529,
+            1
+          ]
+        },
+        {
+          "id": "drawer-1",
+          "content": {
+            "type": "rect",
+            "width": 94,
+            "height": 87
+          },
+          "transform": {
+            "x": 102,
+            "y": 114
+          },
+          "color": [
+            0.3608,
+            0.3333,
+            0.3216,
+            1
+          ]
+        },
+        {
+          "id": "handle-1",
+          "content": {
+            "type": "rect",
+            "width": 26,
+            "height": 4
+          },
+          "transform": {
+            "x": 135,
+            "y": 144
+          },
+          "color": [
+            0.8235,
+            0.7137,
+            0.5529,
+            1
+          ]
+        },
+        {
+          "id": "drawer-2",
+          "content": {
+            "type": "rect",
+            "width": 94,
+            "height": 87
+          },
+          "transform": {
+            "x": 202,
+            "y": 114
+          },
+          "color": [
+            0.3608,
+            0.3333,
+            0.3216,
+            1
+          ]
+        },
+        {
+          "id": "handle-2",
+          "content": {
+            "type": "rect",
+            "width": 26,
+            "height": 4
+          },
+          "transform": {
+            "x": 235,
+            "y": 144
+          },
+          "color": [
+            0.8235,
+            0.7137,
+            0.5529,
+            1
+          ]
+        },
+        {
+          "id": "drawer-3",
+          "content": {
+            "type": "rect",
+            "width": 94,
+            "height": 87
+          },
+          "transform": {
+            "x": 302,
+            "y": 114
+          },
+          "color": [
+            0.3608,
+            0.3333,
+            0.3216,
+            1
+          ]
+        },
+        {
+          "id": "handle-3",
+          "content": {
+            "type": "rect",
+            "width": 26,
+            "height": 4
+          },
+          "transform": {
+            "x": 335,
+            "y": 144
+          },
+          "color": [
+            0.8235,
+            0.7137,
+            0.5529,
+            1
+          ]
+        },
+        {
+          "id": "drawer-4",
+          "content": {
+            "type": "rect",
+            "width": 94,
+            "height": 87
+          },
+          "transform": {
+            "x": 402,
+            "y": 114
+          },
+          "color": [
+            0.3608,
+            0.3333,
+            0.3216,
+            1
+          ]
+        },
+        {
+          "id": "handle-4",
+          "content": {
+            "type": "rect",
+            "width": 26,
+            "height": 4
+          },
+          "transform": {
+            "x": 435,
+            "y": 144
+          },
+          "color": [
+            0.8235,
+            0.7137,
+            0.5529,
+            1
+          ]
+        },
+        {
+          "id": "drawer-5",
+          "content": {
+            "type": "rect",
+            "width": 94,
+            "height": 87
+          },
+          "transform": {
+            "x": 502,
+            "y": 114
+          },
+          "color": [
+            0.3608,
+            0.3333,
+            0.3216,
+            1
+          ]
+        },
+        {
+          "id": "handle-5",
+          "content": {
+            "type": "rect",
+            "width": 26,
+            "height": 4
+          },
+          "transform": {
+            "x": 535,
+            "y": 144
+          },
+          "color": [
+            0.8235,
+            0.7137,
+            0.5529,
+            1
+          ]
+        },
+        {
+          "id": "drawer-6",
+          "content": {
+            "type": "rect",
+            "width": 94,
+            "height": 87
+          },
+          "transform": {
+            "x": 602,
+            "y": 114
+          },
+          "color": [
+            0.3608,
+            0.3333,
+            0.3216,
+            1
+          ]
+        },
+        {
+          "id": "handle-6",
+          "content": {
+            "type": "rect",
+            "width": 26,
+            "height": 4
+          },
+          "transform": {
+            "x": 635,
+            "y": 144
+          },
+          "color": [
+            0.8235,
+            0.7137,
+            0.5529,
+            1
+          ]
+        },
+        {
+          "id": "envelope",
+          "content": {
+            "type": "rect",
+            "width": 116,
+            "height": 62
+          },
+          "transform": {
+            "x": 210,
+            "y": 218
+          },
+          "color": [
+            0.902,
+            0.8039,
+            0.6588,
+            1
+          ],
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 210,
+                  "easing": {
+                    "type": "linear"
+                  }
+                },
+                {
+                  "frame": 48,
+                  "value": 378,
+                  "easing": {
+                    "type": "linear"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fold",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "archive-stamp",
+                "path_id": "flap"
+              },
+              "fill": false,
+              "stroke": {
+                "width": 0.7,
+                "line_cap": "round",
+                "line_join": "round",
+                "miter_limit": 4
+              }
+            }
+          },
+          "transform": {
+            "x": 216,
+            "y": 223,
+            "scale_x": 1.04,
+            "scale_y": 0.9
+          },
+          "color": [
+            0.7098,
+            0.6314,
+            0.5137,
+            1
+          ],
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 216,
+                  "easing": {
+                    "type": "linear"
+                  }
+                },
+                {
+                  "frame": 48,
+                  "value": 384,
+                  "easing": {
+                    "type": "linear"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "seal",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "archive-stamp",
+                "path_id": "wax"
+              },
+              "fill": true
+            }
+          },
+          "transform": {
+            "x": 262,
+            "y": 240,
+            "scale_x": 0.22,
+            "scale_y": 0.22
+          },
+          "color": [
+            0.549,
+            0.2235,
+            0.1804,
+            1
+          ],
+          "animations": [
+            {
+              "property": "x",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 262,
+                  "easing": {
+                    "type": "linear"
+                  }
+                },
+                {
+                  "frame": 48,
+                  "value": 430,
+                  "easing": {
+                    "type": "linear"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "position": [
+          320,
+          180,
+          -100
+        ],
+        "projection": {
+          "type": "orthographic",
+          "pixels_per_unit": 1
+        },
+        "near": 1,
+        "far": 500,
+        "animations": [
+          {
+            "property": "x",
+            "keyframes": [
+              {
+                "frame": 0,
+                "value": 320,
+                "easing": {
+                  "type": "linear"
+                }
+              },
+              {
+                "frame": 32,
+                "value": 320,
+                "easing": {
+                  "type": "linear"
+                }
+              },
+              {
+                "frame": 48,
+                "value": 376,
+                "easing": {
+                  "type": "linear"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "seal-insert",
+      "width": 640,
+      "height": 360,
+      "duration_frames": 48,
+      "background": [
+        0.2196,
+        0.1843,
+        0.2039,
+        1
+      ],
+      "layers": [
+        {
+          "id": "paper",
+          "content": {
+            "type": "rect",
+            "width": 510,
+            "height": 290
+          },
+          "transform": {
+            "x": 65,
+            "y": 34
+          },
+          "color": [
+            0.902,
+            0.8039,
+            0.6588,
+            1
+          ]
+        },
+        {
+          "id": "fold-edge",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "archive-stamp",
+                "path_id": "flap"
+              },
+              "fill": false,
+              "stroke": {
+                "width": 0.7,
+                "line_cap": "round",
+                "line_join": "round",
+                "miter_limit": 4
+              }
+            }
+          },
+          "transform": {
+            "x": 85,
+            "y": 65,
+            "scale_x": 4.7,
+            "scale_y": 4.1
+          },
+          "color": [
+            0.7098,
+            0.6314,
+            0.5137,
+            1
+          ]
+        },
+        {
+          "id": "wax",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "archive-stamp",
+                "path_id": "wax"
+              },
+              "fill": true
+            }
+          },
+          "transform": {
+            "x": 280,
+            "y": 128
+          },
+          "color": [
+            0.549,
+            0.2235,
+            0.1804,
+            1
+          ]
+        },
+        {
+          "id": "imprint",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "archive-stamp",
+                "path_id": "stamp"
+              },
+              "fill": false,
+              "stroke": {
+                "width": 2,
+                "line_cap": "round",
+                "line_join": "round",
+                "miter_limit": 4
+              }
+            }
+          },
+          "transform": {
+            "x": 280,
+            "y": 128
+          },
+          "color": [
+            0.3451,
+            0.1765,
+            0.1804,
+            1
+          ]
+        },
+        {
+          "id": "sprig",
+          "transform": {
+            "x": 280,
+            "y": 128
+          },
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "archive-stamp",
+                "path_id": "sprig"
+              },
+              "fill": false,
+              "stroke": {
+                "width": 2,
+                "line_cap": "round",
+                "line_join": "round",
+                "miter_limit": 4
+              }
+            }
+          },
+          "color": [
+            0.96,
+            0.67,
+            0.43,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "layers": [
+    {
+      "id": "counter-wide",
+      "start_frame": 0,
+      "end_frame": 60,
+      "content": {
+        "type": "composition",
+        "composition": "counter-wide"
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "seal-insert",
+      "start_frame": 60,
+      "end_frame": 108,
+      "content": {
+        "type": "composition",
+        "composition": "seal-insert"
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "audio": {
+    "sample_rate": 24000,
+    "channels": 1,
+    "assets": [
+      {
+        "id": "paper-slide",
+        "path": "paper-slide.wav"
+      },
+      {
+        "id": "drawer-rattle",
+        "path": "drawer-rattle.wav"
+      }
+    ],
+    "tracks": [
+      {
+        "id": "paper-slide",
+        "asset": "paper-slide",
+        "start_frame": 40,
+        "end_frame": 68,
+        "channel_map": [
+          [
+            1
+          ]
+        ]
+      },
+      {
+        "id": "drawer-rattle",
+        "asset": "drawer-rattle",
+        "start_frame": 52,
+        "end_frame": 84,
+        "channel_map": [
+          [
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  "assets": [
+    {
+      "id": "archive-stamp",
+      "kind": "svg",
+      "path": "seal.svg"
+    }
+  ]
+}

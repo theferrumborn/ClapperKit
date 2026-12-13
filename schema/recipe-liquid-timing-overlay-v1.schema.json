@@ -1,0 +1,120 @@
+{
+  "$defs": {
+    "FrameExpr": {
+      "description": "An exact owner-local frame expression, without implicit conversion from root time.\n`EndBefore` subtracts from the request's shared `duration_frames`; it does not infer a\ngroup's visible length. Nested ordinary Scene composition clocks retain their existing semantics.",
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "properties": {
+            "frame": {
+              "format": "uint64",
+              "minimum": 0,
+              "type": "integer"
+            },
+            "type": {
+              "const": "frame",
+              "type": "string"
+            }
+          },
+          "required": [
+            "type",
+            "frame"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "offset": {
+              "default": 0,
+              "format": "int64",
+              "type": "integer"
+            },
+            "type": {
+              "const": "event",
+              "type": "string"
+            }
+          },
+          "required": [
+            "type",
+            "name"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "frames": {
+              "format": "uint64",
+              "minimum": 0,
+              "type": "integer"
+            },
+            "type": {
+              "const": "end_before",
+              "type": "string"
+            }
+          },
+          "required": [
+            "type",
+            "frames"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "LiquidTrackTiming": {
+      "additionalProperties": false,
+      "properties": {
+        "frames": {
+          "items": {
+            "$ref": "#/$defs/FrameExpr"
+          },
+          "maxItems": 64,
+          "minItems": 2,
+          "type": "array"
+        },
+        "role_path": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 32,
+          "minItems": 1,
+          "type": "array"
+        }
+      },
+      "required": [
+        "role_path",
+        "frames"
+      ],
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "A separate input contract for retiming all animated blob tracks in selected liquid layers.",
+  "properties": {
+    "bindings": {
+      "items": {
+        "$ref": "#/$defs/LiquidTrackTiming"
+      },
+      "maxItems": 64,
+      "minItems": 1,
+      "type": "array"
+    },
+    "timing_version": {
+      "format": "uint32",
+      "maximum": 1,
+      "minimum": 1,
+      "type": "integer"
+    }
+  },
+  "required": [
+    "timing_version",
+    "bindings"
+  ],
+  "title": "LiquidTimingOverlay",
+  "type": "object"
+}

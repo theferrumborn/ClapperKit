@@ -1,0 +1,213 @@
+{
+  "format_version": 1,
+  "name": "Agent Motion Demo",
+  "width": 640,
+  "height": 360,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "background": "#0b0b0f",
+  "theme": {
+    "text": "#f5f5f0",
+    "accent": "#ffb76b",
+    "muted": "#8a8f98"
+  },
+  "font": {
+    "path": "assets/NotoSans-Regular.ttf",
+    "family": "Noto Sans"
+  },
+  "audio": {
+    "path": "pulse.wav"
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "duration_frames": 60,
+      "elements": [
+        {
+          "id": "intro-title",
+          "kind": "text",
+          "text": "AGENT / MOTION",
+          "x": 48,
+          "y": 92,
+          "size": 58,
+          "max_width": 560.0,
+          "color": "text",
+          "enter": {
+            "kind": "slide_up",
+            "duration_frames": 18
+          }
+        },
+        {
+          "id": "intro-sub",
+          "kind": "text",
+          "text": "A PURE-RUST MOTION GRAPHICS DEMO",
+          "x": 50,
+          "y": 170,
+          "size": 17,
+          "max_width": 560.0,
+          "color": "muted",
+          "enter": {
+            "kind": "fade",
+            "duration_frames": 14,
+            "delay_frames": 5
+          }
+        },
+        {
+          "id": "intro-rule",
+          "kind": "rect",
+          "x": 50,
+          "y": 215,
+          "width": 120,
+          "height": 5,
+          "radius": 2.5,
+          "color": "accent",
+          "animate": [
+            {
+              "property": "x",
+              "from": 50.0,
+              "to": 300.0,
+              "start_frame": 10,
+              "end_frame": 52,
+              "easing": "ease_in_out"
+            }
+          ],
+          "reactive": {
+            "property": "scale_y",
+            "amount": 0.8
+          }
+        }
+      ]
+    },
+    {
+      "id": "statement",
+      "duration_frames": 60,
+      "transition": {
+        "kind": "slide_left",
+        "frames": 15
+      },
+      "elements": [
+        {
+          "id": "s1",
+          "kind": "text",
+          "text": "NO BROWSER.",
+          "x": 48,
+          "y": 86,
+          "size": 46,
+          "max_width": 560.0,
+          "color": "text",
+          "enter": {
+            "kind": "slide_left",
+            "duration_frames": 14
+          }
+        },
+        {
+          "id": "s2",
+          "kind": "text",
+          "text": "NO NODE.",
+          "x": 48,
+          "y": 148,
+          "size": 46,
+          "max_width": 560.0,
+          "color": "text",
+          "enter": {
+            "kind": "slide_left",
+            "duration_frames": 14,
+            "delay_frames": 4
+          }
+        },
+        {
+          "id": "s3",
+          "kind": "text",
+          "text": "JUST RUST.",
+          "x": 48,
+          "y": 210,
+          "size": 46,
+          "max_width": 560.0,
+          "color": "accent",
+          "enter": {
+            "kind": "slide_left",
+            "duration_frames": 14,
+            "delay_frames": 8
+          }
+        }
+      ],
+      "captions": [
+        {
+          "text": "ignored",
+          "start_frame": 0,
+          "end_frame": 58,
+          "words": [
+            {
+              "text": "NO",
+              "start_frame": 2,
+              "end_frame": 16
+            },
+            {
+              "text": "BROWSER.",
+              "start_frame": 16,
+              "end_frame": 30
+            },
+            {
+              "text": "NO",
+              "start_frame": 30,
+              "end_frame": 42
+            },
+            {
+              "text": "NODE.",
+              "start_frame": 42,
+              "end_frame": 58
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "duration_frames": 45,
+      "transition": {
+        "kind": "zoom",
+        "frames": 12
+      },
+      "elements": [
+        {
+          "id": "outro-title",
+          "kind": "text",
+          "text": "PURE RUST.",
+          "x": 48,
+          "y": 140,
+          "size": 58,
+          "max_width": 560.0,
+          "color": "accent",
+          "enter": {
+            "kind": "scale_in",
+            "duration_frames": 16
+          }
+        },
+        {
+          "id": "outro-sub",
+          "kind": "text",
+          "text": "NO HTML. NO JS. NO BROWSER.",
+          "x": 50,
+          "y": 220,
+          "size": 16,
+          "max_width": 560.0,
+          "color": "muted",
+          "enter": {
+            "kind": "fade",
+            "duration_frames": 12,
+            "delay_frames": 6
+          }
+        }
+      ],
+      "captions": [
+        {
+          "text": "Built and rendered offline.",
+          "start_frame": 8,
+          "end_frame": 40
+        }
+      ]
+    }
+  ]
+}

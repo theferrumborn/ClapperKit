@@ -1,0 +1,120 @@
+{
+  "authoring_version": 1,
+  "recipe": {
+    "id": "hud-telemetry",
+    "revision": 1
+  },
+  "instance_id": "relay",
+  "name": "Relay telemetry",
+  "canvas": {
+    "width": 640,
+    "height": 360,
+    "fps": {
+      "numerator": 30,
+      "denominator": 1
+    }
+  },
+  "timeline": {
+    "duration_frames": 300,
+    "events": {
+      "headline_in": 30,
+      "cards_in": 70
+    }
+  },
+  "content": {
+    "text": {
+      "eyebrow": "RELAY / 07",
+      "title": "SIGNAL STATUS",
+      "subtitle": "Fictional station telemetry",
+      "footer": "ORIGINAL TELEMETRY STUDY / 01"
+    },
+    "items": {
+      "channels": [
+        {
+          "id": "link",
+          "text": {
+            "label": "LINK"
+          },
+          "numbers": {
+            "y": 0.39,
+            "label_y": 0.42200000000000004,
+            "bar_y": 0.438,
+            "value": 0.83
+          }
+        },
+        {
+          "id": "power",
+          "text": {
+            "label": "POWER"
+          },
+          "numbers": {
+            "y": 0.55,
+            "label_y": 0.5820000000000001,
+            "bar_y": 0.5980000000000001,
+            "value": 0.61
+          }
+        },
+        {
+          "id": "buffer",
+          "text": {
+            "label": "BUFFER"
+          },
+          "numbers": {
+            "y": 0.71,
+            "label_y": 0.742,
+            "bar_y": 0.758,
+            "value": 0.42
+          }
+        }
+      ]
+    }
+  },
+  "theme": {
+    "background": [
+      0.025,
+      0.055,
+      0.08,
+      1
+    ],
+    "primary": [
+      0.9,
+      0.98,
+      0.98,
+      1
+    ],
+    "accent": [
+      0.17,
+      0.9,
+      0.84,
+      1
+    ],
+    "muted": [
+      0.48,
+      0.68,
+      0.72,
+      1
+    ],
+    "panel": [
+      0.07,
+      0.14,
+      0.18,
+      1
+    ],
+    "track": [
+      0.14,
+      0.24,
+      0.27,
+      1
+    ]
+  },
+  "parameters": {},
+  "seed": 3411,
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "assets": []
+}

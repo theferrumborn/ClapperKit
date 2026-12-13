@@ -1,0 +1,465 @@
+{
+  "schema_version": 35,
+  "name": "Ridge: original line landmarks with derived audible cues",
+  "width": 640,
+  "height": 360,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "duration_frames": 300,
+  "seed": 414,
+  "background": [
+    0.025,
+    0.055,
+    0.075,
+    1.0
+  ],
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "assets": [
+    {
+      "id": "drawing",
+      "path": "assets/ridge.svg",
+      "kind": "svg"
+    }
+  ],
+  "audio": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "assets": [
+      {
+        "id": "ridge-cue",
+        "path": "assets/ridge-cues.wav"
+      }
+    ],
+    "tracks": [
+      {
+        "id": "landmark-0",
+        "asset": "ridge-cue",
+        "start_frame": 86,
+        "end_frame": 89,
+        "source_start_sample": 0,
+        "source_end_sample": 4800,
+        "gain": 1.0,
+        "fade_in_samples": 0,
+        "fade_out_samples": 0,
+        "loop": false,
+        "channel_map": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "landmark-1",
+        "asset": "ridge-cue",
+        "start_frame": 113,
+        "end_frame": 116,
+        "source_start_sample": 0,
+        "source_end_sample": 4800,
+        "gain": 1.0,
+        "fade_in_samples": 0,
+        "fade_out_samples": 0,
+        "loop": false,
+        "channel_map": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "landmark-2",
+        "asset": "ridge-cue",
+        "start_frame": 150,
+        "end_frame": 153,
+        "source_start_sample": 0,
+        "source_end_sample": 4800,
+        "gain": 1.0,
+        "fade_in_samples": 0,
+        "fade_out_samples": 0,
+        "loop": false,
+        "channel_map": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    ],
+    "word_cues": [
+      {
+        "text": "line endpoint 1",
+        "start_sample": 137600,
+        "end_sample": 142400
+      },
+      {
+        "text": "line endpoint 2",
+        "start_sample": 180800,
+        "end_sample": 185600
+      },
+      {
+        "text": "line endpoint 3",
+        "start_sample": 240000,
+        "end_sample": 244800
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "r.ridge.eyebrow",
+      "content": {
+        "type": "text",
+        "text": "FIELD / 01",
+        "font": "sans",
+        "size": 12.6,
+        "max_width": 249.6
+      },
+      "color": [
+        0.22,
+        0.88,
+        0.75,
+        1.0
+      ],
+      "transform": {
+        "x": 44.8,
+        "y": 36.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.ridge.headline",
+      "content": {
+        "type": "composition",
+        "composition": "c.r.ridge.headline"
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 25,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.ridge.drawing",
+      "content": {
+        "type": "vector",
+        "shape": {
+          "source": {
+            "type": "svg_path",
+            "asset": "drawing",
+            "path_id": "trace"
+          },
+          "fill": false,
+          "stroke": {
+            "width": 4.0,
+            "line_cap": "round",
+            "line_join": "round",
+            "miter_limit": 4.0,
+            "dash_array": [],
+            "dash_offset": 0.0
+          },
+          "reveal": {
+            "keyframes": [
+              {
+                "frame": 10,
+                "range": {
+                  "start": 0.0,
+                  "end": 0.0
+                },
+                "easing": {
+                  "type": "linear"
+                }
+              },
+              {
+                "frame": 150,
+                "range": {
+                  "start": 0.0,
+                  "end": 1.0
+                },
+                "easing": {
+                  "type": "linear"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "color": [
+        0.22,
+        0.88,
+        0.75,
+        1.0
+      ],
+      "transform": {
+        "x": 332.8,
+        "y": 100.8,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.ridge.footer",
+      "content": {
+        "type": "text",
+        "text": "LINE STUDY / ORIGINAL GEOMETRY",
+        "font": "sans",
+        "size": 10.08,
+        "max_width": 524.8
+      },
+      "color": [
+        0.58,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "transform": {
+        "x": 44.8,
+        "y": 327.6,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "cue-surround",
+      "content": {
+        "type": "rect",
+        "width": 48.0,
+        "height": 32.0,
+        "radius": 0.0
+      },
+      "color": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "transform": {
+        "x": 584.0,
+        "y": 8.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "cue-0",
+      "content": {
+        "type": "rect",
+        "width": 32.0,
+        "height": 16.0,
+        "radius": 0.0
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 592.0,
+        "y": 16.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 86,
+      "end_frame": 89
+    },
+    {
+      "id": "cue-1",
+      "content": {
+        "type": "rect",
+        "width": 32.0,
+        "height": 16.0,
+        "radius": 0.0
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 592.0,
+        "y": 16.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 113,
+      "end_frame": 116
+    },
+    {
+      "id": "cue-2",
+      "content": {
+        "type": "rect",
+        "width": 32.0,
+        "height": 16.0,
+        "radius": 0.0
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 592.0,
+        "y": 16.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 150,
+      "end_frame": 153
+    }
+  ],
+  "compositions": [
+    {
+      "id": "c.r.ridge.headline",
+      "width": 640,
+      "height": 360,
+      "duration_frames": 300,
+      "seed": 6226903215260533268,
+      "background": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layers": [
+        {
+          "id": "r.ridge.headline.title",
+          "content": {
+            "type": "text",
+            "text": "FOLLOW\nTHE RIDGE",
+            "font": "sans",
+            "size": 28.8,
+            "max_width": 256.0
+          },
+          "color": [
+            0.95,
+            0.97,
+            0.95,
+            1.0
+          ],
+          "transform": {
+            "x": 44.8,
+            "y": 79.2,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "r.ridge.headline.subtitle",
+          "content": {
+            "type": "text",
+            "text": "An original contour study.",
+            "font": "sans",
+            "size": 13.32,
+            "max_width": 243.2
+          },
+          "color": [
+            0.58,
+            0.7,
+            0.7,
+            1.0
+          ],
+          "transform": {
+            "x": 44.8,
+            "y": 187.2,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        }
+      ]
+    }
+  ]
+}

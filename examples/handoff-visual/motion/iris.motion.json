@@ -1,0 +1,210 @@
+{
+  "format_version": 1,
+  "name": "Transition iris",
+  "width": 1920,
+  "height": 1080,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "background": "#101521",
+  "theme": {
+    "text": "#f7fafc",
+    "accent": "#f7cc67",
+    "muted": "#b6c6d7"
+  },
+  "font": {
+    "path": "assets/NotoSans-Regular.ttf",
+    "family": "Noto Sans"
+  },
+  "scenes": [
+    {
+      "id": "outgoing",
+      "duration_frames": 90,
+      "elements": [
+        {
+          "id": "a-bg",
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080,
+          "color": "#193b55"
+        },
+        {
+          "id": "a-bar",
+          "kind": "rect",
+          "x": 100,
+          "y": 90,
+          "width": 14,
+          "height": 180,
+          "color": "#89d8c3"
+        },
+        {
+          "id": "a-title",
+          "kind": "text",
+          "text": "SCENE A",
+          "x": 145,
+          "y": 90,
+          "size": 116,
+          "max_width": 1300,
+          "color": "text"
+        },
+        {
+          "id": "a-subtitle",
+          "kind": "text",
+          "text": "OUTGOING / BLUE",
+          "x": 148,
+          "y": 245,
+          "size": 38,
+          "max_width": 1300,
+          "color": "text"
+        },
+        {
+          "id": "a-left",
+          "kind": "rect",
+          "x": 100,
+          "y": 760,
+          "width": 300,
+          "height": 140,
+          "color": "#89d8c3"
+        },
+        {
+          "id": "a-lt",
+          "kind": "text",
+          "text": "LEFT",
+          "x": 135,
+          "y": 790,
+          "size": 42,
+          "max_width": 1300,
+          "color": "#101521"
+        },
+        {
+          "id": "a-right",
+          "kind": "rect",
+          "x": 1440,
+          "y": 560,
+          "width": 360,
+          "height": 230,
+          "color": "#89d8c3"
+        },
+        {
+          "id": "a-rt",
+          "kind": "text",
+          "text": "RIGHT",
+          "x": 1480,
+          "y": 625,
+          "size": 42,
+          "max_width": 1300,
+          "color": "#101521"
+        },
+        {
+          "id": "a-footer",
+          "kind": "text",
+          "text": "TOP / BOTTOM / EDGE REFERENCE",
+          "x": 105,
+          "y": 965,
+          "size": 31,
+          "max_width": 1300,
+          "color": "text"
+        }
+      ]
+    },
+    {
+      "id": "incoming",
+      "duration_frames": 90,
+      "transition": {
+        "kind": "iris",
+        "frames": 30
+      },
+      "elements": [
+        {
+          "id": "b-bg",
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080,
+          "color": "#734129"
+        },
+        {
+          "id": "b-bar",
+          "kind": "rect",
+          "x": 100,
+          "y": 90,
+          "width": 14,
+          "height": 180,
+          "color": "#f7cc67"
+        },
+        {
+          "id": "b-title",
+          "kind": "text",
+          "text": "SCENE B",
+          "x": 145,
+          "y": 90,
+          "size": 116,
+          "max_width": 1300,
+          "color": "text"
+        },
+        {
+          "id": "b-subtitle",
+          "kind": "text",
+          "text": "INCOMING / AMBER",
+          "x": 148,
+          "y": 245,
+          "size": 38,
+          "max_width": 1300,
+          "color": "text"
+        },
+        {
+          "id": "b-left",
+          "kind": "rect",
+          "x": 100,
+          "y": 760,
+          "width": 300,
+          "height": 140,
+          "color": "#f7cc67"
+        },
+        {
+          "id": "b-lt",
+          "kind": "text",
+          "text": "LEFT",
+          "x": 135,
+          "y": 790,
+          "size": 42,
+          "max_width": 1300,
+          "color": "#101521"
+        },
+        {
+          "id": "b-right",
+          "kind": "rect",
+          "x": 1440,
+          "y": 560,
+          "width": 360,
+          "height": 230,
+          "color": "#f7cc67"
+        },
+        {
+          "id": "b-rt",
+          "kind": "text",
+          "text": "RIGHT",
+          "x": 1480,
+          "y": 625,
+          "size": 42,
+          "max_width": 1300,
+          "color": "#101521"
+        },
+        {
+          "id": "b-footer",
+          "kind": "text",
+          "text": "TOP / BOTTOM / EDGE REFERENCE",
+          "x": 105,
+          "y": 965,
+          "size": 31,
+          "max_width": 1300,
+          "color": "text"
+        }
+      ]
+    }
+  ]
+}

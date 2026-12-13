@@ -1,0 +1,74 @@
+{
+  "schema_version": 2,
+  "name": "Original paint and compositing laboratory",
+  "width": 320, "height": 180,
+  "fps": { "numerator": 60, "denominator": 1 },
+  "duration_frames": 12, "seed": 42,
+  "background": [0.0, 0.0, 0.0, 0.0],
+  "fonts": [
+    { "id": "latin", "path": "assets/fonts/NotoSans-Regular.ttf", "family": "Noto Sans" }
+  ],
+  "assets": [
+    { "id": "emblem", "path": "crates/render/tests/fixtures/emblem.svg", "kind": "svg" },
+    { "id": "tile", "path": "crates/render/tests/fixtures/alpha-tile.png", "kind": "png" }
+  ],
+  "layers": [
+    {
+      "id": "panel",
+      "content": { "type": "rect", "width": 296.0, "height": 156.0, "radius": 16.0 },
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transform": { "x": 12.0, "y": 12.0 },
+      "gradient": { "type": "linear", "start": [0.0, 0.0], "end": [296.0, 156.0], "stops": [
+        { "offset": 0.0, "color": [0.04, 0.08, 0.17, 0.95] },
+        { "offset": 0.55, "color": [0.10, 0.19, 0.30, 0.75] },
+        { "offset": 1.0, "color": [0.04, 0.08, 0.17, 0.20] }
+      ] }
+    },
+    {
+      "id": "svg-glow",
+      "content": { "type": "svg", "asset": "emblem", "width": 96.0, "height": 96.0 },
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transform": { "x": 24.0, "y": 32.0 },
+      "effects": [ { "type": "glow", "sigma": 4.0, "color": [0.1, 0.85, 1.0, 0.8], "intensity": 1.2 } ],
+      "mask": {
+        "content": { "type": "circle", "radius": 47.0 },
+        "transform": { "x": 72.0, "y": 80.0 },
+        "animations": [ { "property": "x", "keyframes": [
+          { "frame": 0, "value": 68.0, "easing": { "type": "linear" } },
+          { "frame": 11, "value": 76.0, "easing": { "type": "linear" } }
+        ] } ],
+        "invert": false
+      }
+    },
+    {
+      "id": "png-fade",
+      "content": { "type": "image", "asset": "tile", "width": 88.0, "height": 88.0 },
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transform": { "x": 152.0, "y": 40.0, "rotation_degrees": 9.0, "opacity": 0.95 },
+      "gradient": { "type": "linear", "start": [0.0, 0.0], "end": [88.0, 88.0], "stops": [
+        { "offset": 0.0, "color": [1.0, 1.0, 1.0, 1.0] },
+        { "offset": 1.0, "color": [1.0, 1.0, 1.0, 0.05] }
+      ] },
+      "effects": [ { "type": "blur", "sigma": 0.8 } ]
+    },
+    {
+      "id": "radial-halo",
+      "content": { "type": "circle", "radius": 30.0 },
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transform": { "x": 268.0, "y": 94.0 },
+      "gradient": { "type": "radial", "center": [0.0, 0.0], "radius": 30.0, "stops": [
+        { "offset": 0.0, "color": [1.0, 0.7, 0.15, 1.0] },
+        { "offset": 0.55, "color": [1.0, 0.25, 0.30, 0.6] },
+        { "offset": 1.0, "color": [0.2, 0.05, 0.8, 0.0] }
+      ] },
+      "effects": [ { "type": "blur", "sigma": 1.2 } ],
+      "mask": { "content": { "type": "rect", "width": 48.0, "height": 48.0, "radius": 8.0 }, "transform": { "x": 244.0, "y": 70.0, "opacity": 0.8 }, "invert": false }
+    },
+    {
+      "id": "caption",
+      "content": { "type": "text", "text": "LINEAR LIGHT  /  ORIGINAL FIXTURE", "font": "latin", "size": 11.0, "max_width": 274.0 },
+      "color": [0.75, 0.9, 1.0, 1.0],
+      "transform": { "x": 24.0, "y": 140.0 }
+    }
+  ]
+}

@@ -1,0 +1,614 @@
+{
+  "authoring_version": 1,
+  "id": "hud-orbital",
+  "revision": 1,
+  "name": "Orbital Telemetry HUD",
+  "description": "Original parameterized orbital grid with clamped data bars and authored reading labels.",
+  "parameters": {},
+  "required_capabilities": [
+    "shapes",
+    "vectors",
+    "text",
+    "materials",
+    "color_tokens",
+    "content_substitution",
+    "transform_tracks"
+  ],
+  "background": {
+    "type": "token",
+    "name": "background"
+  },
+  "nodes": [
+    {
+      "type": "layer",
+      "layer": {
+        "role": "eyebrow",
+        "content": {
+          "type": "text",
+          "text": {
+            "type": "slot",
+            "name": "eyebrow"
+          },
+          "font": "sans",
+          "size": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.023
+          },
+          "max_width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.84
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "accent"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.07
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.055
+          }
+        },
+        "animations": []
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "title",
+        "content": {
+          "type": "text",
+          "text": {
+            "type": "slot",
+            "name": "title"
+          },
+          "font": "sans",
+          "size": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.042
+          },
+          "max_width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.86
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "primary"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.07
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.105
+          }
+        },
+        "animations": []
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "globe",
+        "content": {
+          "type": "vector",
+          "shape": {
+            "source": {
+              "type": "inline",
+              "path": {
+                "commands": [
+                  {
+                    "type": "move",
+                    "to": [
+                      100,
+                      0
+                    ]
+                  },
+                  {
+                    "type": "cubic",
+                    "control1": [
+                      155.228,
+                      0
+                    ],
+                    "control2": [
+                      200,
+                      44.772
+                    ],
+                    "to": [
+                      200,
+                      100
+                    ]
+                  },
+                  {
+                    "type": "cubic",
+                    "control1": [
+                      200,
+                      155.228
+                    ],
+                    "control2": [
+                      155.228,
+                      200
+                    ],
+                    "to": [
+                      100,
+                      200
+                    ]
+                  },
+                  {
+                    "type": "cubic",
+                    "control1": [
+                      44.772,
+                      200
+                    ],
+                    "control2": [
+                      0,
+                      155.228
+                    ],
+                    "to": [
+                      0,
+                      100
+                    ]
+                  },
+                  {
+                    "type": "cubic",
+                    "control1": [
+                      0,
+                      44.772
+                    ],
+                    "control2": [
+                      44.772,
+                      0
+                    ],
+                    "to": [
+                      100,
+                      0
+                    ]
+                  },
+                  {
+                    "type": "move",
+                    "to": [
+                      100,
+                      0
+                    ]
+                  },
+                  {
+                    "type": "cubic",
+                    "control1": [
+                      46,
+                      0
+                    ],
+                    "control2": [
+                      46,
+                      200
+                    ],
+                    "to": [
+                      100,
+                      200
+                    ]
+                  },
+                  {
+                    "type": "cubic",
+                    "control1": [
+                      154,
+                      200
+                    ],
+                    "control2": [
+                      154,
+                      0
+                    ],
+                    "to": [
+                      100,
+                      0
+                    ]
+                  },
+                  {
+                    "type": "move",
+                    "to": [
+                      13.4,
+                      50
+                    ]
+                  },
+                  {
+                    "type": "cubic",
+                    "control1": [
+                      50,
+                      75
+                    ],
+                    "control2": [
+                      150,
+                      75
+                    ],
+                    "to": [
+                      186.6,
+                      50
+                    ]
+                  },
+                  {
+                    "type": "move",
+                    "to": [
+                      0,
+                      100
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      200,
+                      100
+                    ]
+                  },
+                  {
+                    "type": "move",
+                    "to": [
+                      13.4,
+                      150
+                    ]
+                  },
+                  {
+                    "type": "cubic",
+                    "control1": [
+                      50,
+                      125
+                    ],
+                    "control2": [
+                      150,
+                      125
+                    ],
+                    "to": [
+                      186.6,
+                      150
+                    ]
+                  },
+                  {
+                    "type": "move",
+                    "to": [
+                      100,
+                      0
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      100,
+                      200
+                    ]
+                  }
+                ],
+                "fill_rule": "non_zero"
+              }
+            },
+            "fill": false,
+            "stroke": {
+              "width": 1.7,
+              "line_cap": "round",
+              "line_join": "round",
+              "miter_limit": 4,
+              "dash_array": [],
+              "dash_offset": 0
+            }
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "accent"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.075
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.25
+          },
+          "scale_x": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.00225
+          },
+          "scale_y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.00225
+          }
+        },
+        "animations": [],
+        "effects": [
+          {
+            "type": "glow",
+            "sigma": 5,
+            "color": [
+              0.05,
+              0.85,
+              1,
+              0.8
+            ],
+            "intensity": 0.55
+          }
+        ]
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "scan",
+        "content": {
+          "type": "rect",
+          "width": {"type": "canvas", "axis": "width", "fraction": 0.25},
+          "height": {"type": "canvas", "axis": "height", "fraction": 0.004},
+          "radius": {"type": "literal", "value": 0}
+        },
+        "color": {"type": "literal", "value": [0.05, 0.8, 1.0, 0.5]},
+        "transform": {
+          "x": {"type": "canvas", "axis": "width", "fraction": 0.075},
+          "y": {"type": "canvas", "axis": "height", "fraction": 0.25}
+        },
+        "animations": [{"property": "y", "keyframes": [
+          {"at": {"type": "frame", "frame": 0}, "value": {"type": "canvas", "axis": "height", "fraction": 0.25}},
+          {"at": {"type": "end_before", "frames": 1}, "value": {"type": "canvas", "axis": "height", "fraction": 0.70}}
+        ]}]
+      }
+    },
+    {
+      "type": "for_each",
+      "role": "channels",
+      "items": "channels",
+      "nodes": [
+        {
+          "type": "layer",
+          "layer": {
+            "role": "label",
+            "content": {
+              "type": "text",
+              "text": {
+                "type": "item_text",
+                "field": "label"
+              },
+              "font": "sans",
+              "size": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.023
+              },
+              "max_width": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.17
+              }
+            },
+            "color": {
+              "type": "token",
+              "name": "primary"
+            },
+            "transform": {
+              "x": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.56
+              },
+              "y": {
+                "type": "multiply",
+                "left": {
+                  "type": "canvas",
+                  "axis": "height",
+                  "fraction": 1
+                },
+                "right": {
+                  "type": "item_number",
+                  "field": "y"
+                }
+              }
+            },
+            "animations": []
+          }
+        },
+        {
+          "type": "layer",
+          "layer": {
+            "role": "number",
+            "content": {
+              "type": "text",
+              "text": {
+                "type": "item_text",
+                "field": "reading"
+              },
+              "font": "sans",
+              "size": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.023
+              },
+              "max_width": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.15
+              }
+            },
+            "color": {
+              "type": "token",
+              "name": "accent"
+            },
+            "transform": {
+              "x": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.78
+              },
+              "y": {
+                "type": "multiply",
+                "left": {
+                  "type": "canvas",
+                  "axis": "height",
+                  "fraction": 1
+                },
+                "right": {
+                  "type": "item_number",
+                  "field": "y"
+                }
+              }
+            },
+            "animations": []
+          }
+        },
+        {
+          "type": "layer",
+          "layer": {
+            "role": "track",
+            "content": {
+              "type": "rect",
+              "width": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.31
+              },
+              "height": {
+                "type": "canvas",
+                "axis": "height",
+                "fraction": 0.012
+              },
+              "radius": {
+                "type": "literal",
+                "value": 0
+              }
+            },
+            "color": {
+              "type": "token",
+              "name": "track"
+            },
+            "transform": {
+              "x": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.59
+              },
+              "y": {
+                "type": "multiply",
+                "left": {
+                  "type": "canvas",
+                  "axis": "height",
+                  "fraction": 1
+                },
+                "right": {
+                  "type": "item_number",
+                  "field": "bar_y"
+                }
+              }
+            },
+            "animations": []
+          }
+        },
+        {
+          "type": "layer",
+          "layer": {
+            "role": "reading",
+            "content": {
+              "type": "rect",
+              "width": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.31
+              },
+              "height": {
+                "type": "canvas",
+                "axis": "height",
+                "fraction": 0.012
+              },
+              "radius": {
+                "type": "literal",
+                "value": 0
+              }
+            },
+            "color": {
+              "type": "token",
+              "name": "accent"
+            },
+            "transform": {
+              "x": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.59
+              },
+              "y": {
+                "type": "multiply",
+                "left": {
+                  "type": "canvas",
+                  "axis": "height",
+                  "fraction": 1
+                },
+                "right": {
+                  "type": "item_number",
+                  "field": "bar_y"
+                }
+              },
+              "scale_x": {
+                "type": "clamp",
+                "value": {"type": "item_number", "field": "value"},
+                "minimum": {"type": "literal", "value": 0},
+                "maximum": {"type": "literal", "value": 1}
+              }
+            },
+            "animations": []
+          }
+        }
+      ]
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "footer",
+        "content": {
+          "type": "text",
+          "text": {
+            "type": "slot",
+            "name": "footer"
+          },
+          "font": "sans",
+          "size": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.021
+          },
+          "max_width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.85
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "muted"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.07
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.88
+          }
+        },
+        "animations": []
+      }
+    }
+  ]
+}

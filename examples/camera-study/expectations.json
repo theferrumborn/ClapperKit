@@ -1,0 +1,59 @@
+{
+  "authorship": "Hand-derived constant-z projection checks; no renderer or camera evaluation helper used.",
+  "viewport": [
+    1536,
+    660
+  ],
+  "camera_base": [
+    768,
+    330,
+    -1000
+  ],
+  "focal_length_px": 1000,
+  "planes": [
+    {
+      "z": -500,
+      "world_radius": 50,
+      "initial_scale": 2,
+      "initial_radius_px": 100,
+      "pan_60_displacement_px": -120,
+      "dolly_end_scale": 4,
+      "dolly_radius_ratio": 2
+    },
+    {
+      "z": 0,
+      "world_radius": 100,
+      "initial_scale": 1,
+      "initial_radius_px": 100,
+      "pan_60_displacement_px": -60,
+      "dolly_end_scale": 1.3333333333333333,
+      "dolly_radius_ratio": 1.3333333333333333
+    },
+    {
+      "z": 1000,
+      "world_radius": 200,
+      "initial_scale": 0.5,
+      "initial_radius_px": 100,
+      "pan_60_displacement_px": -30,
+      "dolly_end_scale": 0.5714285714285714,
+      "dolly_radius_ratio": 1.1428571428571428
+    }
+  ],
+  "pan_frames": [
+    0,
+    59
+  ],
+  "dolly_frames": [
+    60,
+    119
+  ],
+  "roll_zoom_frames": [
+    120,
+    179
+  ],
+  "orthographic_pan_displacement_px": [
+    -60,
+    -60,
+    -60
+  ]
+}

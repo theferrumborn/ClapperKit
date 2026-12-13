@@ -1,0 +1,17 @@
+{
+  "title": "FLOOR 13 — duel storyboard",
+  "shots": [
+    {"kind": "title", "title": "FLOOR 13", "subtitle": "CONTAINMENT BREACH", "duration_frames": 90},
+    {"kind": "duel", "title": "FLOOR 13", "caption": "NO EXIT.", "duration_frames": 300,
+     "hero": {"x": 430.0, "y": 885.0, "actions": [
+       {"action": "walk_to", "to_x": 720.0, "start": 0, "duration": 60},
+       {"action": "punch", "right": true, "start": 120, "duration": 30},
+       {"action": "shoot", "start": 200, "duration": 20}
+     ]},
+     "enemy": {"x": 1500.0, "y": 885.0, "actions": [
+       {"action": "walk_to", "to_x": 1210.0, "start": 20, "duration": 60},
+       {"action": "fall", "start": 240, "duration": 40}
+     ]}},
+    {"kind": "end", "title": "NO EXIT.", "subtitle": "FLOOR 13", "duration_frames": 90}
+  ]
+}

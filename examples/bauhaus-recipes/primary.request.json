@@ -1,0 +1,130 @@
+{
+  "authoring_version": 1,
+  "recipe": {
+    "id": "bauhaus-pulse",
+    "revision": 1
+  },
+  "instance_id": "primary",
+  "name": "Bauhaus pulse primary",
+  "canvas": {
+    "width": 640,
+    "height": 360,
+    "fps": {
+      "numerator": 30,
+      "denominator": 1
+    }
+  },
+  "timeline": {
+    "duration_frames": 300,
+    "events": {
+      "beat1": 30,
+      "beat2": 90,
+      "beat3": 150,
+      "beat4": 210
+    }
+  },
+  "content": {
+    "text": {
+      "edition": "FORM / STUDY 01",
+      "title": "FORM\nAND\nRHYTHM",
+      "footer": "GEOMETRY  /  TIME  /  FOUR MARKS"
+    },
+    "items": {}
+  },
+  "theme": {
+    "paper": [
+      0.96,
+      0.94,
+      0.87,
+      1
+    ],
+    "ink": [
+      0.03,
+      0.03,
+      0.035,
+      1
+    ],
+    "red": [
+      0.85,
+      0.12,
+      0.09,
+      1
+    ],
+    "blue": [
+      0.09,
+      0.19,
+      0.65,
+      1
+    ],
+    "yellow": [
+      0.98,
+      0.72,
+      0.08,
+      1
+    ],
+    "white": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "parameters": {},
+  "seed": 1909,
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "assets": [],
+  "audio": {
+    "sample_rate": 48000,
+    "channels": 1,
+    "assets": [
+      {
+        "id": "clicks",
+        "path": "assets/primary.wav"
+      }
+    ],
+    "tracks": [
+      {
+        "id": "click-track",
+        "asset": "clicks",
+        "start_frame": 0,
+        "end_frame": 300,
+        "source_start_sample": 0,
+        "source_end_sample": 480000,
+        "gain": 1,
+        "channel_map": [
+          [
+            1
+          ]
+        ]
+      }
+    ],
+    "word_cues": [
+      {
+        "text": "beat1",
+        "start_sample": 48000,
+        "end_sample": 48004
+      },
+      {
+        "text": "beat2",
+        "start_sample": 144000,
+        "end_sample": 144004
+      },
+      {
+        "text": "beat3",
+        "start_sample": 240000,
+        "end_sample": 240004
+      },
+      {
+        "text": "beat4",
+        "start_sample": 336000,
+        "end_sample": 336004
+      }
+    ]
+  }
+}

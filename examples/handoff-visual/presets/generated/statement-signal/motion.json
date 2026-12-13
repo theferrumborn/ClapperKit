@@ -1,0 +1,72 @@
+{
+  "background": "#111111",
+  "font": {
+    "family": "Noto Sans",
+    "path": "assets/NotoSans-Regular.ttf"
+  },
+  "format_version": 1,
+  "fps": {
+    "denominator": 1,
+    "numerator": 30
+  },
+  "height": 360,
+  "name": "statement template",
+  "scenes": [
+    {
+      "duration_frames": 90,
+      "elements": [
+        {
+          "color": "text",
+          "enter": {
+            "duration_frames": 16,
+            "kind": "slide_left"
+          },
+          "id": "line-1",
+          "kind": "text",
+          "max_width": 550.0,
+          "size": 54.0,
+          "text": "NO BROWSER.",
+          "x": 48.0,
+          "y": 76.0
+        },
+        {
+          "color": "text",
+          "enter": {
+            "delay_frames": 4,
+            "duration_frames": 16,
+            "kind": "slide_left"
+          },
+          "id": "line-2",
+          "kind": "text",
+          "max_width": 550.0,
+          "size": 54.0,
+          "text": "NO NODE.",
+          "x": 48.0,
+          "y": 145.0
+        },
+        {
+          "color": "accent",
+          "enter": {
+            "delay_frames": 8,
+            "duration_frames": 16,
+            "kind": "slide_left"
+          },
+          "id": "line-3",
+          "kind": "text",
+          "max_width": 550.0,
+          "size": 54.0,
+          "text": "JUST RUST.",
+          "x": 48.0,
+          "y": 214.0
+        }
+      ],
+      "id": "statement"
+    }
+  ],
+  "theme": {
+    "accent": "#f5e663",
+    "muted": "#8c8c8c",
+    "text": "#ffffff"
+  },
+  "width": 640
+}

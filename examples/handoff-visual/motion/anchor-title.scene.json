@@ -1,0 +1,230 @@
+{
+  "background": [
+    0.062745101749897,
+    0.08235294371843338,
+    0.12941177189350128,
+    1.0
+  ],
+  "duration_frames": 60,
+  "fonts": [
+    {
+      "family": "Noto Sans",
+      "id": "motion-font",
+      "path": "assets/NotoSans-Regular.ttf"
+    }
+  ],
+  "fps": {
+    "denominator": 1,
+    "numerator": 30
+  },
+  "height": 360,
+  "layers": [
+    {
+      "animations": [],
+      "color": [
+        0.0941176488995552,
+        0.16470588743686676,
+        0.22745098173618317,
+        1.0
+      ],
+      "content": {
+        "height": 320.0,
+        "radius": 10.0,
+        "type": "rect",
+        "width": 600.0
+      },
+      "end_frame": 60,
+      "id": "plate",
+      "start_frame": 0,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 20.0,
+        "y": 20.0
+      }
+    },
+    {
+      "animations": [],
+      "color": [
+        0.9686274528503418,
+        0.800000011920929,
+        0.40392157435417175,
+        1.0
+      ],
+      "content": {
+        "font": "motion-font",
+        "max_width": 10000.0,
+        "size": 18.0,
+        "text": "TYPE STUDY   /   LOCAL PIVOT",
+        "type": "text"
+      },
+      "end_frame": 60,
+      "id": "eyebrow",
+      "start_frame": 0,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 48.0,
+        "y": 36.0
+      }
+    },
+    {
+      "animations": [],
+      "color": [
+        0.33725491166114807,
+        0.45098039507865906,
+        0.5254902243614197,
+        1.0
+      ],
+      "content": {
+        "height": 2.0,
+        "radius": 0.0,
+        "type": "rect",
+        "width": 544.0
+      },
+      "end_frame": 60,
+      "id": "guide",
+      "start_frame": 0,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 48.0,
+        "y": 266.0
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 0,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 18,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 42,
+              "value": 1.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 60,
+              "value": 0.0
+            }
+          ],
+          "property": "opacity"
+        },
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 0,
+              "value": -64.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 18,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 42,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "linear"
+              },
+              "frame": 60,
+              "value": 48.0
+            }
+          ],
+          "property": "rotation_degrees"
+        }
+      ],
+      "color": [
+        0.9686274528503418,
+        0.9803921580314636,
+        0.9882352948188782,
+        1.0
+      ],
+      "content": {
+        "font": "motion-font",
+        "max_width": 340.0,
+        "size": 52.0,
+        "text": "North\nAtlantic",
+        "type": "text"
+      },
+      "end_frame": 60,
+      "id": "title",
+      "start_frame": 0,
+      "transform": {
+        "anchor": [
+          91.93600463867188,
+          65.0
+        ],
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 227.0,
+        "y": 75.0
+      }
+    },
+    {
+      "animations": [],
+      "color": [
+        0.7137255072593689,
+        0.7764706015586853,
+        0.843137264251709,
+        1.0
+      ],
+      "content": {
+        "font": "motion-font",
+        "max_width": 10000.0,
+        "size": 16.0,
+        "text": "NATIVE TEXT    /    30 FPS",
+        "type": "text"
+      },
+      "end_frame": 60,
+      "id": "footer",
+      "start_frame": 0,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 48.0,
+        "y": 286.0
+      }
+    }
+  ],
+  "name": "Measured title pivot",
+  "schema_version": 35,
+  "width": 640
+}

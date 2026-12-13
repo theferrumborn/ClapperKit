@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "title": "Otobüs durağı",
+  "cast": [
+    {
+      "id": "duru",
+      "name": "Duru"
+    },
+    {
+      "id": "ece",
+      "name": "Ece"
+    }
+  ],
+  "shots": [
+    {
+      "id": "door",
+      "scene": "shot.json",
+      "start_frame": 10,
+      "duration_frames": 50,
+      "action": "Ece bagetleri kapıya bırakır.",
+      "dialogue": [
+        {
+          "speaker": "duru",
+          "text": "Ece bagetleri getirmiş.",
+          "start_frame": 0,
+          "end_frame": 25
+        }
+      ]
+    },
+    {
+      "id": "bus",
+      "scene": "shot.json",
+      "start_frame": 0,
+      "duration_frames": 50,
+      "action": "Duru iki otobüsün arasında bekler.",
+      "dialogue": [
+        {
+          "speaker": "ece",
+          "text": "Hangisine bindin?",
+          "start_frame": 10,
+          "end_frame": 35
+        }
+      ]
+    }
+  ]
+}

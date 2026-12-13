@@ -1,0 +1,16 @@
+{
+  "schema_version": 35,
+  "name": "Fractional SVG viewport",
+  "width": 100,
+  "height": 80,
+  "fps": {"numerator": 30, "denominator": 1},
+  "duration_frames": 2,
+  "background": [0, 0, 0, 0],
+  "fonts": [],
+  "assets": [{"id": "p", "kind": "svg", "path": "art.svg"}],
+  "layers": [{
+    "id": "art",
+    "color": [1, 1, 1, 1],
+    "content": {"type": "svg", "asset": "p", "width": 3, "height": 17}
+  }]
+}

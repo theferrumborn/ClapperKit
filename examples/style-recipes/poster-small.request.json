@@ -1,0 +1,118 @@
+{
+  "authoring_version": 1,
+  "recipe": {
+    "id": "modular-tempo",
+    "revision": 1
+  },
+  "instance_id": "small",
+  "name": "Small signals poster",
+  "canvas": {
+    "width": 640,
+    "height": 360,
+    "fps": {
+      "numerator": 30,
+      "denominator": 1
+    }
+  },
+  "timeline": {
+    "duration_frames": 120,
+    "events": {
+      "title_in": 18,
+      "modules_in": 42,
+      "accent": 66,
+      "settle": 102
+    }
+  },
+  "content": {
+    "text": {
+      "edition": "FIELD NOTES / 01",
+      "title": "SMALL\nSIGNALS",
+      "subtitle": "Make room for change.",
+      "footer": "FOUR PARTS  /  ONE SHARED RHYTHM"
+    },
+    "items": {
+      "modules": [
+        {
+          "id": "north",
+          "text": {
+            "label": "N"
+          },
+          "numbers": {
+            "x": 0.64,
+            "y": 0.32,
+            "angle": -25
+          }
+        },
+        {
+          "id": "east",
+          "text": {
+            "label": "E"
+          },
+          "numbers": {
+            "x": 0.84,
+            "y": 0.32,
+            "angle": 25
+          }
+        },
+        {
+          "id": "west",
+          "text": {
+            "label": "W"
+          },
+          "numbers": {
+            "x": 0.64,
+            "y": 0.64,
+            "angle": -25
+          }
+        },
+        {
+          "id": "south",
+          "text": {
+            "label": "S"
+          },
+          "numbers": {
+            "x": 0.84,
+            "y": 0.64,
+            "angle": 25
+          }
+        }
+      ]
+    }
+  },
+  "theme": {
+    "background": [
+      0.98,
+      0.87,
+      0.24,
+      1
+    ],
+    "primary": [
+      0.1,
+      0.12,
+      0.13,
+      1
+    ],
+    "accent": [
+      0.91,
+      0.25,
+      0.19,
+      1
+    ],
+    "muted": [
+      0.28,
+      0.29,
+      0.23,
+      1
+    ]
+  },
+  "parameters": {},
+  "seed": 7303,
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "assets": []
+}

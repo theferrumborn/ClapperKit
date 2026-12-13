@@ -1,0 +1,106 @@
+[graph]
+# Include both CPU architectures and Windows dependency graphs in routine audits.
+targets = ["aarch64-apple-darwin", "x86_64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-unknown-linux-gnu", "x86_64-pc-windows-gnu", "x86_64-pc-windows-msvc"]
+all-features = false
+no-default-features = false
+
+[advisories]
+db-path = "$CARGO_HOME/advisory-dbs"
+db-urls = ["https://github.com/rustsec/advisory-db"]
+ignore = [
+    { id = "RUSTSEC-2024-0436", reason = "Maintenance-only notice: rav1e 0.8.1 requires paste 1.0.15, no patched version. Track removal/replacement at the next encoder dependency change; see docs/DEPENDENCY_AUDIT.md. No vulnerability waiver." },
+    { id = "RUSTSEC-2026-0192", reason = "Maintenance-only notice: cosmic-text 0.19.0 via fontdb 0.23.0 requires ttf-parser 0.25.1, no patched version. Replace on next text-stack update, retain malformed-font tests; see docs/DEPENDENCY_AUDIT.md. No vulnerability waiver." },
+]
+
+[licenses]
+allow = ["MIT", "Apache-2.0", "BSD-2-Clause", "BSD-3-Clause", "ISC", "Zlib", "0BSD", "Unicode-3.0", "CC0-1.0", "MIT-0", "Unlicense"]
+confidence-threshold = 0.8
+
+# Optional, unmodified Symphonia family only; @ syntax means exact version in cargo-deny 0.20.2.
+# Distribution obligations and covered-source release gate: docs/THIRD_PARTY_AUDIO.md.
+[[licenses.exceptions]]
+crate = "symphonia@0.6.1"
+allow = ["MPL-2.0"]
+
+[[licenses.exceptions]]
+crate = "symphonia-bundle-flac@0.6.1"
+allow = ["MPL-2.0"]
+
+[[licenses.exceptions]]
+crate = "symphonia-bundle-mp3@0.6.1"
+allow = ["MPL-2.0"]
+
+[[licenses.exceptions]]
+crate = "symphonia-codec-pcm@0.6.1"
+allow = ["MPL-2.0"]
+
+[[licenses.exceptions]]
+crate = "symphonia-codec-vorbis@0.6.1"
+allow = ["MPL-2.0"]
+
+[[licenses.exceptions]]
+crate = "symphonia-common@0.6.1"
+allow = ["MPL-2.0"]
+
+[[licenses.exceptions]]
+crate = "symphonia-core@0.6.1"
+allow = ["MPL-2.0"]
+
+[[licenses.exceptions]]
+crate = "symphonia-format-ogg@0.6.1"
+allow = ["MPL-2.0"]
+
+[[licenses.exceptions]]
+crate = "symphonia-format-riff@0.6.1"
+allow = ["MPL-2.0"]
+
+[[licenses.exceptions]]
+crate = "symphonia-metadata@0.6.1"
+allow = ["MPL-2.0"]
+
+[bans]
+multiple-versions = "warn"
+wildcards = "deny"
+deny = ["ffmpeg-sys", "ffmpeg-sys-next", "ffmpeg-next", "ffmpeg-sidecar", "libav-sys", "openh264", "openh264-sys2", "x264", "x264-sys", "x265-sys", "aom-sys", "dav1d-sys", "vpx-sys", "rusty_v8", "deno_core", "chromiumoxide", "headless_chrome", "playwright", "electron", "nodejs-sys", "pyo3", "mach-dxcompiler-rs", "angle-sys", "mozangle", "moltenvk-sys", "shaderc-sys", "spirv-tools-sys"]
+
+[[bans.features]]
+crate = "rav1e"
+deny = ["asm", "capi", "decode_test", "decode_test_dav1d"]
+
+[[bans.features]]
+crate = "av-scenechange"
+deny = ["asm"]
+
+[[bans.features]]
+crate = "blake3"
+deny = ["neon", "prefer_intrinsics"]
+
+[[bans.features]]
+crate = "wgpu"
+deny = ["static-dxc", "angle", "vulkan-portability", "webgpu", "webgl", "web"]
+
+[[bans.features]]
+crate = "wgpu-core"
+deny = ["static-dxc", "angle", "vulkan-portability", "webgl"]
+
+[[bans.features]]
+crate = "wgpu-hal"
+deny = ["static-dxc"]
+
+[[bans.features]]
+crate = "parking_lot"
+deny = ["hardware-lock-elision"]
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+allow-registry = ["https://github.com/rust-lang/crates.io-index"]
+allow-git = []
+
+[[licenses.exceptions]]
+crate = "symphonia-core@0.5.5"
+allow = ["MPL-2.0"]
+
+[[licenses.exceptions]]
+crate = "symphonia-codec-aac@0.5.5"
+allow = ["MPL-2.0"]

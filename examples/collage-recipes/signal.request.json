@@ -1,0 +1,96 @@
+{
+  "authoring_version": 1,
+  "recipe": {
+    "id": "paper-pivot-study",
+    "revision": 1
+  },
+  "instance_id": "signal",
+  "name": "PAPER / SIGNAL",
+  "canvas": {
+    "width": 640,
+    "height": 360,
+    "fps": {
+      "numerator": 30,
+      "denominator": 1
+    }
+  },
+  "timeline": {
+    "duration_frames": 300,
+    "events": {
+      "a_1": 24,
+      "a_2": 60,
+      "a_3": 96,
+      "a_4": 144,
+      "a_5": 192,
+      "a_6": 240,
+      "a_7": 280,
+      "b_1": 18,
+      "b_2": 54,
+      "b_3": 90,
+      "b_4": 138,
+      "b_5": 186,
+      "b_6": 234,
+      "b_7": 276
+    }
+  },
+  "content": {
+    "text": {
+      "title": "PAPER / SIGNAL",
+      "subtitle": "FRAGMENTS FROM AN IMAGINARY TRANSMISSION",
+      "footer": "PAPER PIVOT / ORIGINAL CUTOUT STUDY"
+    },
+    "items": {}
+  },
+  "theme": {
+    "background": [
+      0.1,
+      0.14,
+      0.22,
+      1
+    ],
+    "paper": [
+      0.84,
+      0.81,
+      0.69,
+      1
+    ],
+    "ink": [
+      0.95,
+      0.9,
+      0.7,
+      1
+    ],
+    "image": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "parameters": {
+    "a_pivot_x": 30,
+    "a_pivot_y": 150,
+    "b_pivot_x": 150,
+    "b_pivot_y": 45
+  },
+  "seed": 42,
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "assets": [
+    {
+      "id": "cut-a",
+      "path": "assets/cutout-c.png",
+      "kind": "png"
+    },
+    {
+      "id": "cut-b",
+      "path": "assets/cutout-a.png",
+      "kind": "png"
+    }
+  ]
+}

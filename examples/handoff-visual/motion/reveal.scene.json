@@ -1,0 +1,213 @@
+{
+  "background": [
+    0.062745101749897,
+    0.08235294371843338,
+    0.12941177189350128,
+    1.0
+  ],
+  "duration_frames": 90,
+  "fonts": [
+    {
+      "family": "Noto Sans",
+      "id": "motion-font",
+      "path": "assets/NotoSans-Regular.ttf"
+    }
+  ],
+  "fps": {
+    "denominator": 1,
+    "numerator": 30
+  },
+  "height": 1080,
+  "layers": [
+    {
+      "animations": [],
+      "color": [
+        0.9686274528503418,
+        0.9803921580314636,
+        0.9882352948188782,
+        1.0
+      ],
+      "content": {
+        "font": "motion-font",
+        "max_width": 1300.0,
+        "size": 50.0,
+        "text": "CLUSTER REVEAL / START FRAME 10",
+        "type": "text"
+      },
+      "end_frame": 90,
+      "id": "reveal-heading",
+      "start_frame": 0,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 130.0,
+        "y": 100.0
+      }
+    },
+    {
+      "animations": [],
+      "color": [
+        0.7137255072593689,
+        0.7764706015586853,
+        0.843137264251709,
+        1.0
+      ],
+      "content": {
+        "font": "motion-font",
+        "max_width": 1300.0,
+        "size": 38.0,
+        "text": "TYPEWRITER",
+        "type": "text"
+      },
+      "end_frame": 90,
+      "id": "type-label",
+      "start_frame": 0,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 130.0,
+        "y": 250.0
+      }
+    },
+    {
+      "animations": [],
+      "color": [
+        0.9686274528503418,
+        0.800000011920929,
+        0.40392157435417175,
+        1.0
+      ],
+      "content": {
+        "font": "motion-font",
+        "max_width": 1300.0,
+        "size": 150.0,
+        "text": "ABCD",
+        "type": "text"
+      },
+      "end_frame": 90,
+      "id": "type-value",
+      "start_frame": 0,
+      "text_motion": {
+        "stagger_frames": 5,
+        "start_frame": 10,
+        "tracks": [
+          {
+            "keyframes": [
+              {
+                "easing": {
+                  "type": "step"
+                },
+                "frame": 0,
+                "value": 0.0
+              },
+              {
+                "easing": {
+                  "type": "linear"
+                },
+                "frame": 1,
+                "value": 1.0
+              }
+            ],
+            "property": "opacity"
+          }
+        ],
+        "unit": "shaped_cluster"
+      },
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 135.0,
+        "y": 310.0
+      }
+    },
+    {
+      "animations": [],
+      "color": [
+        0.7137255072593689,
+        0.7764706015586853,
+        0.843137264251709,
+        1.0
+      ],
+      "content": {
+        "font": "motion-font",
+        "max_width": 1300.0,
+        "size": 38.0,
+        "text": "FADE",
+        "type": "text"
+      },
+      "end_frame": 90,
+      "id": "fade-label",
+      "start_frame": 0,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 130.0,
+        "y": 610.0
+      }
+    },
+    {
+      "animations": [],
+      "color": [
+        0.5098039507865906,
+        0.7921568751335144,
+        0.729411780834198,
+        1.0
+      ],
+      "content": {
+        "font": "motion-font",
+        "max_width": 1300.0,
+        "size": 150.0,
+        "text": "WXYZ",
+        "type": "text"
+      },
+      "end_frame": 90,
+      "id": "fade-value",
+      "start_frame": 0,
+      "text_motion": {
+        "stagger_frames": 5,
+        "start_frame": 10,
+        "tracks": [
+          {
+            "keyframes": [
+              {
+                "easing": {
+                  "type": "linear"
+                },
+                "frame": 0,
+                "value": 0.0
+              },
+              {
+                "easing": {
+                  "type": "linear"
+                },
+                "frame": 8,
+                "value": 1.0
+              }
+            ],
+            "property": "opacity"
+          }
+        ],
+        "unit": "shaped_cluster"
+      },
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 135.0,
+        "y": 670.0
+      }
+    }
+  ],
+  "name": "Text reveal onset and fade",
+  "schema_version": 35,
+  "width": 1920
+}

@@ -1,0 +1,1 @@
+{"version":2,"blocks":[{"x":225,"y":90,"width":135,"depth":80,"height":90,"lift":0,"entrance":{"distance":72,"start_event":"first_in","end_event":"first_settled"}},{"x":415,"y":145,"width":95,"depth":60,"height":65,"lift":0,"entrance":{"distance":56,"start_event":"second_in","end_event":"second_settled"}}]}

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "center": [0.0, 0.0, -4.0],
+  "end_center": [0.0, 0.0, -4.0],
+  "target_waypoints": [
+    { "frame": 75, "center": [0.2, 0.0, -4.0] },
+    { "frame": 125, "center": [0.2, 0.0, -4.0] },
+    { "frame": 225, "center": [-0.2, 0.0, -4.0] }
+  ],
+  "radius": 4.0,
+  "height": 1.0,
+  "start_yaw_degrees": 0.0,
+  "end_yaw_degrees": 270.0,
+  "start_frame": 0,
+  "end_frame": 299,
+  "segments": 18
+}

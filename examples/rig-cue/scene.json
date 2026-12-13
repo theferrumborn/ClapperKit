@@ -1,0 +1,33 @@
+{
+  "schema_version": 35,
+  "name": "Explicit cue acting",
+  "width": 64,
+  "height": 64,
+  "fps": {"numerator": 30000, "denominator": 1001},
+  "duration_frames": 10,
+  "background": [0, 0, 0, 1],
+  "fonts": [],
+  "audio": {
+    "sample_rate": 48000,
+    "channels": 1,
+    "assets": [{"id": "pulse", "path": "pulse.wav"}],
+    "tracks": [{"id": "pulse", "asset": "pulse", "start_frame": 0, "end_frame": 10, "channel_map": [[1]]}],
+    "word_cues": [{"text": "go", "start_sample": 1602, "end_sample": 1606}]
+  },
+  "rig": {
+    "bones": [{"id": "root"}],
+    "poses": [
+      {"id": "idle", "bones": []},
+      {"id": "move", "bones": [{"bone": "root", "delta": {"x": 20}}]}
+    ],
+    "expressions": [],
+    "playback": {"poses": [{"frame": 0, "value": "idle", "easing": {"type": "step"}}], "expressions": []}
+  },
+  "layers": [{
+    "id": "actor",
+    "content": {"type": "rect", "width": 8, "height": 8},
+    "transform": {"x": 4, "y": 8},
+    "color": [1, 0, 0, 1],
+    "rig_attachment": {"bone": "root"}
+  }]
+}

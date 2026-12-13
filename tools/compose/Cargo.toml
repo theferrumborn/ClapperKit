@@ -1,0 +1,32 @@
+[package]
+name = "rve-compose"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+description = "Pure-Rust code-first composition SDK for the Rust Video Engine"
+
+[features]
+text-fit = ["dep:rve-render"]
+
+[dependencies]
+rve-render = { path = "../../crates/render", optional = true }
+rve-animation = { version = "0.1.0", path = "../../crates/animation" }
+serde = { workspace = true, features = ["derive"] }
+serde_json.workspace = true
+hound = { version = "=3.5.1", default-features = false }
+rve-scene = { version = "0.1.0", path = "../../crates/scene" }
+
+[dev-dependencies]
+base64 = "=0.13.1"
+png = { version = "=0.18.1", default-features = false }
+tiny-skia.workspace = true
+syn = { version = "=2.0.119", features = ["full"] }
+
+[lints]
+workspace = true
+
+[[example]]
+name = "night_shift"
+required-features = ["text-fit"]

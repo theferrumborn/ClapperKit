@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "title": "Otobüs durağı",
+  "cast": [
+    {
+      "id": "duru",
+      "name": "Duru"
+    },
+    {
+      "id": "ece",
+      "name": "Ece"
+    }
+  ],
+  "shots": [
+    {
+      "id": "door",
+      "scene": "shot.json",
+      "start_frame": 10,
+      "duration_frames": 50,
+      "action": "Duru cebindeki iki bileti açar.",
+      "dialogue": [
+        {
+          "speaker": "duru",
+          "text": "İkisi de sekizde kalkıyor.",
+          "start_frame": 0,
+          "end_frame": 25
+        }
+      ]
+    },
+    {
+      "id": "bus",
+      "scene": "shot.json",
+      "start_frame": 0,
+      "duration_frames": 50,
+      "action": "Duru bagetleri Ece’ye uzatır ve sınav servisine biner.",
+      "dialogue": [
+        {
+          "speaker": "duru",
+          "text": "Çıkışta seni ararım.",
+          "start_frame": 10,
+          "end_frame": 35
+        }
+      ]
+    },
+    {
+      "id": "stage",
+      "scene": "shot.json",
+      "start_frame": 0,
+      "duration_frames": 50,
+      "action": "Duru bagetleri alır ve prova minibüsünün kapısını tutar.",
+      "dialogue": [
+        {
+          "speaker": "duru",
+          "text": "Çantama yer açar mısın?",
+          "start_frame": 5,
+          "end_frame": 40
+        }
+      ]
+    }
+  ]
+}

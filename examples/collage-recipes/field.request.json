@@ -1,0 +1,96 @@
+{
+  "authoring_version": 1,
+  "recipe": {
+    "id": "paper-pivot-study",
+    "revision": 1
+  },
+  "instance_id": "field",
+  "name": "PAPER / FIELD",
+  "canvas": {
+    "width": 640,
+    "height": 360,
+    "fps": {
+      "numerator": 30,
+      "denominator": 1
+    }
+  },
+  "timeline": {
+    "duration_frames": 300,
+    "events": {
+      "a_1": 24,
+      "a_2": 60,
+      "a_3": 96,
+      "a_4": 144,
+      "a_5": 192,
+      "a_6": 240,
+      "a_7": 280,
+      "b_1": 18,
+      "b_2": 54,
+      "b_3": 90,
+      "b_4": 138,
+      "b_5": 186,
+      "b_6": 234,
+      "b_7": 276
+    }
+  },
+  "content": {
+    "text": {
+      "title": "PAPER / FIELD",
+      "subtitle": "A SMALL ARCHIVE OF IMPOSSIBLE OBJECTS",
+      "footer": "PAPER PIVOT / ORIGINAL CUTOUT STUDY"
+    },
+    "items": {}
+  },
+  "theme": {
+    "background": [
+      0.91,
+      0.88,
+      0.79,
+      1
+    ],
+    "paper": [
+      0.98,
+      0.96,
+      0.88,
+      1
+    ],
+    "ink": [
+      0.19,
+      0.25,
+      0.22,
+      1
+    ],
+    "image": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "parameters": {
+    "a_pivot_x": 95,
+    "a_pivot_y": 95,
+    "b_pivot_x": 42,
+    "b_pivot_y": 132
+  },
+  "seed": 42,
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "assets": [
+    {
+      "id": "cut-a",
+      "path": "assets/cutout-a.png",
+      "kind": "png"
+    },
+    {
+      "id": "cut-b",
+      "path": "assets/cutout-b.png",
+      "kind": "png"
+    }
+  ]
+}

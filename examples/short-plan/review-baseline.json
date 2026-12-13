@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "brief": "illustrative-bus-choice-v1",
+  "variant": "baseline",
+  "observations": [
+    {
+      "shot": "door",
+      "lens": "silent-viewer",
+      "question": "Can the viewer see the two destinations before the vote?",
+      "verdict": "fail",
+      "evidence": "Board panel 1 shows a single sign."
+    },
+    {
+      "shot": "door",
+      "lens": "phone-viewer",
+      "question": "Is the destination readable at phone size?",
+      "verdict": "unreviewed",
+      "evidence": "Example board only; decoded phone preview pending."
+    }
+  ]
+}

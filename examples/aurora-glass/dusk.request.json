@@ -1,0 +1,80 @@
+{
+  "authoring_version": 1,
+  "recipe": {
+    "id": "aurora-glass",
+    "revision": 1
+  },
+  "instance_id": "dusk",
+  "name": "dusk glass study",
+  "canvas": {
+    "width": 480,
+    "height": 270,
+    "fps": {
+      "numerator": 30,
+      "denominator": 1
+    }
+  },
+  "timeline": {
+    "duration_frames": 48,
+    "events": {
+      "flow_start": 0,
+      "flow_turn": 31,
+      "flow_end": 47
+    }
+  },
+  "content": {
+    "text": {
+      "eyebrow": "LIGHT STUDY / 02",
+      "title": "After the sun",
+      "detail": "A quieter signal emerges."
+    }
+  },
+  "theme": {
+    "background": [
+      0.06,
+      0.02,
+      0.08,
+      1
+    ],
+    "aurora_a": [
+      1,
+      0.24,
+      0.3,
+      0.7
+    ],
+    "aurora_b": [
+      0.4,
+      0.2,
+      0.9,
+      0.8
+    ],
+    "aurora_c": [
+      1,
+      0.65,
+      0.18,
+      0.65
+    ],
+    "glass": [
+      0.06,
+      0.1,
+      0.16,
+      0.18
+    ],
+    "ink": [
+      0.96,
+      0.98,
+      1,
+      1
+    ]
+  },
+  "parameters": {},
+  "seed": 17,
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "assets": []
+}

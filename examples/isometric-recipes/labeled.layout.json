@@ -1,0 +1,79 @@
+{
+  "version": 4,
+  "fit": {
+    "x": 600,
+    "y": 220,
+    "width": 1100,
+    "height": 700,
+    "padding": 40
+  },
+  "blocks": [
+    {
+      "x": 225,
+      "y": 90,
+      "width": 135,
+      "depth": 80,
+      "height": 90,
+      "lift": 0,
+      "entrance": {
+        "distance": 72,
+        "start_event": "first_in",
+        "end_event": "first_settled"
+      }
+    },
+    {
+      "x": 415,
+      "y": 145,
+      "width": 95,
+      "depth": 60,
+      "height": 65,
+      "lift": 0,
+      "entrance": {
+        "distance": 56,
+        "start_event": "second_in",
+        "end_event": "second_settled"
+      }
+    }
+  ],
+  "labels": [
+    {
+      "slot": "eyebrow",
+      "font": "sans",
+      "color": "accent",
+      "x": 140,
+      "y": 155,
+      "size": 28,
+      "max_width": 480,
+      "fade": {
+        "start_event": "first_in",
+        "end_event": "title_in"
+      }
+    },
+    {
+      "slot": "title",
+      "font": "sans",
+      "color": "ink",
+      "x": 140,
+      "y": 220,
+      "size": 68,
+      "max_width": 490,
+      "fade": {
+        "start_event": "first_in",
+        "end_event": "title_in"
+      }
+    },
+    {
+      "slot": "body",
+      "font": "sans",
+      "color": "muted",
+      "x": 142,
+      "y": 425,
+      "size": 30,
+      "max_width": 430,
+      "fade": {
+        "start_event": "second_in",
+        "end_event": "second_settled"
+      }
+    }
+  ]
+}

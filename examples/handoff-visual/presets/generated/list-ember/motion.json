@@ -1,0 +1,114 @@
+{
+  "background": "#0b0b0f",
+  "font": {
+    "family": "Noto Sans",
+    "path": "assets/NotoSans-Regular.ttf"
+  },
+  "format_version": 1,
+  "fps": {
+    "denominator": 1,
+    "numerator": 30
+  },
+  "height": 360,
+  "name": "list template",
+  "scenes": [
+    {
+      "duration_frames": 120,
+      "elements": [
+        {
+          "color": "muted",
+          "enter": {
+            "duration_frames": 12,
+            "kind": "fade"
+          },
+          "id": "list-title",
+          "kind": "text",
+          "max_width": 550.0,
+          "size": 20.0,
+          "text": "THREE STEPS",
+          "x": 48.0,
+          "y": 36.0
+        },
+        {
+          "color": "text",
+          "enter": {
+            "duration_frames": 14,
+            "kind": "slide_left"
+          },
+          "id": "list-1",
+          "kind": "text",
+          "max_width": 550.0,
+          "size": 34.0,
+          "text": "1  Write JSON",
+          "x": 0.0,
+          "y": 0.0
+        },
+        {
+          "color": "text",
+          "enter": {
+            "duration_frames": 14,
+            "kind": "slide_left"
+          },
+          "id": "list-2",
+          "kind": "text",
+          "max_width": 550.0,
+          "size": 34.0,
+          "text": "2  Compile",
+          "x": 0.0,
+          "y": 0.0
+        },
+        {
+          "color": "accent",
+          "enter": {
+            "duration_frames": 14,
+            "kind": "slide_left"
+          },
+          "id": "list-3",
+          "kind": "text",
+          "max_width": 550.0,
+          "size": 34.0,
+          "text": "3  Render",
+          "x": 0.0,
+          "y": 0.0
+        },
+        {
+          "color": "accent",
+          "enter": {
+            "duration_frames": 12,
+            "kind": "fade"
+          },
+          "height": 5.0,
+          "id": "list-4",
+          "kind": "rect",
+          "radius": 2.5,
+          "width": 160.0,
+          "x": 0.0,
+          "y": 0.0
+        }
+      ],
+      "id": "list",
+      "stacks": [
+        {
+          "direction": "column",
+          "elements": [
+            "list-1",
+            "list-2",
+            "list-3",
+            "list-4"
+          ],
+          "gap": 14.0,
+          "item_size": 40.0,
+          "x": 48.0,
+          "y": 96.0
+        }
+      ],
+      "stagger_frames": 8
+    }
+  ],
+  "theme": {
+    "accent": "#ffb76b",
+    "muted": "#8a8f98",
+    "text": "#f5f5f0"
+  },
+  "width": 640
+}

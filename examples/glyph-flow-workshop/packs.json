@@ -1,0 +1,648 @@
+[
+  {
+    "id": "scene",
+    "name": "Small waterworks — Where words meet water",
+    "title": "Where words\nmeet water.",
+    "subtitle": "Two gates. One shaped word.\nA small waterworks in motion.",
+    "chapters": [
+      "01 / APPROACH THE WORD",
+      "02 / RELEASE THE PRESSURE"
+    ],
+    "chapter_frame": 180,
+    "width": 1920,
+    "height": 1080,
+    "native_size": [
+      640,
+      480
+    ],
+    "seed": 140031,
+    "glyph": {
+      "text": "AKIŞ",
+      "size": 88.0,
+      "max_width": 520.0,
+      "alpha_threshold": 128,
+      "texel_size": 1.0,
+      "distance_range": 32.0,
+      "smoothness": 12.0,
+      "soft_edge": 4.0
+    },
+    "panels": [
+      {
+        "id": "join",
+        "title": "01 / OPEN GATE",
+        "caption": "Approach, bridge, then separate.",
+        "at": [
+          20.0,
+          20.0
+        ],
+        "size": [
+          600.0,
+          200.0
+        ],
+        "field_offset": [
+          34.0,
+          62.0
+        ],
+        "operation": "union",
+        "color": [
+          0.08,
+          0.43,
+          0.4,
+          1.0
+        ],
+        "blobs": [
+          {
+            "poses": [
+              {
+                "frame": 0,
+                "center": [
+                  430.0,
+                  66.0
+                ],
+                "radius": 26.0
+              },
+              {
+                "frame": 8,
+                "center": [
+                  430.0,
+                  66.0
+                ],
+                "radius": 26.0
+              },
+              {
+                "frame": 80,
+                "center": [
+                  220.0,
+                  58.0
+                ],
+                "radius": 26.0
+              },
+              {
+                "frame": 150,
+                "center": [
+                  150.0,
+                  54.0
+                ],
+                "radius": 27.0
+              },
+              {
+                "frame": 230,
+                "center": [
+                  280.0,
+                  66.0
+                ],
+                "radius": 26.0
+              },
+              {
+                "frame": 280,
+                "center": [
+                  430.0,
+                  66.0
+                ],
+                "radius": 26.0
+              }
+            ]
+          },
+          {
+            "poses": [
+              {
+                "frame": 0,
+                "center": [
+                  380.0,
+                  35.0
+                ],
+                "radius": 18.0
+              },
+              {
+                "frame": 8,
+                "center": [
+                  380.0,
+                  35.0
+                ],
+                "radius": 18.0
+              },
+              {
+                "frame": 80,
+                "center": [
+                  140.0,
+                  42.0
+                ],
+                "radius": 20.0
+              },
+              {
+                "frame": 150,
+                "center": [
+                  73.0,
+                  50.0
+                ],
+                "radius": 20.0
+              },
+              {
+                "frame": 230,
+                "center": [
+                  260.0,
+                  36.0
+                ],
+                "radius": 18.0
+              },
+              {
+                "frame": 280,
+                "center": [
+                  380.0,
+                  35.0
+                ],
+                "radius": 18.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cut",
+        "title": "02 / WINDOW GATE",
+        "caption": "Only the shared word/window region remains.",
+        "at": [
+          20.0,
+          250.0
+        ],
+        "size": [
+          600.0,
+          200.0
+        ],
+        "field_offset": [
+          34.0,
+          62.0
+        ],
+        "operation": "intersection",
+        "color": [
+          0.8,
+          0.29,
+          0.15,
+          1.0
+        ],
+        "blobs": [
+          {
+            "poses": [
+              {
+                "frame": 0,
+                "center": [
+                  -72.0,
+                  54.0
+                ],
+                "radius": 62.0
+              },
+              {
+                "frame": 8,
+                "center": [
+                  -72.0,
+                  54.0
+                ],
+                "radius": 62.0
+              },
+              {
+                "frame": 80,
+                "center": [
+                  48.0,
+                  52.0
+                ],
+                "radius": 64.0
+              },
+              {
+                "frame": 150,
+                "center": [
+                  144.0,
+                  52.0
+                ],
+                "radius": 70.0
+              },
+              {
+                "frame": 230,
+                "center": [
+                  245.0,
+                  52.0
+                ],
+                "radius": 52.0
+              },
+              {
+                "frame": 280,
+                "center": [
+                  410.0,
+                  54.0
+                ],
+                "radius": 46.0
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "layout": {
+      "margin": 64.0,
+      "title_at": [
+        64.0,
+        186.0
+      ],
+      "title_size": 88.0,
+      "title_width": 800.0,
+      "subtitle_at": [
+        64.0,
+        435.0
+      ],
+      "subtitle_size": 25.0,
+      "subtitle_width": 790.0,
+      "art_at": [
+        990.0,
+        210.0
+      ],
+      "art_scale": 1.3,
+      "chapter_at": [
+        64.0,
+        790.0
+      ],
+      "chapter_size": 25.0,
+      "chapter_width": 800.0,
+      "footer_y": 1028.0
+    },
+    "theme": {
+      "paper": [
+        0.93,
+        0.95,
+        0.91,
+        1.0
+      ],
+      "card": [
+        0.85,
+        0.89,
+        0.84,
+        1.0
+      ],
+      "cell": [
+        0.985,
+        0.99,
+        0.95,
+        1.0
+      ],
+      "ink": [
+        0.08,
+        0.19,
+        0.17,
+        1.0
+      ],
+      "muted": [
+        0.32,
+        0.43,
+        0.38,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "nightshift",
+    "name": "Small waterworks — Suyun izi",
+    "title": "Suyun izi.",
+    "subtitle": "A night shift for two different gates.",
+    "chapters": [
+      "01 / FOLLOW THE CURRENT",
+      "02 / LET THE WORD RETURN"
+    ],
+    "chapter_frame": 196,
+    "width": 720,
+    "height": 960,
+    "native_size": [
+      480,
+      560
+    ],
+    "seed": 140079,
+    "glyph": {
+      "text": "SU\nİZİ",
+      "size": 54.0,
+      "max_width": 350.0,
+      "alpha_threshold": 144,
+      "texel_size": 0.75,
+      "distance_range": 30.0,
+      "smoothness": 10.0,
+      "soft_edge": 3.0
+    },
+    "panels": [
+      {
+        "id": "join",
+        "title": "01 / NIGHT JOIN",
+        "caption": "Two lines share one sampled glyph field.",
+        "at": [
+          20.0,
+          20.0
+        ],
+        "size": [
+          440.0,
+          230.0
+        ],
+        "field_offset": [
+          34.0,
+          62.0
+        ],
+        "operation": "union",
+        "color": [
+          0.17,
+          0.78,
+          0.72,
+          1.0
+        ],
+        "blobs": [
+          {
+            "poses": [
+              {
+                "frame": 0,
+                "center": [
+                  300.0,
+                  35.0
+                ],
+                "radius": 23.0
+              },
+              {
+                "frame": 10,
+                "center": [
+                  300.0,
+                  35.0
+                ],
+                "radius": 23.0
+              },
+              {
+                "frame": 70,
+                "center": [
+                  74.0,
+                  36.0
+                ],
+                "radius": 26.0
+              },
+              {
+                "frame": 144,
+                "center": [
+                  52.0,
+                  40.0
+                ],
+                "radius": 28.0
+              },
+              {
+                "frame": 220,
+                "center": [
+                  105.0,
+                  36.0
+                ],
+                "radius": 20.0
+              },
+              {
+                "frame": 278,
+                "center": [
+                  300.0,
+                  35.0
+                ],
+                "radius": 23.0
+              }
+            ]
+          },
+          {
+            "poses": [
+              {
+                "frame": 0,
+                "center": [
+                  275.0,
+                  98.0
+                ],
+                "radius": 18.0
+              },
+              {
+                "frame": 10,
+                "center": [
+                  275.0,
+                  98.0
+                ],
+                "radius": 18.0
+              },
+              {
+                "frame": 70,
+                "center": [
+                  110.0,
+                  96.0
+                ],
+                "radius": 19.0
+              },
+              {
+                "frame": 144,
+                "center": [
+                  45.0,
+                  96.0
+                ],
+                "radius": 22.0
+              },
+              {
+                "frame": 220,
+                "center": [
+                  145.0,
+                  98.0
+                ],
+                "radius": 18.0
+              },
+              {
+                "frame": 278,
+                "center": [
+                  275.0,
+                  98.0
+                ],
+                "radius": 18.0
+              }
+            ]
+          },
+          {
+            "poses": [
+              {
+                "frame": 0,
+                "center": [
+                  352.0,
+                  66.0
+                ],
+                "radius": 15.0
+              },
+              {
+                "frame": 10,
+                "center": [
+                  352.0,
+                  66.0
+                ],
+                "radius": 15.0
+              },
+              {
+                "frame": 70,
+                "center": [
+                  156.0,
+                  72.0
+                ],
+                "radius": 16.0
+              },
+              {
+                "frame": 144,
+                "center": [
+                  78.0,
+                  72.0
+                ],
+                "radius": 17.0
+              },
+              {
+                "frame": 220,
+                "center": [
+                  205.0,
+                  70.0
+                ],
+                "radius": 15.0
+              },
+              {
+                "frame": 278,
+                "center": [
+                  352.0,
+                  66.0
+                ],
+                "radius": 15.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cut",
+        "title": "02 / NIGHT CUT",
+        "caption": "A traveling window cuts the actual word.",
+        "at": [
+          20.0,
+          300.0
+        ],
+        "size": [
+          440.0,
+          230.0
+        ],
+        "field_offset": [
+          34.0,
+          62.0
+        ],
+        "operation": "intersection",
+        "color": [
+          0.98,
+          0.74,
+          0.27,
+          1.0
+        ],
+        "blobs": [
+          {
+            "poses": [
+              {
+                "frame": 0,
+                "center": [
+                  -85.0,
+                  68.0
+                ],
+                "radius": 64.0
+              },
+              {
+                "frame": 10,
+                "center": [
+                  -85.0,
+                  68.0
+                ],
+                "radius": 64.0
+              },
+              {
+                "frame": 70,
+                "center": [
+                  20.0,
+                  40.0
+                ],
+                "radius": 48.0
+              },
+              {
+                "frame": 144,
+                "center": [
+                  60.0,
+                  68.0
+                ],
+                "radius": 54.0
+              },
+              {
+                "frame": 220,
+                "center": [
+                  105.0,
+                  94.0
+                ],
+                "radius": 42.0
+              },
+              {
+                "frame": 278,
+                "center": [
+                  300.0,
+                  65.0
+                ],
+                "radius": 45.0
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "layout": {
+      "margin": 64.0,
+      "title_at": [
+        64.0,
+        112.0
+      ],
+      "title_size": 47.0,
+      "title_width": 592.0,
+      "subtitle_at": [
+        64.0,
+        187.0
+      ],
+      "subtitle_size": 20.0,
+      "subtitle_width": 592.0,
+      "art_at": [
+        96.0,
+        240.0
+      ],
+      "art_scale": 1.1,
+      "chapter_at": [
+        64.0,
+        881.0
+      ],
+      "chapter_size": 24.0,
+      "chapter_width": 592.0,
+      "footer_y": 925.0
+    },
+    "theme": {
+      "paper": [
+        0.055,
+        0.1,
+        0.14,
+        1.0
+      ],
+      "card": [
+        0.09,
+        0.16,
+        0.2,
+        1.0
+      ],
+      "cell": [
+        0.12,
+        0.21,
+        0.25,
+        1.0
+      ],
+      "ink": [
+        0.91,
+        0.95,
+        0.86,
+        1.0
+      ],
+      "muted": [
+        0.57,
+        0.73,
+        0.72,
+        1.0
+      ]
+    }
+  }
+]

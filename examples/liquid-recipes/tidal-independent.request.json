@@ -1,0 +1,75 @@
+{
+  "authoring_version": 1,
+  "recipe": {
+    "id": "liquid-study",
+    "revision": 1
+  },
+  "instance_id": "tidal",
+  "name": "tidal liquid recipe",
+  "canvas": {
+    "width": 640,
+    "height": 360,
+    "fps": {
+      "numerator": 30,
+      "denominator": 1
+    }
+  },
+  "timeline": {
+    "duration_frames": 300,
+    "events": {
+      "gather": 55,
+      "hold": 100,
+      "release": 150,
+      "left_start": 45,
+      "left_hold": 90,
+      "left_end": 175,
+      "right_start": 100,
+      "right_hold": 190,
+      "right_end": 270
+    }
+  },
+  "content": {
+    "text": {
+      "eyebrow": "MOTION STUDIES / 01",
+      "title": "TIDAL / FLOW",
+      "caption": "A STUDY IN MERGING FORMS"
+    },
+    "items": {}
+  },
+  "theme": {
+    "background": [
+      0.015,
+      0.055,
+      0.09,
+      1
+    ],
+    "liquid": [
+      0.04,
+      0.8,
+      0.72,
+      1
+    ],
+    "primary": [
+      0.94,
+      0.97,
+      0.96,
+      1
+    ],
+    "muted": [
+      0.65,
+      0.77,
+      0.78,
+      1
+    ]
+  },
+  "parameters": {},
+  "seed": 414,
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "assets": []
+}

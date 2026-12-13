@@ -1,0 +1,104 @@
+{
+  "authoring_version": 1,
+  "recipe": {
+    "id": "caption-windows",
+    "revision": 1
+  },
+  "instance_id": "windows",
+  "name": "Caption cue timing fixture",
+  "canvas": {
+    "width": 640,
+    "height": 360,
+    "fps": {
+      "numerator": 30000,
+      "denominator": 1001
+    }
+  },
+  "timeline": {
+    "duration_frames": 120,
+    "events": {
+      "a_in": 0,
+      "a_settle": 6,
+      "a_out": 20,
+      "a_end": 28,
+      "b_in": 30,
+      "b_settle": 36,
+      "b_out": 50,
+      "b_end": 58,
+      "c_in": 60,
+      "c_settle": 66,
+      "c_out": 80,
+      "c_end": 88,
+      "d_in": 90,
+      "d_settle": 96,
+      "d_out": 110,
+      "d_end": 118
+    }
+  },
+  "content": {
+    "text": {
+      "a": "A quiet beginning",
+      "b": "Make room for change",
+      "c": "Follow the signal",
+      "d": "Carry the story onward"
+    }
+  },
+  "theme": {
+    "background": [
+      0.02,
+      0.03,
+      0.05,
+      1
+    ],
+    "panel": [
+      0.08,
+      0.18,
+      0.25,
+      1
+    ],
+    "ink": [
+      0.94,
+      0.98,
+      1,
+      1
+    ]
+  },
+  "parameters": {},
+  "seed": 71,
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "assets": [],
+  "audio": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "assets": [],
+    "tracks": [],
+    "word_cues": [
+      {
+        "text": "İlk söz",
+        "start_sample": 1,
+        "end_sample": 48048
+      },
+      {
+        "text": "Second",
+        "start_sample": 48048,
+        "end_sample": 96096
+      },
+      {
+        "text": "Third",
+        "start_sample": 96096,
+        "end_sample": 144144
+      },
+      {
+        "text": "Final",
+        "start_sample": 144144,
+        "end_sample": 192192
+      }
+    ]
+  }
+}

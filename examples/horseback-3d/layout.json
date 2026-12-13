@@ -1,0 +1,460 @@
+{
+  "schema_version": 35,
+  "name": "Highland 3D camera orbit study",
+  "width": 1920,
+  "height": 1080,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "duration_frames": 300,
+  "seed": 2026,
+  "background": [
+    0.38,
+    0.57,
+    0.62,
+    1
+  ],
+  "fonts": [],
+  "assets": [
+    {
+      "id": "horizon",
+      "path": "assets/horizon.svg",
+      "kind": "svg"
+    }
+  ],
+  "layers": [
+    {
+      "id": "horizon",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "content": {
+        "type": "svg",
+        "asset": "horizon",
+        "width": 1920,
+        "height": 1080
+      },
+      "transform": {
+        "x": 0,
+        "y": 0
+      },
+      "animations": [],
+      "start_frame": 0
+    },
+    {
+      "id": "world",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "content": {
+        "type": "scene3d",
+        "scene": {
+          "width": 1920,
+          "height": 1080,
+          "clear_rgba": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "samples": "fixed4",
+          "meshes": [
+            {
+              "id": "ground",
+              "source": {
+                "type": "plane",
+                "size": [
+                  20,
+                  20
+                ]
+              }
+            },
+            {
+              "id": "block",
+              "source": {
+                "type": "box",
+                "size": [
+                  1,
+                  1,
+                  1
+                ]
+              }
+            },
+            {
+              "id": "head",
+              "source": {
+                "type": "uv_sphere",
+                "radius": 1,
+                "longitudes": 12,
+                "latitudes": 8
+              }
+            }
+          ],
+          "materials": [
+            {
+              "id": "h0",
+              "base_rgba": [
+                0.31,
+                0.14,
+                0.05,
+                1
+              ],
+              "alpha": {
+                "type": "opaque"
+              },
+              "diffuse": 0.82,
+              "specular_rgb": [
+                0.12,
+                0.12,
+                0.12
+              ],
+              "shininess": 24,
+              "cull": "none"
+            },
+            {
+              "id": "h1",
+              "base_rgba": [
+                0.05,
+                0.04,
+                0.035,
+                1
+              ],
+              "alpha": {
+                "type": "opaque"
+              },
+              "diffuse": 0.82,
+              "specular_rgb": [
+                0.12,
+                0.12,
+                0.12
+              ],
+              "shininess": 24,
+              "cull": "none"
+            },
+            {
+              "id": "h2",
+              "base_rgba": [
+                0.17,
+                0.08,
+                0.03,
+                1
+              ],
+              "alpha": {
+                "type": "opaque"
+              },
+              "diffuse": 0.82,
+              "specular_rgb": [
+                0.12,
+                0.12,
+                0.12
+              ],
+              "shininess": 24,
+              "cull": "none"
+            },
+            {
+              "id": "h3",
+              "base_rgba": [
+                0.08,
+                0.06,
+                0.04,
+                1
+              ],
+              "alpha": {
+                "type": "opaque"
+              },
+              "diffuse": 0.82,
+              "specular_rgb": [
+                0.12,
+                0.12,
+                0.12
+              ],
+              "shininess": 24,
+              "cull": "none"
+            },
+            {
+              "id": "h4",
+              "base_rgba": [
+                0.23,
+                0.2,
+                0.17,
+                1
+              ],
+              "alpha": {
+                "type": "opaque"
+              },
+              "diffuse": 0.82,
+              "specular_rgb": [
+                0.12,
+                0.12,
+                0.12
+              ],
+              "shininess": 24,
+              "cull": "none"
+            },
+            {
+              "id": "h5",
+              "base_rgba": [
+                0.45,
+                0.21,
+                0.07,
+                1
+              ],
+              "alpha": {
+                "type": "opaque"
+              },
+              "diffuse": 0.82,
+              "specular_rgb": [
+                0.12,
+                0.12,
+                0.12
+              ],
+              "shininess": 24,
+              "cull": "none"
+            },
+            {
+              "id": "h6",
+              "base_rgba": [
+                0.012,
+                0.012,
+                0.012,
+                1
+              ],
+              "alpha": {
+                "type": "opaque"
+              },
+              "diffuse": 0.82,
+              "specular_rgb": [
+                0.12,
+                0.12,
+                0.12
+              ],
+              "shininess": 24,
+              "cull": "none"
+            },
+            {
+              "id": "h7",
+              "base_rgba": [
+                0.8,
+                0.8,
+                0.8,
+                1
+              ],
+              "alpha": {
+                "type": "opaque"
+              },
+              "diffuse": 0.82,
+              "specular_rgb": [
+                0.12,
+                0.12,
+                0.12
+              ],
+              "shininess": 24,
+              "cull": "none"
+            },
+            {
+              "id": "horse",
+              "base_rgba": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "alpha": {
+                "type": "opaque"
+              },
+              "diffuse": 0.82,
+              "specular_rgb": [
+                0.12,
+                0.12,
+                0.12
+              ],
+              "shininess": 24,
+              "cull": "none"
+            },
+            {
+              "id": "earth",
+              "base_rgba": [
+                0.48,
+                0.44,
+                0.2,
+                1
+              ],
+              "alpha": {
+                "type": "opaque"
+              },
+              "diffuse": 0.82,
+              "specular_rgb": [
+                0.12,
+                0.12,
+                0.12
+              ],
+              "shininess": 24,
+              "cull": "none"
+            },
+            {
+              "id": "grain",
+              "base_rgba": [
+                0.78,
+                0.62,
+                0.23,
+                1
+              ],
+              "alpha": {
+                "type": "opaque"
+              },
+              "diffuse": 0.82,
+              "specular_rgb": [
+                0.12,
+                0.12,
+                0.12
+              ],
+              "shininess": 24,
+              "cull": "none"
+            },
+            {
+              "id": "mountain",
+              "base_rgba": [
+                0.29,
+                0.39,
+                0.32,
+                1
+              ],
+              "alpha": {
+                "type": "opaque"
+              },
+              "diffuse": 0.82,
+              "specular_rgb": [
+                0.12,
+                0.12,
+                0.12
+              ],
+              "shininess": 24,
+              "cull": "none"
+            },
+            {
+              "id": "tunic",
+              "base_rgba": [
+                0.08,
+                0.27,
+                0.31,
+                1
+              ],
+              "alpha": {
+                "type": "opaque"
+              },
+              "diffuse": 0.82,
+              "specular_rgb": [
+                0.12,
+                0.12,
+                0.12
+              ],
+              "shininess": 24,
+              "cull": "none"
+            },
+            {
+              "id": "trousers",
+              "base_rgba": [
+                0.1,
+                0.08,
+                0.07,
+                1
+              ],
+              "alpha": {
+                "type": "opaque"
+              },
+              "diffuse": 0.82,
+              "specular_rgb": [
+                0.12,
+                0.12,
+                0.12
+              ],
+              "shininess": 24,
+              "cull": "none"
+            },
+            {
+              "id": "skin",
+              "base_rgba": [
+                0.66,
+                0.39,
+                0.22,
+                1
+              ],
+              "alpha": {
+                "type": "opaque"
+              },
+              "diffuse": 0.82,
+              "specular_rgb": [
+                0.12,
+                0.12,
+                0.12
+              ],
+              "shininess": 24,
+              "cull": "none"
+            },
+            {
+              "id": "hat",
+              "base_rgba": [
+                0.2,
+                0.12,
+                0.07,
+                1
+              ],
+              "alpha": {
+                "type": "opaque"
+              },
+              "diffuse": 0.82,
+              "specular_rgb": [
+                0.12,
+                0.12,
+                0.12
+              ],
+              "shininess": 24,
+              "cull": "none"
+            }
+          ],
+          "objects": [],
+          "ambient_rgb": [
+            0.62,
+            0.62,
+            0.62
+          ],
+          "lights": [
+            {
+              "id": "sun",
+              "rotation_xyzw": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "rotation_keys": [],
+              "linear_rgb": [
+                1,
+                0.91,
+                0.77
+              ],
+              "intensity": 0.75,
+              "intensity_keys": [],
+              "shadow": {
+                "type": "none"
+              }
+            }
+          ]
+        }
+      },
+      "transform": {
+        "x": 0,
+        "y": 0
+      },
+      "animations": [],
+      "start_frame": 0
+    }
+  ]
+}

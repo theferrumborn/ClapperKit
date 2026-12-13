@@ -1,0 +1,132 @@
+{
+  "schema_version": 35,
+  "name": "Off-centre pivot under reflected scale",
+  "width": 272,
+  "height": 176,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "duration_frames": 60,
+  "background": [
+    0.05,
+    0.08,
+    0.11,
+    1
+  ],
+  "fonts": [],
+  "layers": [
+    {
+      "id": "horizontal-axis",
+      "content": {
+        "type": "rect",
+        "width": 200,
+        "height": 2
+      },
+      "transform": {
+        "x": 36,
+        "y": 83
+      },
+      "color": [
+        0.28,
+        0.33,
+        0.37,
+        1
+      ]
+    },
+    {
+      "id": "vertical-axis",
+      "content": {
+        "type": "rect",
+        "width": 2,
+        "height": 160
+      },
+      "transform": {
+        "x": 135,
+        "y": 4
+      },
+      "color": [
+        0.28,
+        0.33,
+        0.37,
+        1
+      ]
+    },
+    {
+      "id": "off-centre-arm",
+      "content": {
+        "type": "rect",
+        "width": 72,
+        "height": 32
+      },
+      "transform": {
+        "x": 116,
+        "y": 76,
+        "anchor": [
+          20,
+          8
+        ],
+        "scale_x": -1,
+        "scale_y": 1.5
+      },
+      "color": [
+        0.96,
+        0.58,
+        0.18,
+        1
+      ],
+      "animations": [
+        {
+          "property": "rotation_degrees",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 15,
+              "value": 90,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 30,
+              "value": 180,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 45,
+              "value": 270,
+              "easing": {
+                "type": "step"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fixed-pin",
+      "content": {
+        "type": "circle",
+        "radius": 3
+      },
+      "transform": {
+        "x": 136,
+        "y": 84
+      },
+      "color": [
+        0.96,
+        0.97,
+        0.98,
+        1
+      ]
+    }
+  ]
+}

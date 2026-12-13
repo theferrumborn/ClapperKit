@@ -1,0 +1,10 @@
+{
+  "authoring_version":1,"recipe":{"id":"morph-mark","revision":1},"instance_id":"tide","name":"Tide mark",
+  "canvas":{"width":480,"height":270,"fps":{"numerator":30,"denominator":1}},
+  "timeline":{"duration_frames":48,"events":{"phase_peak":23}},
+  "content":{"text":{"eyebrow":"FORM STUDY / 01","title":"Change\nwith purpose.","detail":"A continuous two-contour loop."}},
+  "theme":{"background":[0.025,0.065,0.09,1],"accent":[0.15,0.88,0.72,1],"ink":[0.96,0.98,0.96,1],"muted":[0.55,0.72,0.73,1]},
+  "parameters":{"mark_scale":1},"seed":17,
+  "fonts":[{"id":"sans","path":"assets/fonts/NotoSans-Regular.ttf","family":"Noto Sans"}],
+  "assets":[{"id":"marks","path":"assets/marks.svg","kind":"svg"}]
+}

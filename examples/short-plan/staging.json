@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "shots": [
+    {
+      "id": "door",
+      "camera": { "start": "Kapıya dönük orta plan", "end": "Bagetlere yakın plan", "movement": "Kapıya doğru yavaş yaklaş" },
+      "characters": [
+        { "id": "ece", "entry": { "x": 0.3, "y": 0.5 }, "exit": { "x": 0.4, "y": 0.5 }, "gaze": "Kapının yanında duran bagetler" }
+      ],
+      "protected_regions": [
+        { "id": "altyazi", "bounds": { "x": 0.1, "y": 0.8, "width": 0.8, "height": 0.15 } }
+      ],
+      "subjects": [
+        { "id": "ece.yuz", "phase": "start", "bounds": { "x": 0.23, "y": 0.15, "width": 0.14, "height": 0.18 } }
+      ]
+    },
+    {
+      "id": "bus",
+      "camera": { "start": "Duru solda, iki otobüs görünür", "end": "Duru sağda, iki otobüs görünür", "movement": "Yana kayarak otobüsleri göster" },
+      "characters": [
+        { "id": "duru", "entry": { "x": 0.35, "y": 0.5 }, "exit": { "x": 0.65, "y": 0.5 }, "gaze": "Önce soldaki sonra sağdaki otobüs" }
+      ],
+      "protected_regions": [
+        { "id": "altyazi", "bounds": { "x": 0.1, "y": 0.8, "width": 0.8, "height": 0.15 } }
+      ],
+      "subjects": [
+        { "id": "duru.yuz", "phase": "end", "bounds": { "x": 0.58, "y": 0.16, "width": 0.14, "height": 0.18 } }
+      ]
+    }
+  ]
+}

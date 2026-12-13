@@ -1,0 +1,227 @@
+{
+  "schema_version": 35,
+  "name": "Thin lens focus reference",
+  "width": 320,
+  "height": 180,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "duration_frames": 1,
+  "background": [
+    0,
+    0,
+    0,
+    1
+  ],
+  "fonts": [],
+  "layers": [
+    {
+      "id": "native-geometry",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "content": {
+        "type": "scene3d",
+        "scene": {
+          "width": 320,
+          "height": 180,
+          "clear_rgba": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "samples": "center",
+          "meshes": [
+            {
+              "id": "quad",
+              "source": {
+                "type": "indexed",
+                "vertices": [
+                  {
+                    "position": [
+                      -0.6,
+                      -0.6,
+                      -3.0
+                    ],
+                    "normal": [
+                      0,
+                      0,
+                      1
+                    ],
+                    "color": [
+                      1,
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  {
+                    "position": [
+                      0.6,
+                      -0.6,
+                      -3.0
+                    ],
+                    "normal": [
+                      0,
+                      0,
+                      1
+                    ],
+                    "color": [
+                      1,
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  {
+                    "position": [
+                      -0.6,
+                      0.6,
+                      -3.0
+                    ],
+                    "normal": [
+                      0,
+                      0,
+                      1
+                    ],
+                    "color": [
+                      1,
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  {
+                    "position": [
+                      0.6,
+                      0.6,
+                      -3.0
+                    ],
+                    "normal": [
+                      0,
+                      0,
+                      1
+                    ],
+                    "color": [
+                      1,
+                      1,
+                      1,
+                      1
+                    ]
+                  }
+                ],
+                "triangles": [
+                  [
+                    0,
+                    1,
+                    2
+                  ],
+                  [
+                    1,
+                    3,
+                    2
+                  ]
+                ]
+              }
+            }
+          ],
+          "materials": [
+            {
+              "id": "surface",
+              "base_rgba": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "alpha": {
+                "type": "opaque"
+              },
+              "diffuse": 1,
+              "specular_rgb": [
+                0,
+                0,
+                0
+              ],
+              "shininess": 1,
+              "cull": "none"
+            }
+          ],
+          "objects": [
+            {
+              "id": "quad",
+              "mesh": "quad",
+              "material": "surface",
+              "transform": {
+                "translation": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation_xyzw": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "animations": {
+                "translation": [],
+                "scale": [],
+                "rotation": []
+              },
+              "casts_shadow": false,
+              "receives_shadow": false
+            }
+          ],
+          "camera": {
+            "pose": {
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "rotation_xyzw": [
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            "animations": {
+              "translation": [],
+              "rotation": []
+            },
+            "projection": {
+              "type": "perspective",
+              "vertical_fov_degrees": 60
+            },
+            "near": 1,
+            "far": 9,
+            "depth_of_field": {
+              "aperture_radius": 0.5,
+              "focus_distance": 3.0
+            }
+          },
+          "ambient_rgb": [
+            1,
+            1,
+            1
+          ],
+          "lights": []
+        }
+      }
+    }
+  ],
+  "assets": []
+}

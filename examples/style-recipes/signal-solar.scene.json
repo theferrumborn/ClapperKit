@@ -1,0 +1,739 @@
+{
+  "schema_version": 10,
+  "name": "Solar buoy workshop",
+  "width": 640,
+  "height": 360,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "duration_frames": 120,
+  "seed": 4101,
+  "background": [
+    0.035,
+    0.063,
+    0.11,
+    1.0
+  ],
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "layers": [
+    {
+      "id": "r.solar.eyebrow",
+      "content": {
+        "type": "text",
+        "text": "OPEN SIGNAL / WORKSHOP 01",
+        "font": "sans",
+        "size": 10.799999999999999,
+        "max_width": 358.40000000000003
+      },
+      "color": [
+        0.27,
+        0.88,
+        0.72,
+        1.0
+      ],
+      "transform": {
+        "x": 41.6,
+        "y": 36.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.solar.headline",
+      "content": {
+        "type": "composition",
+        "composition": "c.r.solar.headline"
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": -25.6,
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.2,
+                "y1": 0.8,
+                "x2": 0.2,
+                "y2": 1.0
+              }
+            },
+            {
+              "frame": 18,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        },
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 18,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.solar.signal",
+      "content": {
+        "type": "composition",
+        "composition": "c.r.solar.signal"
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "scale_x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.85,
+              "easing": {
+                "type": "spring",
+                "mass": 1.0,
+                "stiffness": 100.0,
+                "damping": 15.0,
+                "initial_velocity": 0.0
+              }
+            },
+            {
+              "frame": 18,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 72,
+              "value": 1.035,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 102,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        },
+        {
+          "property": "scale_y",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.85,
+              "easing": {
+                "type": "spring",
+                "mass": 1.0,
+                "stiffness": 100.0,
+                "damping": 15.0,
+                "initial_velocity": 0.0
+              }
+            },
+            {
+              "frame": 18,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 72,
+              "value": 1.035,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 102,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.solar.chart-rule",
+      "content": {
+        "type": "rect",
+        "width": 313.6,
+        "height": 1.0,
+        "radius": 0.0
+      },
+      "color": [
+        0.58,
+        0.68,
+        0.74,
+        1.0
+      ],
+      "transform": {
+        "x": 41.6,
+        "y": 302.4,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 0.5
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.solar.measurement",
+      "content": {
+        "type": "composition",
+        "composition": "c.r.solar.measurement"
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 30,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 48,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        },
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": -19.2,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 30,
+              "value": -19.2,
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.2,
+                "y1": 0.8,
+                "x2": 0.2,
+                "y2": 1.0
+              }
+            },
+            {
+              "frame": 48,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.solar.footer",
+      "content": {
+        "type": "text",
+        "text": "ORIGINAL STUDY  /  FICTIONAL DATA  /  30 FPS",
+        "font": "sans",
+        "size": 10.08,
+        "max_width": 563.2
+      },
+      "color": [
+        0.58,
+        0.68,
+        0.74,
+        1.0
+      ],
+      "transform": {
+        "x": 41.6,
+        "y": 331.2,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 48,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 72,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    }
+  ],
+  "compositions": [
+    {
+      "id": "c.r.solar.headline",
+      "width": 640,
+      "height": 360,
+      "duration_frames": 120,
+      "seed": 10290266174586716074,
+      "background": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layers": [
+        {
+          "id": "r.solar.headline.title",
+          "content": {
+            "type": "text",
+            "text": "A SMALL BUOY.\nA CLEAR SIGNAL.",
+            "font": "sans",
+            "size": 37.08,
+            "max_width": 371.2
+          },
+          "color": [
+            0.93,
+            0.96,
+            0.97,
+            1.0
+          ],
+          "transform": {
+            "x": 38.4,
+            "y": 68.4,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "r.solar.headline.subtitle",
+          "content": {
+            "type": "text",
+            "text": "Three useful measures from an invented field test.",
+            "font": "sans",
+            "size": 13.319999999999999,
+            "max_width": 358.40000000000003
+          },
+          "color": [
+            0.58,
+            0.68,
+            0.74,
+            1.0
+          ],
+          "transform": {
+            "x": 41.6,
+            "y": 165.6,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        }
+      ]
+    },
+    {
+      "id": "c.r.solar.signal",
+      "width": 640,
+      "height": 360,
+      "duration_frames": 120,
+      "seed": 3487220770944625608,
+      "background": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layers": [
+        {
+          "id": "r.solar.signal.outer",
+          "content": {
+            "type": "circle",
+            "radius": 39.6
+          },
+          "color": [
+            0.93,
+            0.96,
+            0.97,
+            1.0
+          ],
+          "transform": {
+            "x": 512.0,
+            "y": 108.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "r.solar.signal.middle",
+          "content": {
+            "type": "circle",
+            "radius": 27.72
+          },
+          "color": [
+            0.27,
+            0.88,
+            0.72,
+            1.0
+          ],
+          "transform": {
+            "x": 512.0,
+            "y": 108.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "r.solar.signal.core",
+          "content": {
+            "type": "circle",
+            "radius": 13.68
+          },
+          "color": [
+            0.035,
+            0.063,
+            0.11,
+            1.0
+          ],
+          "transform": {
+            "x": 512.0,
+            "y": 108.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "r.solar.signal.link",
+          "content": {
+            "type": "rect",
+            "width": 83.2,
+            "height": 6.4799999999999995,
+            "radius": 2.0
+          },
+          "color": [
+            0.27,
+            0.88,
+            0.72,
+            1.0
+          ],
+          "transform": {
+            "x": 467.2,
+            "y": 167.4,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        }
+      ]
+    },
+    {
+      "id": "c.r.solar.measurement",
+      "width": 640,
+      "height": 360,
+      "duration_frames": 120,
+      "seed": 4696128090989790183,
+      "background": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layers": [
+        {
+          "id": "r.solar.measurement.metrics.range",
+          "content": {
+            "type": "rect",
+            "width": 86.61333333333334,
+            "height": 55.8,
+            "radius": 0.0
+          },
+          "color": [
+            0.27,
+            0.88,
+            0.72,
+            1.0
+          ],
+          "transform": {
+            "x": 56.96,
+            "y": 242.99999999999994,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "r.solar.measurement.metrics.solar",
+          "content": {
+            "type": "rect",
+            "width": 86.61333333333334,
+            "height": 77.4,
+            "radius": 0.0
+          },
+          "color": [
+            0.27,
+            0.88,
+            0.72,
+            1.0
+          ],
+          "transform": {
+            "x": 155.09333333333333,
+            "y": 221.39999999999995,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "r.solar.measurement.metrics.reuse",
+          "content": {
+            "type": "rect",
+            "width": 86.61333333333334,
+            "height": 66.6,
+            "radius": 0.0
+          },
+          "color": [
+            0.27,
+            0.88,
+            0.72,
+            1.0
+          ],
+          "transform": {
+            "x": 253.2266666666667,
+            "y": 232.19999999999996,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "r.solar.measurement.metric-legend.range.label",
+          "content": {
+            "type": "text",
+            "text": "RANGE / 62",
+            "font": "sans",
+            "size": 12.24,
+            "max_width": 217.60000000000002
+          },
+          "color": [
+            0.93,
+            0.96,
+            0.97,
+            1.0
+          ],
+          "transform": {
+            "x": 390.4,
+            "y": 216.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "r.solar.measurement.metric-legend.solar.label",
+          "content": {
+            "type": "text",
+            "text": "SOLAR / 86",
+            "font": "sans",
+            "size": 12.24,
+            "max_width": 217.60000000000002
+          },
+          "color": [
+            0.93,
+            0.96,
+            0.97,
+            1.0
+          ],
+          "transform": {
+            "x": 390.4,
+            "y": 237.6,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "r.solar.measurement.metric-legend.reuse.label",
+          "content": {
+            "type": "text",
+            "text": "REUSE / 74",
+            "font": "sans",
+            "size": 12.24,
+            "max_width": 217.60000000000002
+          },
+          "color": [
+            0.93,
+            0.96,
+            0.97,
+            1.0
+          ],
+          "transform": {
+            "x": 390.4,
+            "y": 259.2,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        }
+      ]
+    }
+  ]
+}

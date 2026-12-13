@@ -1,0 +1,19 @@
+{
+  "timing_version": 1,
+  "bindings": [
+    {
+      "role_path": [
+        "buoy",
+        "held-wake"
+      ],
+      "start": {
+        "type": "event",
+        "name": "draw_start"
+      },
+      "end": {
+        "type": "event",
+        "name": "draw_end"
+      }
+    }
+  ]
+}

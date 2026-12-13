@@ -1,0 +1,68 @@
+{
+  "schema_version": 6,
+  "name": "JSON precision projection probe",
+  "width": 64,
+  "height": 48,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "duration_frames": 1,
+  "seed": 0,
+  "background": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "fonts": [],
+  "layers": [
+    {
+      "id": "tiny-plane",
+      "content": {
+        "type": "rect",
+        "width": 5.960464477539063e-8,
+        "height": 5.960464477539063e-8,
+        "radius": 0.0
+      },
+      "color": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "transform": {
+        "x": 99999999.99999999,
+        "y": 100000000.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null,
+      "depth": {
+        "z": 0.0,
+        "keyframes": []
+      }
+    }
+  ],
+  "camera": {
+    "position": [
+      100000000.0,
+      100000000.0,
+      -1.4901161193847656e-8
+    ],
+    "projection": {
+      "type": "perspective",
+      "focal_length_px": 1.0
+    },
+    "near": 1e-9,
+    "far": 1.0,
+    "zoom": 1.0,
+    "roll_degrees": 0.0,
+    "order": "layer_order",
+    "animations": []
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "authoring_version":1,"id":"portrait-brief","revision":1,
+  "name":"Portrait Brief","description":"A portrait editorial title and finite, data-positioned callout cards.",
+  "parameters":{},"required_capabilities":["shapes","text","color_tokens","content_substitution","transform_tracks"],
+  "background":{"type":"token","name":"background"},
+  "nodes":[
+    {"type":"layer","layer":{"role":"eyebrow","content":{"type":"text","text":{"type":"slot","name":"eyebrow"},"font":"sans","size":{"type":"canvas","axis":"width","fraction":0.035},"max_width":{"type":"canvas","axis":"width","fraction":0.82}},"color":{"type":"token","name":"accent"},"transform":{"x":{"type":"canvas","axis":"width","fraction":0.08},"y":{"type":"canvas","axis":"height","fraction":0.09}},"animations":[]}},
+    {"type":"group","role":"headline","animations":[{"property":"opacity","keyframes":[{"at":{"type":"frame","frame":0},"value":{"type":"literal","value":0}},{"at":{"type":"event","name":"headline_in"},"value":{"type":"literal","value":1}}]}],"nodes":[
+      {"type":"layer","layer":{"role":"title","content":{"type":"text","text":{"type":"slot","name":"title"},"font":"sans","size":{"type":"canvas","axis":"width","fraction":0.105},"max_width":{"type":"canvas","axis":"width","fraction":0.84}},"color":{"type":"token","name":"primary"},"transform":{"x":{"type":"canvas","axis":"width","fraction":0.08},"y":{"type":"canvas","axis":"height","fraction":0.16}},"animations":[]}},
+      {"type":"layer","layer":{"role":"subtitle","content":{"type":"text","text":{"type":"slot","name":"subtitle"},"font":"sans","size":{"type":"canvas","axis":"width","fraction":0.039},"max_width":{"type":"canvas","axis":"width","fraction":0.82}},"color":{"type":"token","name":"muted"},"transform":{"x":{"type":"canvas","axis":"width","fraction":0.08},"y":{"type":"canvas","axis":"height","fraction":0.32}},"animations":[]}}
+    ]},
+    {"type":"for_each","role":"cards","items":"cards","nodes":[
+      {"type":"layer","layer":{"role":"panel","content":{"type":"rect","width":{"type":"canvas","axis":"width","fraction":0.84},"height":{"type":"canvas","axis":"height","fraction":0.105},"radius":{"type":"canvas","axis":"width","fraction":0.025}},"color":{"type":"token","name":"panel"},"transform":{"x":{"type":"canvas","axis":"width","fraction":0.08},"y":{"type":"multiply","left":{"type":"canvas","axis":"height","fraction":1},"right":{"type":"item_number","field":"y"}}},"animations":[{"property":"opacity","keyframes":[{"at":{"type":"frame","frame":0},"value":{"type":"literal","value":0}},{"at":{"type":"event","name":"cards_in"},"value":{"type":"literal","value":1}}]}]}},
+      {"type":"layer","layer":{"role":"label","content":{"type":"text","text":{"type":"item_text","field":"label"},"font":"sans","size":{"type":"canvas","axis":"width","fraction":0.047},"max_width":{"type":"canvas","axis":"width","fraction":0.68}},"color":{"type":"token","name":"primary"},"transform":{"x":{"type":"canvas","axis":"width","fraction":0.13},"y":{"type":"multiply","left":{"type":"canvas","axis":"height","fraction":1},"right":{"type":"item_number","field":"label_y"}}},"animations":[{"property":"opacity","keyframes":[{"at":{"type":"frame","frame":0},"value":{"type":"literal","value":0}},{"at":{"type":"event","name":"cards_in"},"value":{"type":"literal","value":1}}]}]}}
+    ]},
+    {"type":"layer","layer":{"role":"footer","content":{"type":"text","text":{"type":"slot","name":"footer"},"font":"sans","size":{"type":"canvas","axis":"width","fraction":0.029},"max_width":{"type":"canvas","axis":"width","fraction":0.82}},"color":{"type":"token","name":"muted"},"transform":{"x":{"type":"canvas","axis":"width","fraction":0.08},"y":{"type":"canvas","axis":"height","fraction":0.91}},"animations":[]}}
+  ]
+}

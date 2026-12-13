@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "operations": [
+    {
+      "type": "add_native_mesh",
+      "id": "native-geometry",
+      "mesh": {
+        "id": "edit-satellite-mesh",
+        "source": {"type": "uv_sphere", "radius": 0.25, "longitudes": 24, "latitudes": 12}
+      }
+    },
+    {
+      "type": "add_native_material",
+      "id": "native-geometry",
+      "material": {
+        "id": "edit-satellite-material",
+        "base_rgba": [1, 0.75, 0.125, 1],
+        "alpha": {"type": "opaque"},
+        "diffuse": 1,
+        "specular_rgb": [0.25, 0.25, 0.25],
+        "shininess": 32,
+        "cull": "back"
+      }
+    },
+    {
+      "type": "add_native_object",
+      "id": "native-geometry",
+      "object": {
+        "id": "edit-satellite-object",
+        "mesh": "edit-satellite-mesh",
+        "material": "edit-satellite-material",
+        "transform": {"translation": [0, 0.75, -4], "rotation_xyzw": [0, 0, 0, 1], "scale": [1, 1, 1]},
+        "animations": {"translation": [], "scale": [], "rotation": []},
+        "casts_shadow": false,
+        "receives_shadow": false
+      }
+    }
+  ]
+}

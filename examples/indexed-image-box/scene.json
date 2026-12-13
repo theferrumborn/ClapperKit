@@ -1,0 +1,22 @@
+{
+  "schema_version": 35,
+  "name": "Indexed palette-cycle placement",
+  "width": 100,
+  "height": 80,
+  "fps": {"numerator": 30, "denominator": 1},
+  "duration_frames": 2,
+  "background": [0, 0, 0, 0],
+  "fonts": [],
+  "assets": [{"id": "sprite", "kind": "png", "path": "source.png"}],
+  "layers": [{
+    "id": "sprite",
+    "color": [1, 1, 1, 1],
+    "content": {
+      "type": "indexed_image", "asset": "sprite", "width": 3, "height": 17,
+      "palette": {"type": "embedded", "cycle": {
+        "start": 2, "length": 4, "rate_hz": {"numerator": 30, "denominator": 1},
+        "phase_offset": 0, "direction": "forward", "clock": "owner"
+      }}
+    }
+  }]
+}

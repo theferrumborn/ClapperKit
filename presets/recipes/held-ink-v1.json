@@ -1,0 +1,776 @@
+{
+  "authoring_version": 1,
+  "id": "held-ink",
+  "revision": 1,
+  "name": "Held Ink",
+  "description": "Original buoy and weather vector study with independent source and mask drawing identities.",
+  "parameters": {},
+  "required_capabilities": [
+    "vectors",
+    "text",
+    "nested_composition",
+    "color_tokens",
+    "content_substitution"
+  ],
+  "background": {
+    "type": "token",
+    "name": "background"
+  },
+  "nodes": [
+    {
+      "type": "layer",
+      "layer": {
+        "role": "header",
+        "content": {
+          "type": "text",
+          "text": {
+            "type": "slot",
+            "name": "title"
+          },
+          "font": "sans",
+          "size": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.06
+          },
+          "max_width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.82
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "text"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.07
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.09
+          }
+        }
+      }
+    },
+    {
+      "type": "group",
+      "role": "buoy",
+      "transform": {
+        "x": {
+          "type": "canvas",
+          "axis": "width",
+          "fraction": 0.07
+        },
+        "y": {
+          "type": "canvas",
+          "axis": "height",
+          "fraction": 0.28
+        }
+      },
+      "nodes": [
+        {
+          "type": "layer",
+          "layer": {
+            "role": "held-wake",
+            "content": {
+              "type": "vector",
+              "shape": {
+                "source": {
+                  "type": "inline",
+                  "path": {
+                    "commands": [
+                      {
+                        "type": "move",
+                        "to": [
+                          20.0,
+                          148.0
+                        ]
+                      },
+                      {
+                        "type": "cubic",
+                        "control1": [
+                          56.0,
+                          127.0
+                        ],
+                        "control2": [
+                          82.0,
+                          159.0
+                        ],
+                        "to": [
+                          118.0,
+                          147.0
+                        ]
+                      },
+                      {
+                        "type": "cubic",
+                        "control1": [
+                          154.0,
+                          128.0
+                        ],
+                        "control2": [
+                          181.0,
+                          158.0
+                        ],
+                        "to": [
+                          220.0,
+                          144.0
+                        ]
+                      }
+                    ],
+                    "fill_rule": "non_zero"
+                  }
+                },
+                "fill": false,
+                "stroke": {
+                  "width": 3.0,
+                  "line_cap": "round",
+                  "line_join": "round",
+                  "miter_limit": 4.0,
+                  "dash_array": [],
+                  "dash_offset": 0.0
+                }
+              }
+            },
+            "color": {
+              "type": "token",
+              "name": "wake"
+            },
+            "transform": {
+              "x": {
+                "type": "literal",
+                "value": 0
+              },
+              "y": {
+                "type": "literal",
+                "value": 0
+              }
+            },
+            "animations": []
+          }
+        },
+        {
+          "type": "layer",
+          "layer": {
+            "role": "buoy-shell",
+            "content": {
+              "type": "vector",
+              "shape": {
+                "source": {
+                  "type": "inline",
+                  "path": {
+                    "commands": [
+                      {
+                        "type": "move",
+                        "to": [
+                          -45.0,
+                          -21.0
+                        ]
+                      },
+                      {
+                        "type": "cubic",
+                        "control1": [
+                          -41.0,
+                          -50.0
+                        ],
+                        "control2": [
+                          -14.0,
+                          -57.0
+                        ],
+                        "to": [
+                          0.0,
+                          -45.0
+                        ]
+                      },
+                      {
+                        "type": "cubic",
+                        "control1": [
+                          14.0,
+                          -57.0
+                        ],
+                        "control2": [
+                          41.0,
+                          -50.0
+                        ],
+                        "to": [
+                          45.0,
+                          -21.0
+                        ]
+                      },
+                      {
+                        "type": "cubic",
+                        "control1": [
+                          63.0,
+                          29.0
+                        ],
+                        "control2": [
+                          36.0,
+                          57.0
+                        ],
+                        "to": [
+                          0.0,
+                          53.0
+                        ]
+                      },
+                      {
+                        "type": "cubic",
+                        "control1": [
+                          -36.0,
+                          57.0
+                        ],
+                        "control2": [
+                          -63.0,
+                          29.0
+                        ],
+                        "to": [
+                          -45.0,
+                          -21.0
+                        ]
+                      },
+                      {
+                        "type": "close"
+                      },
+                      {
+                        "type": "move",
+                        "to": [
+                          14.0,
+                          -3.0
+                        ]
+                      },
+                      {
+                        "type": "cubic",
+                        "control1": [
+                          14.0,
+                          15.0
+                        ],
+                        "control2": [
+                          -14.0,
+                          15.0
+                        ],
+                        "to": [
+                          -14.0,
+                          -3.0
+                        ]
+                      },
+                      {
+                        "type": "cubic",
+                        "control1": [
+                          -14.0,
+                          -21.0
+                        ],
+                        "control2": [
+                          14.0,
+                          -21.0
+                        ],
+                        "to": [
+                          14.0,
+                          -3.0
+                        ]
+                      },
+                      {
+                        "type": "close"
+                      }
+                    ],
+                    "fill_rule": "even_odd"
+                  }
+                },
+                "fill": true,
+                "stroke": {
+                  "width": 2.0,
+                  "line_cap": "round",
+                  "line_join": "round",
+                  "miter_limit": 4.0,
+                  "dash_array": [],
+                  "dash_offset": 0.0
+                }
+              }
+            },
+            "color": {
+              "type": "token",
+              "name": "shell"
+            },
+            "transform": {
+              "x": {
+                "type": "literal",
+                "value": 120
+              },
+              "y": {
+                "type": "literal",
+                "value": 65
+              }
+            },
+            "animations": []
+          }
+        },
+        {
+          "type": "layer",
+          "layer": {
+            "role": "signal-mast",
+            "content": {
+              "type": "vector",
+              "shape": {
+                "source": {
+                  "type": "inline",
+                  "path": {
+                    "commands": [
+                      {
+                        "type": "move",
+                        "to": [
+                          0.0,
+                          -40.0
+                        ]
+                      },
+                      {
+                        "type": "line",
+                        "to": [
+                          0.0,
+                          -64.0
+                        ]
+                      },
+                      {
+                        "type": "line",
+                        "to": [
+                          28.0,
+                          -57.0
+                        ]
+                      },
+                      {
+                        "type": "line",
+                        "to": [
+                          0.0,
+                          -50.0
+                        ]
+                      }
+                    ],
+                    "fill_rule": "non_zero"
+                  }
+                },
+                "fill": false,
+                "stroke": {
+                  "width": 3.0,
+                  "line_cap": "round",
+                  "line_join": "round",
+                  "miter_limit": 4.0,
+                  "dash_array": [],
+                  "dash_offset": 0.0
+                }
+              }
+            },
+            "color": {
+              "type": "token",
+              "name": "accent"
+            },
+            "transform": {
+              "x": {
+                "type": "literal",
+                "value": 120
+              },
+              "y": {
+                "type": "literal",
+                "value": 65
+              }
+            },
+            "animations": []
+          }
+        }
+      ],
+      "animations": [
+        {
+          "property": "y",
+          "keyframes": [
+            {
+              "at": {
+                "type": "frame",
+                "frame": 0
+              },
+              "value": {
+                "type": "canvas",
+                "axis": "height",
+                "fraction": 0.28
+              }
+            },
+            {
+              "at": {
+                "type": "frame",
+                "frame": 150
+              },
+              "value": {
+                "type": "canvas",
+                "axis": "height",
+                "fraction": 0.22
+              }
+            },
+            {
+              "at": {
+                "type": "frame",
+                "frame": 299
+              },
+              "value": {
+                "type": "canvas",
+                "axis": "height",
+                "fraction": 0.28
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "role": "weather",
+      "transform": {
+        "x": {
+          "type": "canvas",
+          "axis": "width",
+          "fraction": 0.56
+        },
+        "y": {
+          "type": "canvas",
+          "axis": "height",
+          "fraction": 0.35
+        }
+      },
+      "nodes": [
+        {
+          "type": "layer",
+          "layer": {
+            "role": "weather-band",
+            "content": {
+              "type": "vector",
+              "shape": {
+                "source": {
+                  "type": "inline",
+                  "path": {
+                    "commands": [
+                      {
+                        "type": "move",
+                        "to": [
+                          24.0,
+                          30.0
+                        ]
+                      },
+                      {
+                        "type": "cubic",
+                        "control1": [
+                          64.0,
+                          4.0
+                        ],
+                        "control2": [
+                          144.0,
+                          70.0
+                        ],
+                        "to": [
+                          180.0,
+                          32.0
+                        ]
+                      },
+                      {
+                        "type": "line",
+                        "to": [
+                          180.0,
+                          92.0
+                        ]
+                      },
+                      {
+                        "type": "cubic",
+                        "control1": [
+                          128.0,
+                          68.0
+                        ],
+                        "control2": [
+                          72.0,
+                          104.0
+                        ],
+                        "to": [
+                          24.0,
+                          82.0
+                        ]
+                      },
+                      {
+                        "type": "line",
+                        "to": [
+                          24.0,
+                          30.0
+                        ]
+                      },
+                      {
+                        "type": "close"
+                      }
+                    ],
+                    "fill_rule": "non_zero"
+                  }
+                },
+                "fill": true
+              }
+            },
+            "color": {
+              "type": "token",
+              "name": "accent"
+            },
+            "transform": {
+              "x": {
+                "type": "literal",
+                "value": 0
+              },
+              "y": {
+                "type": "literal",
+                "value": 0
+              }
+            },
+            "animations": [],
+            "mask": {
+              "content": {
+                "type": "vector",
+                "shape": {
+                  "source": {
+                    "type": "inline",
+                    "path": {
+                      "commands": [
+                        {
+                          "type": "move",
+                          "to": [
+                            142.0,
+                            57.0
+                          ]
+                        },
+                        {
+                          "type": "cubic",
+                          "control1": [
+                            142.0,
+                            80.0
+                          ],
+                          "control2": [
+                            123.0,
+                            99.0
+                          ],
+                          "to": [
+                            100.0,
+                            99.0
+                          ]
+                        },
+                        {
+                          "type": "cubic",
+                          "control1": [
+                            77.0,
+                            99.0
+                          ],
+                          "control2": [
+                            58.0,
+                            80.0
+                          ],
+                          "to": [
+                            58.0,
+                            57.0
+                          ]
+                        },
+                        {
+                          "type": "cubic",
+                          "control1": [
+                            58.0,
+                            34.0
+                          ],
+                          "control2": [
+                            77.0,
+                            15.0
+                          ],
+                          "to": [
+                            100.0,
+                            15.0
+                          ]
+                        },
+                        {
+                          "type": "cubic",
+                          "control1": [
+                            123.0,
+                            15.0
+                          ],
+                          "control2": [
+                            142.0,
+                            34.0
+                          ],
+                          "to": [
+                            142.0,
+                            57.0
+                          ]
+                        },
+                        {
+                          "type": "close"
+                        },
+                        {
+                          "type": "move",
+                          "to": [
+                            117.0,
+                            57.0
+                          ]
+                        },
+                        {
+                          "type": "cubic",
+                          "control1": [
+                            117.0,
+                            66.4
+                          ],
+                          "control2": [
+                            109.4,
+                            74.0
+                          ],
+                          "to": [
+                            100.0,
+                            74.0
+                          ]
+                        },
+                        {
+                          "type": "cubic",
+                          "control1": [
+                            90.6,
+                            74.0
+                          ],
+                          "control2": [
+                            83.0,
+                            66.4
+                          ],
+                          "to": [
+                            83.0,
+                            57.0
+                          ]
+                        },
+                        {
+                          "type": "cubic",
+                          "control1": [
+                            83.0,
+                            47.6
+                          ],
+                          "control2": [
+                            90.6,
+                            40.0
+                          ],
+                          "to": [
+                            100.0,
+                            40.0
+                          ]
+                        },
+                        {
+                          "type": "cubic",
+                          "control1": [
+                            109.4,
+                            40.0
+                          ],
+                          "control2": [
+                            117.0,
+                            47.6
+                          ],
+                          "to": [
+                            117.0,
+                            57.0
+                          ]
+                        },
+                        {
+                          "type": "close"
+                        }
+                      ],
+                      "fill_rule": "even_odd"
+                    }
+                  },
+                  "fill": true
+                }
+              },
+              "transform": {
+                "x": 0.0,
+                "y": 0.0,
+                "scale_x": 1.0,
+                "scale_y": 1.0,
+                "rotation_degrees": 0.0,
+                "opacity": 1.0
+              },
+              "animations": [],
+              "invert": false
+            }
+          }
+        }
+      ],
+      "animations": [
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "at": {
+                "type": "frame",
+                "frame": 0
+              },
+              "value": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.56
+              }
+            },
+            {
+              "at": {
+                "type": "frame",
+                "frame": 150
+              },
+              "value": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.6
+              }
+            },
+            {
+              "at": {
+                "type": "frame",
+                "frame": 299
+              },
+              "value": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.56
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "footer",
+        "content": {
+          "type": "text",
+          "text": {
+            "type": "slot",
+            "name": "footer"
+          },
+          "font": "sans",
+          "size": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.027
+          },
+          "max_width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.82
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "text"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.07
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.9
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,568 @@
+{
+  "schema_version": 35,
+  "name": "Orbit design notes",
+  "width": 360,
+  "height": 640,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "duration_frames": 300,
+  "seed": 5302,
+  "background": [
+    0.95,
+    0.91,
+    0.83,
+    1.0
+  ],
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "layers": [
+    {
+      "id": "r.orbit.eyebrow",
+      "content": {
+        "type": "text",
+        "text": "DESIGN NOTES / 02",
+        "font": "sans",
+        "size": 12.6,
+        "max_width": 295.2
+      },
+      "color": [
+        0.7,
+        0.2,
+        0.16,
+        1.0
+      ],
+      "transform": {
+        "x": 28.8,
+        "y": 57.599999999999994,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.orbit.headline",
+      "content": {
+        "type": "composition",
+        "composition": "c.r.orbit.headline"
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 20,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.orbit.cards.shape.panel",
+      "content": {
+        "type": "rect",
+        "width": 302.4,
+        "height": 67.2,
+        "radius": 9.0
+      },
+      "color": [
+        0.86,
+        0.82,
+        0.76,
+        1.0
+      ],
+      "transform": {
+        "x": 28.8,
+        "y": 275.2,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 90,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.orbit.cards.shape.label",
+      "content": {
+        "type": "text",
+        "text": "01  FORM / CIRCLE",
+        "font": "sans",
+        "size": 16.92,
+        "max_width": 244.8
+      },
+      "color": [
+        0.13,
+        0.13,
+        0.2,
+        1.0
+      ],
+      "transform": {
+        "x": 46.8,
+        "y": 291.2,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 90,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.orbit.cards.motion.panel",
+      "content": {
+        "type": "rect",
+        "width": 302.4,
+        "height": 67.2,
+        "radius": 9.0
+      },
+      "color": [
+        0.86,
+        0.82,
+        0.76,
+        1.0
+      ],
+      "transform": {
+        "x": 28.8,
+        "y": 345.6,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 90,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.orbit.cards.motion.label",
+      "content": {
+        "type": "text",
+        "text": "02  MOTION / SLOW",
+        "font": "sans",
+        "size": 16.92,
+        "max_width": 244.8
+      },
+      "color": [
+        0.13,
+        0.13,
+        0.2,
+        1.0
+      ],
+      "transform": {
+        "x": 46.8,
+        "y": 361.6,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 90,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.orbit.cards.space.panel",
+      "content": {
+        "type": "rect",
+        "width": 302.4,
+        "height": 67.2,
+        "radius": 9.0
+      },
+      "color": [
+        0.86,
+        0.82,
+        0.76,
+        1.0
+      ],
+      "transform": {
+        "x": 28.8,
+        "y": 416.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 90,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.orbit.cards.space.label",
+      "content": {
+        "type": "text",
+        "text": "03  SPACE / OPEN",
+        "font": "sans",
+        "size": 16.92,
+        "max_width": 244.8
+      },
+      "color": [
+        0.13,
+        0.13,
+        0.2,
+        1.0
+      ],
+      "transform": {
+        "x": 46.8,
+        "y": 432.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 90,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.orbit.cards.tone.panel",
+      "content": {
+        "type": "rect",
+        "width": 302.4,
+        "height": 67.2,
+        "radius": 9.0
+      },
+      "color": [
+        0.86,
+        0.82,
+        0.76,
+        1.0
+      ],
+      "transform": {
+        "x": 28.8,
+        "y": 486.4,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 90,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.orbit.cards.tone.label",
+      "content": {
+        "type": "text",
+        "text": "04  TONE / WARM",
+        "font": "sans",
+        "size": 16.92,
+        "max_width": 244.8
+      },
+      "color": [
+        0.13,
+        0.13,
+        0.2,
+        1.0
+      ],
+      "transform": {
+        "x": 46.8,
+        "y": 502.4,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 90,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.orbit.footer",
+      "content": {
+        "type": "text",
+        "text": "AN ORIGINAL PORTRAIT BRIEF",
+        "font": "sans",
+        "size": 10.44,
+        "max_width": 295.2
+      },
+      "color": [
+        0.35,
+        0.36,
+        0.4,
+        1.0
+      ],
+      "transform": {
+        "x": 28.8,
+        "y": 582.4,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    }
+  ],
+  "compositions": [
+    {
+      "id": "c.r.orbit.headline",
+      "width": 360,
+      "height": 640,
+      "duration_frames": 300,
+      "seed": 1600975721308311037,
+      "background": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layers": [
+        {
+          "id": "r.orbit.headline.title",
+          "content": {
+            "type": "text",
+            "text": "ORBIT\nSTUDIES",
+            "font": "sans",
+            "size": 37.8,
+            "max_width": 302.4
+          },
+          "color": [
+            0.13,
+            0.13,
+            0.2,
+            1.0
+          ],
+          "transform": {
+            "x": 28.8,
+            "y": 102.4,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "r.orbit.headline.subtitle",
+          "content": {
+            "type": "text",
+            "text": "Four invented signals from a small studio.",
+            "font": "sans",
+            "size": 14.04,
+            "max_width": 295.2
+          },
+          "color": [
+            0.35,
+            0.36,
+            0.4,
+            1.0
+          ],
+          "transform": {
+            "x": 28.8,
+            "y": 204.8,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        }
+      ]
+    }
+  ]
+}

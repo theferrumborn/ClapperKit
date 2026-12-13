@@ -1,0 +1,266 @@
+{
+  "schema_version": 35,
+  "name": "PAPER / FIELD",
+  "width": 640,
+  "height": 360,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "duration_frames": 120,
+  "seed": 20261031,
+  "background": [
+    0.91,
+    0.88,
+    0.79,
+    1
+  ],
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "assets": [
+    {
+      "id": "cut-a",
+      "path": "assets/cutout-a.png",
+      "kind": "png"
+    },
+    {
+      "id": "cut-b",
+      "path": "assets/cutout-b.png",
+      "kind": "png"
+    }
+  ],
+  "layers": [
+    {
+      "id": "title",
+      "content": {
+        "type": "text",
+        "text": "PAPER / FIELD",
+        "font": "sans",
+        "size": 34,
+        "max_width": 600.0
+      },
+      "color": [
+        0.19,
+        0.25,
+        0.22,
+        1
+      ],
+      "transform": {
+        "x": 32,
+        "y": 24,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "subtitle",
+      "content": {
+        "type": "text",
+        "text": "A SMALL ARCHIVE OF IMPOSSIBLE OBJECTS",
+        "font": "sans",
+        "size": 11,
+        "max_width": 600.0
+      },
+      "color": [
+        0.19,
+        0.25,
+        0.22,
+        1
+      ],
+      "transform": {
+        "x": 34,
+        "y": 72,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "paper",
+      "content": {
+        "type": "rect",
+        "width": 540.0,
+        "height": 195.0,
+        "radius": 3.0
+      },
+      "color": [
+        0.8,
+        0.35,
+        0.2,
+        1
+      ],
+      "transform": {
+        "x": 48,
+        "y": 112,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": -2,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "first",
+      "content": {
+        "type": "image",
+        "asset": "cut-a",
+        "width": 190.0,
+        "height": 190.0
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 125,
+        "y": 130,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": -6,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "rotation_degrees",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": -6,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 24,
+              "value": 4,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 60,
+              "value": -3,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 96,
+              "value": 2,
+              "easing": {
+                "type": "step"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "second",
+      "content": {
+        "type": "image",
+        "asset": "cut-b",
+        "width": 190.0,
+        "height": 190.0
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 337,
+        "y": 126,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 7,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "rotation_degrees",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 7,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 18,
+              "value": -3,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 54,
+              "value": 5,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 90,
+              "value": -2,
+              "easing": {
+                "type": "step"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "footer",
+      "content": {
+        "type": "text",
+        "text": "01 / HAND CUT   -   02 / HELD POSES",
+        "font": "sans",
+        "size": 12,
+        "max_width": 600.0
+      },
+      "color": [
+        0.19,
+        0.25,
+        0.22,
+        1
+      ],
+      "transform": {
+        "x": 34,
+        "y": 326,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    }
+  ]
+}

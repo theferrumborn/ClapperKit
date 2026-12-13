@@ -1,0 +1,18 @@
+{
+  "sample_rate": 24000,
+  "sample_frames": 110000,
+  "cues": [
+    {
+      "source": "a.pcm",
+      "text": "Duru, gel.",
+      "start_sample": 19200,
+      "end_sample": 52800
+    },
+    {
+      "source": "b.pcm",
+      "text": "Şimdi mi?",
+      "start_sample": 62400,
+      "end_sample": 100800
+    }
+  ]
+}

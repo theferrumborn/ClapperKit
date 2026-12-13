@@ -1,0 +1,207 @@
+{
+  "format_version": 1,
+  "name": "Damped motion typography study",
+  "width": 640,
+  "height": 360,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "background": "#0d151f",
+  "theme": {
+    "text": "#f0f4f8",
+    "accent": "#6fe4c5",
+    "muted": "#8fabb9"
+  },
+  "font": {
+    "path": "assets/NotoSans-Regular.ttf",
+    "family": "Noto Sans"
+  },
+  "scenes": [
+    {
+      "id": "study",
+      "duration_frames": 90,
+      "elements": [
+        {
+          "id": "backplate",
+          "kind": "rect",
+          "x": 18,
+          "y": 18,
+          "width": 604,
+          "height": 324,
+          "radius": 12,
+          "color": "#14202d"
+        },
+        {
+          "id": "header",
+          "kind": "text",
+          "text": "DAMPED MOTION",
+          "x": 36,
+          "y": 30,
+          "size": 25,
+          "max_width": 500,
+          "color": "#f0f4f8"
+        },
+        {
+          "id": "subhead",
+          "kind": "text",
+          "text": "CODE   /   MODEL   /   PLAYBACK",
+          "x": 38,
+          "y": 65,
+          "size": 11,
+          "max_width": 500,
+          "color": "#90aabc"
+        },
+        {
+          "id": "rule",
+          "kind": "rect",
+          "x": 38,
+          "y": 84,
+          "width": 564,
+          "height": 1,
+          "color": "#40576a"
+        },
+        {
+          "id": "code-panel",
+          "kind": "rect",
+          "x": 36,
+          "y": 100,
+          "width": 321,
+          "height": 185,
+          "radius": 8,
+          "color": "#0d1722"
+        },
+        {
+          "id": "formula-panel",
+          "kind": "rect",
+          "x": 370,
+          "y": 100,
+          "width": 234,
+          "height": 185,
+          "radius": 8,
+          "color": "#1c3140"
+        },
+        {
+          "id": "code-label",
+          "kind": "text",
+          "text": "RUST  /  SIGNAL",
+          "x": 50,
+          "y": 113,
+          "size": 11,
+          "max_width": 250,
+          "color": "#8faec0"
+        },
+        {
+          "id": "formula-label",
+          "kind": "text",
+          "text": "EQUATION  /  RESPONSE",
+          "x": 384,
+          "y": 113,
+          "size": 11,
+          "max_width": 210,
+          "color": "#9fc8cc"
+        },
+        {
+          "id": "code",
+          "kind": "code",
+          "text": "fn ease(t: f32) -> f32 {\n  1.0 - (-5.0 * t).exp()\n}",
+          "language": "rust",
+          "x": 44,
+          "y": 143,
+          "size": 13,
+          "cell_width": 10.0,
+          "line_height": 24,
+          "padding": 6,
+          "line_numbers": true,
+          "color": "#e4e8ef",
+          "syntax_palette": {
+            "keyword": "#b89df6",
+            "number": "#f3c777",
+            "text": "#e4e8ef",
+            "comment": "#91a3b5",
+            "line_number": "#637d91"
+          }
+        },
+        {
+          "id": "formula",
+          "kind": "latex",
+          "text": "\\frac{1 - e^{-5t}}{1 + \\alpha^2}",
+          "x": 394,
+          "y": 160,
+          "size": 25,
+          "color": "#f3eee4",
+          "enter": {
+            "kind": "fade",
+            "duration_frames": 8
+          }
+        },
+        {
+          "id": "pulse",
+          "kind": "circle",
+          "x": 43,
+          "y": 317,
+          "radius": 4,
+          "color": "#6fe4c5",
+          "enter": {
+            "kind": "fade",
+            "duration_frames": 3
+          },
+          "exit": {
+            "kind": "fade",
+            "duration_frames": 3
+          }
+        },
+        {
+          "id": "footer",
+          "kind": "text",
+          "text": "FRAME-BASED   •   NATIVE TYPE",
+          "x": 56,
+          "y": 307,
+          "size": 11,
+          "max_width": 350,
+          "color": "#8faec0"
+        },
+        {
+          "id": "footer-right",
+          "kind": "text",
+          "text": "30 FPS",
+          "x": 541,
+          "y": 307,
+          "size": 11,
+          "max_width": 70,
+          "color": "#8faec0"
+        }
+      ],
+      "flow": {
+        "type": "all",
+        "children": [
+          {
+            "type": "play",
+            "element": "code",
+            "duration_frames": 90
+          },
+          {
+            "type": "sequence",
+            "offset_frames": 10,
+            "children": [
+              {
+                "type": "loop",
+                "count": 4,
+                "child": {
+                  "type": "play",
+                  "element": "pulse",
+                  "duration_frames": 15
+                }
+              },
+              {
+                "type": "play",
+                "element": "formula",
+                "duration_frames": 80
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

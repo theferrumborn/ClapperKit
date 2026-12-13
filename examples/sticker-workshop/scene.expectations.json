@@ -1,0 +1,70 @@
+{
+  "alpha_authoring": "64 exact integer subpixel sites per native pixel; true interior holes; straight sRGB RGBA8",
+  "audio": false,
+  "authorship": "Independent cut polygons, apertures, stripe colors, words, data and motion; no creator art, prompt, music or reference code copied",
+  "chart_common_scale": [
+    0,
+    100
+  ],
+  "chart_labels": [
+    "Dawn",
+    "Noon",
+    "Dusk",
+    "Night"
+  ],
+  "chart_settle_frames": [
+    90,
+    102,
+    114,
+    126
+  ],
+  "chart_values_percent": [
+    38,
+    56,
+    73,
+    88
+  ],
+  "cutout_count": 2,
+  "cutout_native_size": [
+    128,
+    128
+  ],
+  "display_extent": 320.0,
+  "fps": {
+    "denominator": 1,
+    "numerator": 30
+  },
+  "frames": 300,
+  "full_target_outline_work_units": 211507200,
+  "limits": "The outline is a discrete disk threshold operation with no added geometric AA; original cutout coverage retains partial alpha. Source assets are small and enlarged. No render/decode/performance/human result is inferred.",
+  "outline_disk_taps": [
+    29,
+    49
+  ],
+  "outline_radius_owner_px": [
+    3,
+    4
+  ],
+  "outline_scope": "Outlined after source/camera placement in the root owner; camera zoom does not multiply the declared radius",
+  "recommended_frames": [
+    0,
+    30,
+    90,
+    150,
+    240,
+    299
+  ],
+  "schema_version": 35,
+  "scope": "Original functional runtime fixture, not a completed recipe, human review or measured throughput",
+  "seconds": 10,
+  "shuffled_seek_order": [
+    150,
+    0,
+    90,
+    150
+  ],
+  "size": [
+    1920,
+    1080
+  ]
+}

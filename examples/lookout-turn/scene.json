@@ -1,0 +1,1649 @@
+{
+  "schema_version": 35,
+  "name": "Lookout / changing character angles",
+  "width": 240,
+  "height": 144,
+  "fps": {
+    "numerator": 24,
+    "denominator": 1
+  },
+  "duration_frames": 72,
+  "fonts": [],
+  "assets": [
+    {
+      "id": "lookout",
+      "kind": "svg",
+      "path": "lookout.svg"
+    }
+  ],
+  "background": [
+    0.95,
+    0.88,
+    0.73,
+    1
+  ],
+  "camera": {
+    "position": [
+      118,
+      72,
+      -160
+    ],
+    "projection": {
+      "type": "perspective",
+      "focal_length_px": 160
+    },
+    "near": 1,
+    "far": 500,
+    "animations": [
+      {
+        "property": "x",
+        "keyframes": [
+          {
+            "frame": 0,
+            "value": 107
+          },
+          {
+            "frame": 71,
+            "value": 129
+          }
+        ]
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "peaks",
+      "content": {
+        "type": "vector",
+        "shape": {
+          "source": {
+            "type": "svg_path",
+            "asset": "lookout",
+            "path_id": "peaks"
+          },
+          "fill": true
+        }
+      },
+      "color": [
+        0.647059,
+        0.709804,
+        0.67451,
+        1
+      ],
+      "depth": {
+        "z": 150
+      }
+    },
+    {
+      "id": "ridge",
+      "content": {
+        "type": "vector",
+        "shape": {
+          "source": {
+            "type": "svg_path",
+            "asset": "lookout",
+            "path_id": "ridge"
+          },
+          "fill": true
+        }
+      },
+      "color": [
+        0.462745,
+        0.556863,
+        0.509804,
+        1
+      ],
+      "depth": {
+        "z": 70
+      }
+    },
+    {
+      "id": "fern",
+      "content": {
+        "type": "vector",
+        "shape": {
+          "source": {
+            "type": "svg_path",
+            "asset": "lookout",
+            "path_id": "fern"
+          },
+          "fill": true
+        }
+      },
+      "color": [
+        0.278431,
+        0.372549,
+        0.34902,
+        1
+      ],
+      "depth": {
+        "z": 0
+      }
+    },
+    {
+      "id": "post",
+      "content": {
+        "type": "vector",
+        "shape": {
+          "source": {
+            "type": "svg_path",
+            "asset": "lookout",
+            "path_id": "post"
+          },
+          "fill": true
+        }
+      },
+      "color": [
+        0.27451,
+        0.243137,
+        0.215686,
+        1
+      ],
+      "depth": {
+        "z": -15
+      }
+    },
+    {
+      "id": "pose-right-profile",
+      "content": {
+        "type": "composition",
+        "composition": "right-profile"
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "start_frame": 0,
+      "end_frame": 10,
+      "depth": {
+        "z": 0
+      }
+    },
+    {
+      "id": "pose-right-rear-quarter",
+      "content": {
+        "type": "composition",
+        "composition": "right-rear-quarter"
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "start_frame": 10,
+      "end_frame": 20,
+      "depth": {
+        "z": 0
+      }
+    },
+    {
+      "id": "pose-back",
+      "content": {
+        "type": "composition",
+        "composition": "back"
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "start_frame": 20,
+      "end_frame": 32,
+      "depth": {
+        "z": 0
+      }
+    },
+    {
+      "id": "pose-left-rear-quarter",
+      "content": {
+        "type": "composition",
+        "composition": "left-rear-quarter"
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "start_frame": 32,
+      "end_frame": 42,
+      "depth": {
+        "z": 0
+      }
+    },
+    {
+      "id": "pose-left-profile",
+      "content": {
+        "type": "composition",
+        "composition": "left-profile"
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "start_frame": 42,
+      "end_frame": 51,
+      "depth": {
+        "z": 0
+      }
+    },
+    {
+      "id": "pose-front-quarter",
+      "content": {
+        "type": "composition",
+        "composition": "front-quarter"
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "start_frame": 51,
+      "end_frame": 61,
+      "depth": {
+        "z": 0
+      }
+    },
+    {
+      "id": "pose-front",
+      "content": {
+        "type": "composition",
+        "composition": "front"
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "start_frame": 61,
+      "end_frame": 72,
+      "depth": {
+        "z": 0
+      }
+    }
+  ],
+  "compositions": [
+    {
+      "id": "right-profile",
+      "width": 240,
+      "height": 144,
+      "duration_frames": 72,
+      "background": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "layers": [
+        {
+          "id": "pack-edge",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "pack-edge"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.211765,
+            0.27451,
+            0.34902,
+            1
+          ]
+        },
+        {
+          "id": "coat",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "coat"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.917647,
+            0.666667,
+            0.27451,
+            1
+          ]
+        },
+        {
+          "id": "sleeve",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "sleeve"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.729412,
+            0.466667,
+            0.223529,
+            1
+          ]
+        },
+        {
+          "id": "scarf",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "scarf"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.670588,
+            0.258824,
+            0.211765,
+            1
+          ]
+        },
+        {
+          "id": "skin-side",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "skin-side"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.909804,
+            0.690196,
+            0.505882,
+            1
+          ]
+        },
+        {
+          "id": "hair-side",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "hair-side"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.196078,
+            0.176471,
+            0.239216,
+            1
+          ]
+        },
+        {
+          "id": "eye-right",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "eye-right"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.196078,
+            0.176471,
+            0.239216,
+            1
+          ]
+        },
+        {
+          "id": "strap",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "strap"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.301961,
+            0.32549,
+            0.313725,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "right-rear-quarter",
+      "width": 240,
+      "height": 144,
+      "duration_frames": 72,
+      "background": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "layers": [
+        {
+          "id": "coat",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "coat"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.917647,
+            0.666667,
+            0.27451,
+            1
+          ]
+        },
+        {
+          "id": "sleeve",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "sleeve"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.729412,
+            0.466667,
+            0.223529,
+            1
+          ]
+        },
+        {
+          "id": "scarf",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "scarf"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.670588,
+            0.258824,
+            0.211765,
+            1
+          ]
+        },
+        {
+          "id": "pack",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "pack"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.337255,
+            0.419608,
+            0.4,
+            1
+          ],
+          "transform": {
+            "x": 22,
+            "scale_x": 0.78
+          }
+        },
+        {
+          "id": "pocket",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "pocket"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.215686,
+            0.305882,
+            0.305882,
+            1
+          ],
+          "transform": {
+            "x": 22,
+            "scale_x": 0.78
+          }
+        },
+        {
+          "id": "cheek-away",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "cheek-away"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.909804,
+            0.690196,
+            0.505882,
+            1
+          ]
+        },
+        {
+          "id": "hair-away",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "hair-away"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.196078,
+            0.176471,
+            0.239216,
+            1
+          ]
+        },
+        {
+          "id": "hair-glint",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "hair-glint"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.329412,
+            0.254902,
+            0.341176,
+            1
+          ]
+        },
+        {
+          "id": "tie",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "tie"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.67451,
+            0.286275,
+            0.215686,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "width": 240,
+      "height": 144,
+      "duration_frames": 72,
+      "background": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "layers": [
+        {
+          "id": "coat",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "coat"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.917647,
+            0.666667,
+            0.27451,
+            1
+          ]
+        },
+        {
+          "id": "scarf",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "scarf"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.670588,
+            0.258824,
+            0.211765,
+            1
+          ]
+        },
+        {
+          "id": "pack",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "pack"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.337255,
+            0.419608,
+            0.4,
+            1
+          ]
+        },
+        {
+          "id": "pocket",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "pocket"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.215686,
+            0.305882,
+            0.305882,
+            1
+          ]
+        },
+        {
+          "id": "hair-back",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "hair-back"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.196078,
+            0.176471,
+            0.239216,
+            1
+          ]
+        },
+        {
+          "id": "hair-glint",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "hair-glint"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.329412,
+            0.254902,
+            0.341176,
+            1
+          ]
+        },
+        {
+          "id": "tie",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "tie"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.67451,
+            0.286275,
+            0.215686,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "left-rear-quarter",
+      "width": 240,
+      "height": 144,
+      "duration_frames": 72,
+      "background": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "layers": [
+        {
+          "id": "coat",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "coat"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.917647,
+            0.666667,
+            0.27451,
+            1
+          ],
+          "transform": {
+            "x": 236,
+            "scale_x": -1
+          }
+        },
+        {
+          "id": "sleeve",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "sleeve"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.729412,
+            0.466667,
+            0.223529,
+            1
+          ],
+          "transform": {
+            "x": 236,
+            "scale_x": -1
+          }
+        },
+        {
+          "id": "scarf",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "scarf"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.670588,
+            0.258824,
+            0.211765,
+            1
+          ],
+          "transform": {
+            "x": 236,
+            "scale_x": -1
+          }
+        },
+        {
+          "id": "pack",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "pack"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.337255,
+            0.419608,
+            0.4,
+            1
+          ],
+          "transform": {
+            "x": 214,
+            "scale_x": -0.78
+          }
+        },
+        {
+          "id": "pocket",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "pocket"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.215686,
+            0.305882,
+            0.305882,
+            1
+          ],
+          "transform": {
+            "x": 214,
+            "scale_x": -0.78
+          }
+        },
+        {
+          "id": "cheek-away",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "cheek-away"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.909804,
+            0.690196,
+            0.505882,
+            1
+          ],
+          "transform": {
+            "x": 236,
+            "scale_x": -1
+          }
+        },
+        {
+          "id": "hair-away",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "hair-away"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.196078,
+            0.176471,
+            0.239216,
+            1
+          ],
+          "transform": {
+            "x": 236,
+            "scale_x": -1
+          }
+        },
+        {
+          "id": "hair-glint",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "hair-glint"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.329412,
+            0.254902,
+            0.341176,
+            1
+          ],
+          "transform": {
+            "x": 236,
+            "scale_x": -1
+          }
+        },
+        {
+          "id": "tie",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "tie"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.67451,
+            0.286275,
+            0.215686,
+            1
+          ],
+          "transform": {
+            "x": 236,
+            "scale_x": -1
+          }
+        }
+      ]
+    },
+    {
+      "id": "left-profile",
+      "width": 240,
+      "height": 144,
+      "duration_frames": 72,
+      "background": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "layers": [
+        {
+          "id": "pack-edge",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "pack-edge"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.211765,
+            0.27451,
+            0.34902,
+            1
+          ],
+          "transform": {
+            "x": 236,
+            "scale_x": -1
+          }
+        },
+        {
+          "id": "coat",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "coat"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.917647,
+            0.666667,
+            0.27451,
+            1
+          ],
+          "transform": {
+            "x": 236,
+            "scale_x": -1
+          }
+        },
+        {
+          "id": "sleeve",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "sleeve"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.729412,
+            0.466667,
+            0.223529,
+            1
+          ],
+          "transform": {
+            "x": 236,
+            "scale_x": -1
+          }
+        },
+        {
+          "id": "scarf",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "scarf"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.670588,
+            0.258824,
+            0.211765,
+            1
+          ],
+          "transform": {
+            "x": 236,
+            "scale_x": -1
+          }
+        },
+        {
+          "id": "skin-side",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "skin-side"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.909804,
+            0.690196,
+            0.505882,
+            1
+          ],
+          "transform": {
+            "x": 236,
+            "scale_x": -1
+          }
+        },
+        {
+          "id": "hair-side",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "hair-side"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.196078,
+            0.176471,
+            0.239216,
+            1
+          ],
+          "transform": {
+            "x": 236,
+            "scale_x": -1
+          }
+        },
+        {
+          "id": "eye-right",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "eye-right"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.196078,
+            0.176471,
+            0.239216,
+            1
+          ],
+          "transform": {
+            "x": 236,
+            "scale_x": -1
+          }
+        },
+        {
+          "id": "strap",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "strap"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.301961,
+            0.32549,
+            0.313725,
+            1
+          ],
+          "transform": {
+            "x": 236,
+            "scale_x": -1
+          }
+        }
+      ]
+    },
+    {
+      "id": "front-quarter",
+      "width": 240,
+      "height": 144,
+      "duration_frames": 72,
+      "background": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "layers": [
+        {
+          "id": "coat",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "coat"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.917647,
+            0.666667,
+            0.27451,
+            1
+          ]
+        },
+        {
+          "id": "sleeve",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "sleeve"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.729412,
+            0.466667,
+            0.223529,
+            1
+          ]
+        },
+        {
+          "id": "scarf",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "scarf"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.670588,
+            0.258824,
+            0.211765,
+            1
+          ]
+        },
+        {
+          "id": "tail",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "tail"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.72549,
+            0.333333,
+            0.254902,
+            1
+          ]
+        },
+        {
+          "id": "skin-three",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "skin-three"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.909804,
+            0.690196,
+            0.505882,
+            1
+          ]
+        },
+        {
+          "id": "hair-three",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "hair-three"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.196078,
+            0.176471,
+            0.239216,
+            1
+          ]
+        },
+        {
+          "id": "eye-three",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "eye-three"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.196078,
+            0.176471,
+            0.239216,
+            1
+          ]
+        },
+        {
+          "id": "lips",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "lips"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.682353,
+            0.407843,
+            0.337255,
+            1
+          ]
+        },
+        {
+          "id": "strap",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "strap"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.301961,
+            0.32549,
+            0.313725,
+            1
+          ]
+        },
+        {
+          "id": "nose-three",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "nose-three"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.682353,
+            0.407843,
+            0.337255,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "width": 240,
+      "height": 144,
+      "duration_frames": 72,
+      "background": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "layers": [
+        {
+          "id": "coat",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "coat"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.917647,
+            0.666667,
+            0.27451,
+            1
+          ]
+        },
+        {
+          "id": "sleeve",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "sleeve"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.729412,
+            0.466667,
+            0.223529,
+            1
+          ]
+        },
+        {
+          "id": "scarf",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "scarf"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.670588,
+            0.258824,
+            0.211765,
+            1
+          ]
+        },
+        {
+          "id": "tail",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "tail"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.72549,
+            0.333333,
+            0.254902,
+            1
+          ]
+        },
+        {
+          "id": "skin-front",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "skin-front"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.909804,
+            0.690196,
+            0.505882,
+            1
+          ]
+        },
+        {
+          "id": "hair-front",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "hair-front"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.196078,
+            0.176471,
+            0.239216,
+            1
+          ]
+        },
+        {
+          "id": "eyes-front",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "eyes-front"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.196078,
+            0.176471,
+            0.239216,
+            1
+          ]
+        },
+        {
+          "id": "lips",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "lips"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.682353,
+            0.407843,
+            0.337255,
+            1
+          ]
+        },
+        {
+          "id": "strap",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "lookout",
+                "path_id": "strap"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.301961,
+            0.32549,
+            0.313725,
+            1
+          ]
+        }
+      ]
+    }
+  ]
+}

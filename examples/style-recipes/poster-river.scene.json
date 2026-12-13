@@ -1,0 +1,1560 @@
+{
+  "schema_version": 10,
+  "name": "River patterns poster",
+  "width": 810,
+  "height": 360,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "duration_frames": 180,
+  "seed": 9109,
+  "background": [
+    0.06,
+    0.12,
+    0.24,
+    1.0
+  ],
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "layers": [
+    {
+      "id": "r.patterns.edition",
+      "content": {
+        "type": "text",
+        "text": "FIELD NOTES / 02",
+        "font": "sans",
+        "size": 10.799999999999999,
+        "max_width": 696.6
+      },
+      "color": [
+        0.58,
+        0.69,
+        0.79,
+        1.0
+      ],
+      "transform": {
+        "x": 52.65,
+        "y": 32.4,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.patterns.title",
+      "content": {
+        "type": "text",
+        "text": "RIVER\nPATTERNS",
+        "font": "sans",
+        "size": 43.199999999999996,
+        "max_width": 356.4
+      },
+      "color": [
+        0.96,
+        0.94,
+        0.83,
+        1.0
+      ],
+      "transform": {
+        "x": 48.6,
+        "y": 90.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": -24.3,
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.2,
+                "y1": 0.8,
+                "x2": 0.2,
+                "y2": 1.0
+              }
+            },
+            {
+              "frame": 24,
+              "value": 48.6,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        },
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 24,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.patterns.subtitle",
+      "content": {
+        "type": "text",
+        "text": "Six routes. A new direction.",
+        "font": "sans",
+        "size": 12.600000000000001,
+        "max_width": 348.3
+      },
+      "color": [
+        0.96,
+        0.94,
+        0.83,
+        1.0
+      ],
+      "transform": {
+        "x": 52.65,
+        "y": 248.39999999999998,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.patterns.rule",
+      "content": {
+        "type": "rect",
+        "width": 1.0,
+        "height": 226.8,
+        "radius": 0.0
+      },
+      "color": [
+        0.58,
+        0.69,
+        0.79,
+        1.0
+      ],
+      "transform": {
+        "x": 413.1,
+        "y": 68.4,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 0.45
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.patterns.modules.reed.stem",
+      "content": {
+        "type": "rect",
+        "width": 85.05,
+        "height": 7.92,
+        "radius": 2.0
+      },
+      "color": [
+        0.96,
+        0.94,
+        0.83,
+        1.0
+      ],
+      "transform": {
+        "x": 486.0,
+        "y": 115.2,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": -30.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "scale_x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.01,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 24,
+              "value": 0.01,
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.2,
+                "y1": 0.8,
+                "x2": 0.2,
+                "y2": 1.0
+              }
+            },
+            {
+              "frame": 60,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        },
+        {
+          "property": "rotation_degrees",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": -30.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 96,
+              "value": -30.0,
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.2,
+                "y1": 0.8,
+                "x2": 0.2,
+                "y2": 1.0
+              }
+            },
+            {
+              "frame": 156,
+              "value": 60.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.patterns.modules.reed.disc",
+      "content": {
+        "type": "circle",
+        "radius": 22.68
+      },
+      "color": [
+        0.37,
+        0.79,
+        0.96,
+        1.0
+      ],
+      "transform": {
+        "x": 486.0,
+        "y": 115.2,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "scale_x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.05,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 24,
+              "value": 0.05,
+              "easing": {
+                "type": "spring",
+                "mass": 1.0,
+                "stiffness": 100.0,
+                "damping": 15.0,
+                "initial_velocity": 0.0
+              }
+            },
+            {
+              "frame": 60,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        },
+        {
+          "property": "scale_y",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.05,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 24,
+              "value": 0.05,
+              "easing": {
+                "type": "spring",
+                "mass": 1.0,
+                "stiffness": 100.0,
+                "damping": 15.0,
+                "initial_velocity": 0.0
+              }
+            },
+            {
+              "frame": 60,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.patterns.modules.reed.label",
+      "content": {
+        "type": "text",
+        "text": "A",
+        "font": "sans",
+        "size": 10.440000000000001,
+        "max_width": 97.2
+      },
+      "color": [
+        0.58,
+        0.69,
+        0.79,
+        1.0
+      ],
+      "transform": {
+        "x": 471.42,
+        "y": 82.08000000000001,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 60,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 96,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.patterns.modules.stone.stem",
+      "content": {
+        "type": "rect",
+        "width": 85.05,
+        "height": 7.92,
+        "radius": 2.0
+      },
+      "color": [
+        0.96,
+        0.94,
+        0.83,
+        1.0
+      ],
+      "transform": {
+        "x": 599.4,
+        "y": 115.2,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 30.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "scale_x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.01,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 24,
+              "value": 0.01,
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.2,
+                "y1": 0.8,
+                "x2": 0.2,
+                "y2": 1.0
+              }
+            },
+            {
+              "frame": 60,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        },
+        {
+          "property": "rotation_degrees",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 30.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 96,
+              "value": 30.0,
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.2,
+                "y1": 0.8,
+                "x2": 0.2,
+                "y2": 1.0
+              }
+            },
+            {
+              "frame": 156,
+              "value": 120.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.patterns.modules.stone.disc",
+      "content": {
+        "type": "circle",
+        "radius": 22.68
+      },
+      "color": [
+        0.37,
+        0.79,
+        0.96,
+        1.0
+      ],
+      "transform": {
+        "x": 599.4,
+        "y": 115.2,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "scale_x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.05,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 24,
+              "value": 0.05,
+              "easing": {
+                "type": "spring",
+                "mass": 1.0,
+                "stiffness": 100.0,
+                "damping": 15.0,
+                "initial_velocity": 0.0
+              }
+            },
+            {
+              "frame": 60,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        },
+        {
+          "property": "scale_y",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.05,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 24,
+              "value": 0.05,
+              "easing": {
+                "type": "spring",
+                "mass": 1.0,
+                "stiffness": 100.0,
+                "damping": 15.0,
+                "initial_velocity": 0.0
+              }
+            },
+            {
+              "frame": 60,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.patterns.modules.stone.label",
+      "content": {
+        "type": "text",
+        "text": "B",
+        "font": "sans",
+        "size": 10.440000000000001,
+        "max_width": 97.2
+      },
+      "color": [
+        0.58,
+        0.69,
+        0.79,
+        1.0
+      ],
+      "transform": {
+        "x": 584.8199999999999,
+        "y": 82.08000000000001,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 60,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 96,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.patterns.modules.current.stem",
+      "content": {
+        "type": "rect",
+        "width": 85.05,
+        "height": 7.92,
+        "radius": 2.0
+      },
+      "color": [
+        0.96,
+        0.94,
+        0.83,
+        1.0
+      ],
+      "transform": {
+        "x": 712.8,
+        "y": 115.2,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": -30.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "scale_x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.01,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 24,
+              "value": 0.01,
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.2,
+                "y1": 0.8,
+                "x2": 0.2,
+                "y2": 1.0
+              }
+            },
+            {
+              "frame": 60,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        },
+        {
+          "property": "rotation_degrees",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": -30.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 96,
+              "value": -30.0,
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.2,
+                "y1": 0.8,
+                "x2": 0.2,
+                "y2": 1.0
+              }
+            },
+            {
+              "frame": 156,
+              "value": 60.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.patterns.modules.current.disc",
+      "content": {
+        "type": "circle",
+        "radius": 22.68
+      },
+      "color": [
+        0.37,
+        0.79,
+        0.96,
+        1.0
+      ],
+      "transform": {
+        "x": 712.8,
+        "y": 115.2,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "scale_x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.05,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 24,
+              "value": 0.05,
+              "easing": {
+                "type": "spring",
+                "mass": 1.0,
+                "stiffness": 100.0,
+                "damping": 15.0,
+                "initial_velocity": 0.0
+              }
+            },
+            {
+              "frame": 60,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        },
+        {
+          "property": "scale_y",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.05,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 24,
+              "value": 0.05,
+              "easing": {
+                "type": "spring",
+                "mass": 1.0,
+                "stiffness": 100.0,
+                "damping": 15.0,
+                "initial_velocity": 0.0
+              }
+            },
+            {
+              "frame": 60,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.patterns.modules.current.label",
+      "content": {
+        "type": "text",
+        "text": "C",
+        "font": "sans",
+        "size": 10.440000000000001,
+        "max_width": 97.2
+      },
+      "color": [
+        0.58,
+        0.69,
+        0.79,
+        1.0
+      ],
+      "transform": {
+        "x": 698.2199999999999,
+        "y": 82.08000000000001,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 60,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 96,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.patterns.modules.rain.stem",
+      "content": {
+        "type": "rect",
+        "width": 85.05,
+        "height": 7.92,
+        "radius": 2.0
+      },
+      "color": [
+        0.96,
+        0.94,
+        0.83,
+        1.0
+      ],
+      "transform": {
+        "x": 486.0,
+        "y": 230.4,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 30.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "scale_x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.01,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 24,
+              "value": 0.01,
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.2,
+                "y1": 0.8,
+                "x2": 0.2,
+                "y2": 1.0
+              }
+            },
+            {
+              "frame": 60,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        },
+        {
+          "property": "rotation_degrees",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 30.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 96,
+              "value": 30.0,
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.2,
+                "y1": 0.8,
+                "x2": 0.2,
+                "y2": 1.0
+              }
+            },
+            {
+              "frame": 156,
+              "value": 120.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.patterns.modules.rain.disc",
+      "content": {
+        "type": "circle",
+        "radius": 22.68
+      },
+      "color": [
+        0.37,
+        0.79,
+        0.96,
+        1.0
+      ],
+      "transform": {
+        "x": 486.0,
+        "y": 230.4,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "scale_x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.05,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 24,
+              "value": 0.05,
+              "easing": {
+                "type": "spring",
+                "mass": 1.0,
+                "stiffness": 100.0,
+                "damping": 15.0,
+                "initial_velocity": 0.0
+              }
+            },
+            {
+              "frame": 60,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        },
+        {
+          "property": "scale_y",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.05,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 24,
+              "value": 0.05,
+              "easing": {
+                "type": "spring",
+                "mass": 1.0,
+                "stiffness": 100.0,
+                "damping": 15.0,
+                "initial_velocity": 0.0
+              }
+            },
+            {
+              "frame": 60,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.patterns.modules.rain.label",
+      "content": {
+        "type": "text",
+        "text": "D",
+        "font": "sans",
+        "size": 10.440000000000001,
+        "max_width": 97.2
+      },
+      "color": [
+        0.58,
+        0.69,
+        0.79,
+        1.0
+      ],
+      "transform": {
+        "x": 471.42,
+        "y": 197.28,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 60,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 96,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.patterns.modules.bank.stem",
+      "content": {
+        "type": "rect",
+        "width": 85.05,
+        "height": 7.92,
+        "radius": 2.0
+      },
+      "color": [
+        0.96,
+        0.94,
+        0.83,
+        1.0
+      ],
+      "transform": {
+        "x": 599.4,
+        "y": 230.4,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": -30.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "scale_x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.01,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 24,
+              "value": 0.01,
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.2,
+                "y1": 0.8,
+                "x2": 0.2,
+                "y2": 1.0
+              }
+            },
+            {
+              "frame": 60,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        },
+        {
+          "property": "rotation_degrees",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": -30.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 96,
+              "value": -30.0,
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.2,
+                "y1": 0.8,
+                "x2": 0.2,
+                "y2": 1.0
+              }
+            },
+            {
+              "frame": 156,
+              "value": 60.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.patterns.modules.bank.disc",
+      "content": {
+        "type": "circle",
+        "radius": 22.68
+      },
+      "color": [
+        0.37,
+        0.79,
+        0.96,
+        1.0
+      ],
+      "transform": {
+        "x": 599.4,
+        "y": 230.4,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "scale_x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.05,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 24,
+              "value": 0.05,
+              "easing": {
+                "type": "spring",
+                "mass": 1.0,
+                "stiffness": 100.0,
+                "damping": 15.0,
+                "initial_velocity": 0.0
+              }
+            },
+            {
+              "frame": 60,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        },
+        {
+          "property": "scale_y",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.05,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 24,
+              "value": 0.05,
+              "easing": {
+                "type": "spring",
+                "mass": 1.0,
+                "stiffness": 100.0,
+                "damping": 15.0,
+                "initial_velocity": 0.0
+              }
+            },
+            {
+              "frame": 60,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.patterns.modules.bank.label",
+      "content": {
+        "type": "text",
+        "text": "E",
+        "font": "sans",
+        "size": 10.440000000000001,
+        "max_width": 97.2
+      },
+      "color": [
+        0.58,
+        0.69,
+        0.79,
+        1.0
+      ],
+      "transform": {
+        "x": 584.8199999999999,
+        "y": 197.28,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 60,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 96,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.patterns.modules.delta.stem",
+      "content": {
+        "type": "rect",
+        "width": 85.05,
+        "height": 7.92,
+        "radius": 2.0
+      },
+      "color": [
+        0.96,
+        0.94,
+        0.83,
+        1.0
+      ],
+      "transform": {
+        "x": 712.8,
+        "y": 230.4,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 30.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "scale_x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.01,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 24,
+              "value": 0.01,
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.2,
+                "y1": 0.8,
+                "x2": 0.2,
+                "y2": 1.0
+              }
+            },
+            {
+              "frame": 60,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        },
+        {
+          "property": "rotation_degrees",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 30.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 96,
+              "value": 30.0,
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.2,
+                "y1": 0.8,
+                "x2": 0.2,
+                "y2": 1.0
+              }
+            },
+            {
+              "frame": 156,
+              "value": 120.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.patterns.modules.delta.disc",
+      "content": {
+        "type": "circle",
+        "radius": 22.68
+      },
+      "color": [
+        0.37,
+        0.79,
+        0.96,
+        1.0
+      ],
+      "transform": {
+        "x": 712.8,
+        "y": 230.4,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "scale_x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.05,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 24,
+              "value": 0.05,
+              "easing": {
+                "type": "spring",
+                "mass": 1.0,
+                "stiffness": 100.0,
+                "damping": 15.0,
+                "initial_velocity": 0.0
+              }
+            },
+            {
+              "frame": 60,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        },
+        {
+          "property": "scale_y",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.05,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 24,
+              "value": 0.05,
+              "easing": {
+                "type": "spring",
+                "mass": 1.0,
+                "stiffness": 100.0,
+                "damping": 15.0,
+                "initial_velocity": 0.0
+              }
+            },
+            {
+              "frame": 60,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.patterns.modules.delta.label",
+      "content": {
+        "type": "text",
+        "text": "F",
+        "font": "sans",
+        "size": 10.440000000000001,
+        "max_width": 97.2
+      },
+      "color": [
+        0.58,
+        0.69,
+        0.79,
+        1.0
+      ],
+      "transform": {
+        "x": 698.2199999999999,
+        "y": 197.28,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 60,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 96,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.patterns.footer",
+      "content": {
+        "type": "text",
+        "text": "SIX PARTS  /  THE SAME EDITABLE GRAMMAR",
+        "font": "sans",
+        "size": 9.72,
+        "max_width": 704.7
+      },
+      "color": [
+        0.58,
+        0.69,
+        0.79,
+        1.0
+      ],
+      "transform": {
+        "x": 52.65,
+        "y": 324.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    }
+  ]
+}

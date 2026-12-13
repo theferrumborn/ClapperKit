@@ -1,0 +1,189 @@
+{
+  "format_version": 1,
+  "name": "Camera depth landmarks",
+  "width": 1920,
+  "height": 1080,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "background": "#101521",
+  "theme": {
+    "text": "#f7fafc",
+    "accent": "#f7cc67",
+    "muted": "#b6c6d7"
+  },
+  "font": {
+    "path": "assets/NotoSans-Regular.ttf",
+    "family": "Noto Sans"
+  },
+  "camera": {
+    "keyframes": [
+      {
+        "property": "x",
+        "points": [
+          {
+            "frame": 0,
+            "value": 960
+          },
+          {
+            "frame": 30,
+            "value": 1080
+          },
+          {
+            "frame": 60,
+            "value": 900
+          },
+          {
+            "frame": 89,
+            "value": 960
+          }
+        ]
+      },
+      {
+        "property": "y",
+        "points": [
+          {
+            "frame": 0,
+            "value": 540
+          },
+          {
+            "frame": 30,
+            "value": 510
+          },
+          {
+            "frame": 60,
+            "value": 590
+          },
+          {
+            "frame": 89,
+            "value": 540
+          }
+        ]
+      },
+      {
+        "property": "zoom",
+        "points": [
+          {
+            "frame": 0,
+            "value": 1
+          },
+          {
+            "frame": 30,
+            "value": 1.1
+          },
+          {
+            "frame": 60,
+            "value": 0.95
+          },
+          {
+            "frame": 89,
+            "value": 1
+          }
+        ]
+      },
+      {
+        "property": "roll_degrees",
+        "points": [
+          {
+            "frame": 0,
+            "value": 0
+          },
+          {
+            "frame": 30,
+            "value": 4
+          },
+          {
+            "frame": 60,
+            "value": -3
+          },
+          {
+            "frame": 89,
+            "value": 0
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "camera",
+      "duration_frames": 90,
+      "elements": [
+        {
+          "id": "near-left",
+          "kind": "rect",
+          "x": 160,
+          "y": 200,
+          "width": 300,
+          "height": 180,
+          "color": "#63c5b2",
+          "depth": 0
+        },
+        {
+          "id": "near-label",
+          "kind": "text",
+          "text": "NEAR / 0",
+          "x": 175,
+          "y": 260,
+          "size": 42,
+          "max_width": 1300,
+          "color": "#101521",
+          "depth": 0
+        },
+        {
+          "id": "far-right",
+          "kind": "rect",
+          "x": 1360,
+          "y": 580,
+          "width": 320,
+          "height": 210,
+          "color": "#f1bc68",
+          "depth": 300
+        },
+        {
+          "id": "far-label",
+          "kind": "text",
+          "text": "FAR / 300",
+          "x": 1375,
+          "y": 655,
+          "size": 40,
+          "max_width": 1300,
+          "color": "#101521",
+          "depth": 300
+        },
+        {
+          "id": "camera-title",
+          "kind": "text",
+          "text": "CAMERA / X + Y + ZOOM + ROLL",
+          "x": 380,
+          "y": 80,
+          "size": 50,
+          "max_width": 1300,
+          "color": "text",
+          "depth": 0
+        },
+        {
+          "id": "near-bottom",
+          "kind": "rect",
+          "x": 280,
+          "y": 780,
+          "width": 220,
+          "height": 50,
+          "color": "#8ca7f2",
+          "depth": 0
+        },
+        {
+          "id": "far-top",
+          "kind": "rect",
+          "x": 1210,
+          "y": 210,
+          "width": 180,
+          "height": 60,
+          "color": "#ed8bab",
+          "depth": 300
+        }
+      ]
+    }
+  ]
+}

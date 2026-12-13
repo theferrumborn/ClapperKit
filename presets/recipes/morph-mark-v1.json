@@ -1,0 +1,47 @@
+{
+  "authoring_version": 1,
+  "id": "morph-mark",
+  "revision": 1,
+  "name": "Morph Mark",
+  "description": "Original two-contour mark morph with replaceable text, themes and a bounded scale.",
+  "parameters": {"mark_scale":{"default":1,"minimum":0.6,"maximum":1.1}},
+  "required_capabilities": ["vectors","svg","text","color_tokens","content_substitution","transform_tracks"],
+  "background": {"type":"token","name":"background"},
+  "nodes": [
+    {"type":"layer","layer":{
+      "role":"mark",
+      "content":{"type":"vector","shape":{
+        "source":{"type":"svg_path","asset":"marks","path_id":"ring"},"fill":true,
+        "morph":{"target":{"type":"svg_path","asset":"marks","path_id":"kite"},"keyframes":[
+          {"frame":0,"progress":0,"easing":{"type":"linear"}},
+          {"frame":23,"progress":1,"easing":{"type":"linear"}},
+          {"frame":47,"progress":0,"easing":{"type":"linear"}}
+        ]}
+      }},
+      "color":{"type":"token","name":"accent"},
+      "transform":{"x":{"type":"literal","value":37},"y":{"type":"literal","value":54},"scale_x":{"type":"parameter","name":"mark_scale"},"scale_y":{"type":"parameter","name":"mark_scale"}},
+      "animations":[]
+    }},
+    {"type":"layer","layer":{
+      "role":"eyebrow","content":{"type":"text","text":{"type":"slot","name":"eyebrow"},"font":"sans","size":{"type":"literal","value":10},"max_width":{"type":"literal","value":240}},
+      "color":{"type":"token","name":"muted"},"transform":{"x":{"type":"literal","value":226},"y":{"type":"literal","value":61}},"animations":[]
+    }},
+    {"type":"layer","layer":{
+      "role":"headline","content":{"type":"text","text":{"type":"slot","name":"title"},"font":"sans","size":{"type":"literal","value":29},"max_width":{"type":"literal","value":230}},
+      "color":{"type":"token","name":"ink"},"transform":{"x":{"type":"literal","value":223},"y":{"type":"literal","value":88}},"animations":[]
+    }},
+    {"type":"layer","layer":{
+      "role":"detail","content":{"type":"text","text":{"type":"slot","name":"detail"},"font":"sans","size":{"type":"literal","value":12},"max_width":{"type":"literal","value":230}},
+      "color":{"type":"token","name":"muted"},"transform":{"x":{"type":"literal","value":225},"y":{"type":"literal","value":171}},"animations":[]
+    }},
+    {"type":"layer","layer":{
+      "role":"phase-rule","content":{"type":"rect","width":{"type":"literal","value":190},"height":{"type":"literal","value":3}},
+      "color":{"type":"token","name":"accent"},"transform":{"x":{"type":"literal","value":226},"y":{"type":"literal","value":219}},
+      "animations":[{"property":"scale_x","keyframes":[
+        {"at":{"type":"frame","frame":0},"value":{"type":"literal","value":0.1}},
+        {"at":{"type":"event","name":"phase_peak"},"value":{"type":"literal","value":1}},
+        {"at":{"type":"end_before","frames":1},"value":{"type":"literal","value":0.1}}
+      ]}]
+    }}
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "record_type": "observed_command_results_not_raw_stdout",
+  "date": "2026-10-30",
+  "target": "aarch64-apple-darwin",
+  "archive_sha256": "6ea2d84b969582b4b1864a92dc5d27cd2b77b622a8d79306834f1be5ba20d84b",
+  "source_patch": "rve-portable-aarch64.patch",
+  "checks": [
+    {
+      "command": "./dev/cargo-ssd check --manifest-path vendor/half/Cargo.toml --lib --no-default-features",
+      "exit_code": 0,
+      "purpose": "no-std library build"
+    },
+    {
+      "command": "./dev/cargo-ssd test --manifest-path vendor/half/Cargo.toml --lib --features num-traits",
+      "exit_code": 0,
+      "tests_passed": 53,
+      "tests_failed": 0
+    },
+    {
+      "command": "./dev/cargo-ssd test --manifest-path vendor/half/Cargo.toml --test rve_portable --features num-traits",
+      "exit_code": 0,
+      "tests_passed": 5,
+      "tests_failed": 0,
+      "elapsed_test_seconds_reported": 0.01
+    },
+    {
+      "command": "env RUSTFLAGS='-C target-feature=+fp16' ./dev/cargo-ssd test --manifest-path vendor/half/Cargo.toml --no-default-features --features num-traits --test rve_portable",
+      "exit_code": 0,
+      "tests_passed": 5,
+      "tests_failed": 0,
+      "elapsed_test_seconds_reported": 0.01
+    },
+    {
+      "command": "shasum -a 256 -c UPSTREAM.sha256",
+      "cwd": "vendor/half",
+      "exit_code": 0,
+      "result": "upstream-half-2.7.1.crate: OK"
+    },
+    {
+      "command": "./dev/cargo-ssd tree -p rve-render --features gpu -i half",
+      "exit_code": 0,
+      "result": "half 2.7.1 from vendor/half on Naga target and Vello shader build dependency paths"
+    }
+  ],
+  "regression_discovered": "f64 fallback discarded sticky bits near ties; regression initially failed, minimal sticky-bit fix applied, focused and upstream tests then passed",
+  "coverage_limits": "No executed x86/LoongArch validation, no GPU equivalence/performance claim, no assertion about all transitive source assembly"
+}

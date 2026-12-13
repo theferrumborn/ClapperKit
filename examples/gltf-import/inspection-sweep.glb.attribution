@@ -1,0 +1,2 @@
+Original RustVideo test asset, dual licensed under MIT or Apache-2.0 with the project.
+The geometry and emissive display are generated from the local receiver and UV box by the rve-compose gltf_fixtures example. The two-second key-light motion is authored locally by that generator.

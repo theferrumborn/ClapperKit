@@ -1,0 +1,96 @@
+{
+  "components": [
+    {
+      "id": "cat-tabby-starter",
+      "width": 560,
+      "height": 480,
+      "duration_frames": 300,
+      "rig": {
+        "bones": [
+          { "id": "root", "rest": { "x": 240, "y": 360 } },
+          { "id": "body", "parent": "root", "rest": { "x": 0, "y": -50 } },
+          { "id": "tail", "parent": "body", "rest": { "x": 66, "y": 24 } },
+          { "id": "head", "parent": "body", "rest": { "x": -10, "y": -116 } },
+          { "id": "gaze", "parent": "head", "rest": { "x": 0, "y": 0 } },
+          { "id": "ear-l", "parent": "head", "rest": { "x": -54, "y": -64 } },
+          { "id": "ear-r", "parent": "head", "rest": { "x": 54, "y": -64 } },
+          { "id": "paw-l", "parent": "body", "rest": { "x": -62, "y": -8 } }
+        ],
+        "poses": [
+          { "id": "idle", "bones": [] },
+          {
+            "id": "curious_reach",
+            "bones": [
+              { "bone": "body", "delta": { "x": -16, "rotation_degrees": -12 } },
+              { "bone": "head", "delta": { "rotation_degrees": 10 } },
+              { "bone": "gaze", "delta": { "x": -6, "y": 4 } },
+              { "bone": "tail", "delta": { "rotation_degrees": 16 } },
+              { "bone": "paw-l", "delta": { "x": -10, "y": -18, "rotation_degrees": 76 } }
+            ]
+          },
+          {
+            "id": "happy_hop",
+            "bones": [
+              { "bone": "body", "delta": { "y": -16, "rotation_degrees": 4 } },
+              { "bone": "tail", "delta": { "rotation_degrees": 22 } }
+            ]
+          }
+        ],
+        "expressions": [
+          {
+            "id": "curious",
+            "parts": [
+              { "layer": "c-blink-cover", "delta": { "opacity": 0 } },
+              { "layer": "c-blink-arc", "delta": { "opacity": 0 } },
+              { "layer": "c-m-w", "delta": {} },
+              { "layer": "c-m-meow", "delta": { "opacity": 0 } }
+            ]
+          },
+          {
+            "id": "talk",
+            "parts": [
+              { "layer": "c-blink-cover", "delta": { "opacity": 0 } },
+              { "layer": "c-blink-arc", "delta": { "opacity": 0 } },
+              { "layer": "c-m-w", "delta": { "opacity": 0 } },
+              { "layer": "c-m-meow", "delta": {} }
+            ]
+          },
+          {
+            "id": "blink",
+            "parts": [
+              { "layer": "c-blink-cover", "delta": {} },
+              { "layer": "c-blink-arc", "delta": {} },
+              { "layer": "c-m-w", "delta": {} },
+              { "layer": "c-m-meow", "delta": { "opacity": 0 } }
+            ]
+          }
+        ],
+        "playback": {
+          "poses": [{ "frame": 0, "value": "idle" }],
+          "expressions": [{ "frame": 0, "value": "curious", "easing": { "type": "step" } }]
+        }
+      },
+      "elements": [
+        { "id": "c-tail", "kind": "vector", "x": 0, "y": 0, "color": "#ef8533", "outline": { "color": "#261812", "width": 7 }, "shape": { "source": { "type": "inline", "path": { "commands": [{ "type": "move", "to": [0, 0] }, { "type": "cubic", "control1": [54, -8], "control2": [82, -62], "to": [60, -114] }, { "type": "cubic", "control1": [48, -136], "control2": [24, -132], "to": [28, -108] }, { "type": "cubic", "control1": [42, -82], "control2": [26, -34], "to": [-8, -22] }, { "type": "close" }], "fill_rule": "non_zero" } }, "fill": true }, "rig_attachment": { "bone": "tail" } },
+        { "id": "c-body", "kind": "ellipse", "x": 0, "y": 8, "rx": 82, "ry": 98, "color": "#ef8533", "outline": { "color": "#261812", "width": 8 }, "rig_attachment": { "bone": "body" } },
+        { "id": "c-belly", "kind": "ellipse", "x": 0, "y": 24, "rx": 46, "ry": 58, "color": "#fae4c3", "rig_attachment": { "bone": "body" } },
+        { "id": "c-ear-l", "kind": "vector", "x": 0, "y": 0, "color": "#ef8533", "outline": { "color": "#261812", "width": 7 }, "shape": { "source": { "type": "inline", "path": { "commands": [{ "type": "move", "to": [-20, 14] }, { "type": "line", "to": [-10, -60] }, { "type": "line", "to": [24, 6] }, { "type": "close" }], "fill_rule": "non_zero" } }, "fill": true }, "rig_attachment": { "bone": "ear-l" } },
+        { "id": "c-ear-r", "kind": "vector", "x": 0, "y": 0, "color": "#ef8533", "outline": { "color": "#261812", "width": 7 }, "shape": { "source": { "type": "inline", "path": { "commands": [{ "type": "move", "to": [20, 14] }, { "type": "line", "to": [10, -60] }, { "type": "line", "to": [-24, 6] }, { "type": "close" }], "fill_rule": "non_zero" } }, "fill": true }, "rig_attachment": { "bone": "ear-r" } },
+        { "id": "c-head", "kind": "ellipse", "x": 0, "y": -14, "rx": 84, "ry": 74, "color": "#ef8533", "outline": { "color": "#261812", "width": 8 }, "rig_attachment": { "bone": "head" } },
+        { "id": "c-muzzle", "kind": "ellipse", "x": 0, "y": 20, "rx": 34, "ry": 22, "color": "#fae4c3", "rig_attachment": { "bone": "head" } },
+        { "id": "c-eye-l", "kind": "ellipse", "x": -34, "y": -16, "rx": 20, "ry": 22, "color": "#48c774", "outline": { "color": "#261812", "width": 5 }, "rig_attachment": { "bone": "head" } },
+        { "id": "c-eye-r", "kind": "ellipse", "x": 34, "y": -16, "rx": 20, "ry": 22, "color": "#48c774", "outline": { "color": "#261812", "width": 5 }, "rig_attachment": { "bone": "head" } },
+        { "id": "c-pupil-l", "kind": "ellipse", "x": -34, "y": -15, "rx": 8, "ry": 14, "color": "#1a110c", "rig_attachment": { "bone": "gaze" } },
+        { "id": "c-pupil-r", "kind": "ellipse", "x": 34, "y": -15, "rx": 8, "ry": 14, "color": "#1a110c", "rig_attachment": { "bone": "gaze" } },
+        { "id": "c-catch-l", "kind": "circle", "x": -29, "y": -22, "radius": 4.2, "color": "#ffffff", "rig_attachment": { "bone": "gaze" } },
+        { "id": "c-catch-r", "kind": "circle", "x": 39, "y": -22, "radius": 4.2, "color": "#ffffff", "rig_attachment": { "bone": "gaze" } },
+        { "id": "c-blink-cover", "kind": "ellipse", "x": 0, "y": -16, "rx": 62, "ry": 26, "color": "#ef8533", "rig_attachment": { "bone": "head" } },
+        { "id": "c-blink-arc", "kind": "vector", "x": 0, "y": 0, "color": "#261812", "shape": { "source": { "type": "inline", "path": { "commands": [{ "type": "move", "to": [-52, -14] }, { "type": "cubic", "control1": [-42, -30], "control2": [-24, -30], "to": [-16, -14] }, { "type": "move", "to": [16, -14] }, { "type": "cubic", "control1": [24, -30], "control2": [42, -30], "to": [52, -14] }], "fill_rule": "non_zero" } }, "fill": false, "stroke": { "width": 6, "line_cap": "round", "line_join": "round" } }, "rig_attachment": { "bone": "head" } },
+        { "id": "c-nose", "kind": "vector", "x": 0, "y": 0, "color": "#f08390", "outline": { "color": "#261812", "width": 4 }, "shape": { "source": { "type": "inline", "path": { "commands": [{ "type": "move", "to": [-10, 6] }, { "type": "line", "to": [10, 6] }, { "type": "line", "to": [0, 16] }, { "type": "close" }], "fill_rule": "non_zero" } }, "fill": true }, "rig_attachment": { "bone": "head" } },
+        { "id": "c-m-w", "kind": "vector", "x": 0, "y": 0, "color": "#261812", "shape": { "source": { "type": "inline", "path": { "commands": [{ "type": "move", "to": [-18, 26] }, { "type": "cubic", "control1": [-12, 36], "control2": [-3, 34], "to": [0, 24] }, { "type": "cubic", "control1": [3, 34], "control2": [12, 36], "to": [18, 26] }], "fill_rule": "non_zero" } }, "fill": false, "stroke": { "width": 5, "line_cap": "round", "line_join": "round" } }, "rig_attachment": { "bone": "head" } },
+        { "id": "c-m-meow", "kind": "ellipse", "x": 0, "y": 30, "rx": 12, "ry": 13, "color": "#c94c5b", "outline": { "color": "#261812", "width": 4 }, "rig_attachment": { "bone": "head" } },
+        { "id": "c-paw-l", "kind": "ellipse", "x": 0, "y": 44, "rx": 18, "ry": 50, "color": "#fae4c3", "outline": { "color": "#261812", "width": 7 }, "rig_attachment": { "bone": "paw-l" } }
+      ]
+    }
+  ]
+}

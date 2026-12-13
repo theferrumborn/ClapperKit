@@ -1,0 +1,616 @@
+{
+  "schema_version": 35,
+  "name": "Original orbit: native geometry study",
+  "width": 320,
+  "height": 180,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "duration_frames": 300,
+  "seed": 0,
+  "background": [
+    0.025,
+    0.035,
+    0.08,
+    1.0
+  ],
+  "fonts": [],
+  "layers": [
+    {
+      "id": "native-geometry",
+      "content": {
+        "type": "scene3d",
+        "scene": {
+          "width": 320,
+          "height": 180,
+          "clear_rgba": [
+            0.025,
+            0.035,
+            0.08,
+            1.0
+          ],
+          "samples": "center",
+          "meshes": [
+            {
+              "id": "orb",
+              "source": {
+                "type": "uv_sphere",
+                "radius": 0.62,
+                "longitudes": 24,
+                "latitudes": 12
+              }
+            },
+            {
+              "id": "block",
+              "source": {
+                "type": "box",
+                "size": [
+                  1.1,
+                  1.1,
+                  1.1
+                ]
+              }
+            }
+          ],
+          "materials": [
+            {
+              "id": "coral",
+              "base_rgba": [
+                0.95,
+                0.25,
+                0.16,
+                1.0
+              ],
+              "alpha": {
+                "type": "opaque"
+              },
+              "diffuse": 0.9,
+              "specular_rgb": [
+                0.3,
+                0.3,
+                0.3
+              ],
+              "shininess": 32.0,
+              "cull": "back"
+            },
+            {
+              "id": "cyan",
+              "base_rgba": [
+                0.08,
+                0.7,
+                0.85,
+                1.0
+              ],
+              "alpha": {
+                "type": "opaque"
+              },
+              "diffuse": 0.9,
+              "specular_rgb": [
+                0.3,
+                0.3,
+                0.3
+              ],
+              "shininess": 24.0,
+              "cull": "back"
+            }
+          ],
+          "objects": [
+            {
+              "id": "orb",
+              "mesh": "orb",
+              "material": "coral",
+              "transform": {
+                "translation": [
+                  -1.0,
+                  0.0,
+                  -4.0
+                ],
+                "rotation_xyzw": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ]
+              },
+              "animations": {
+                "translation": [
+                  {
+                    "axis": "y",
+                    "keyframes": [
+                      {
+                        "frame": 0,
+                        "value": -0.25,
+                        "easing": {
+                          "type": "linear"
+                        }
+                      },
+                      {
+                        "frame": 150,
+                        "value": 0.35,
+                        "easing": {
+                          "type": "linear"
+                        }
+                      },
+                      {
+                        "frame": 299,
+                        "value": -0.25,
+                        "easing": {
+                          "type": "linear"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "scale": [],
+                "rotation": []
+              },
+              "casts_shadow": false,
+              "receives_shadow": false
+            },
+            {
+              "id": "block",
+              "mesh": "block",
+              "material": "cyan",
+              "transform": {
+                "translation": [
+                  1.0,
+                  0.0,
+                  -4.0
+                ],
+                "rotation_xyzw": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ]
+              },
+              "animations": {
+                "translation": [],
+                "scale": [],
+                "rotation": [
+                  {
+                    "frame": 0,
+                    "value_xyzw": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      1.0
+                    ],
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 150,
+                    "value_xyzw": [
+                      0.0,
+                      0.7071067811865476,
+                      0.0,
+                      0.7071067811865476
+                    ],
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 299,
+                    "value_xyzw": [
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "easing": {
+                      "type": "linear"
+                    }
+                  }
+                ]
+              },
+              "casts_shadow": false,
+              "receives_shadow": false
+            }
+          ],
+          "camera": {
+            "focus_object": "block",
+            "depth_of_field": {
+              "aperture_radius": 0.08928571428571429,
+              "focus_distance": 10.05
+            },
+            "pose": {
+              "translation": [
+                2.3314683517128287e-15,
+                0.0,
+                0.0
+              ],
+              "rotation_xyzw": [
+                0.0,
+                -0.1221832636957042,
+                0.0,
+                0.9925075566829031
+              ]
+            },
+            "animations": {
+              "translation": [
+                {
+                  "axis": "x",
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 2.3314683517128287e-15,
+                      "easing": {
+                        "type": "linear"
+                      }
+                    },
+                    {
+                      "frame": 37,
+                      "value": 0.7914632294077424,
+                      "easing": {
+                        "type": "linear"
+                      }
+                    },
+                    {
+                      "frame": 74,
+                      "value": 1.5907809057935551,
+                      "easing": {
+                        "type": "linear"
+                      }
+                    },
+                    {
+                      "frame": 112,
+                      "value": 2.3882621215230095,
+                      "easing": {
+                        "type": "linear"
+                      }
+                    },
+                    {
+                      "frame": 149,
+                      "value": 3.1120260732222467,
+                      "easing": {
+                        "type": "linear"
+                      }
+                    },
+                    {
+                      "frame": 186,
+                      "value": 3.75624147930378,
+                      "easing": {
+                        "type": "linear"
+                      }
+                    },
+                    {
+                      "frame": 224,
+                      "value": 4.30960801402691,
+                      "easing": {
+                        "type": "linear"
+                      }
+                    },
+                    {
+                      "frame": 261,
+                      "value": 4.72224809997469,
+                      "easing": {
+                        "type": "linear"
+                      }
+                    },
+                    {
+                      "frame": 299,
+                      "value": 5.0,
+                      "easing": {
+                        "type": "linear"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "axis": "y",
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 0.0,
+                      "easing": {
+                        "type": "linear"
+                      }
+                    },
+                    {
+                      "frame": 37,
+                      "value": 0.0,
+                      "easing": {
+                        "type": "linear"
+                      }
+                    },
+                    {
+                      "frame": 74,
+                      "value": 0.0,
+                      "easing": {
+                        "type": "linear"
+                      }
+                    },
+                    {
+                      "frame": 112,
+                      "value": 0.0,
+                      "easing": {
+                        "type": "linear"
+                      }
+                    },
+                    {
+                      "frame": 149,
+                      "value": 0.0,
+                      "easing": {
+                        "type": "linear"
+                      }
+                    },
+                    {
+                      "frame": 186,
+                      "value": 0.0,
+                      "easing": {
+                        "type": "linear"
+                      }
+                    },
+                    {
+                      "frame": 224,
+                      "value": 0.0,
+                      "easing": {
+                        "type": "linear"
+                      }
+                    },
+                    {
+                      "frame": 261,
+                      "value": 0.0,
+                      "easing": {
+                        "type": "linear"
+                      }
+                    },
+                    {
+                      "frame": 299,
+                      "value": 0.0,
+                      "easing": {
+                        "type": "linear"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "axis": "z",
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 0.0,
+                      "easing": {
+                        "type": "linear"
+                      }
+                    },
+                    {
+                      "frame": 37,
+                      "value": 0.11782860441166942,
+                      "easing": {
+                        "type": "linear"
+                      }
+                    },
+                    {
+                      "frame": 74,
+                      "value": 0.08056098120708732,
+                      "easing": {
+                        "type": "linear"
+                      }
+                    },
+                    {
+                      "frame": 112,
+                      "value": -0.11763882644280033,
+                      "easing": {
+                        "type": "linear"
+                      }
+                    },
+                    {
+                      "frame": 149,
+                      "value": -0.45890612013329735,
+                      "easing": {
+                        "type": "linear"
+                      }
+                    },
+                    {
+                      "frame": 186,
+                      "value": -0.9335471782912896,
+                      "easing": {
+                        "type": "linear"
+                      }
+                    },
+                    {
+                      "frame": 224,
+                      "value": -1.5410378625345094,
+                      "easing": {
+                        "type": "linear"
+                      }
+                    },
+                    {
+                      "frame": 261,
+                      "value": -2.226622126495651,
+                      "easing": {
+                        "type": "linear"
+                      }
+                    },
+                    {
+                      "frame": 299,
+                      "value": -3.0000000000000013,
+                      "easing": {
+                        "type": "linear"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "rotation": [
+                {
+                  "frame": 0,
+                  "value_xyzw": [
+                    0.0,
+                    -0.1221832636957042,
+                    0.0,
+                    0.9925075566829031
+                  ],
+                  "easing": {
+                    "type": "linear"
+                  }
+                },
+                {
+                  "frame": 37,
+                  "value_xyzw": [
+                    0.0,
+                    -0.025296893450828965,
+                    0.0,
+                    0.9996799823852318
+                  ],
+                  "easing": {
+                    "type": "linear"
+                  }
+                },
+                {
+                  "frame": 74,
+                  "value_xyzw": [
+                    0.0,
+                    0.07182823930762514,
+                    0.0,
+                    0.9974170161161111
+                  ],
+                  "easing": {
+                    "type": "linear"
+                  }
+                },
+                {
+                  "frame": 112,
+                  "value_xyzw": [
+                    0.0,
+                    0.17086413631086173,
+                    0.0,
+                    0.9852945990528637
+                  ],
+                  "easing": {
+                    "type": "linear"
+                  }
+                },
+                {
+                  "frame": 149,
+                  "value_xyzw": [
+                    0.0,
+                    0.26566763308144625,
+                    0.0,
+                    0.9640646807828311
+                  ],
+                  "easing": {
+                    "type": "linear"
+                  }
+                },
+                {
+                  "frame": 186,
+                  "value_xyzw": [
+                    0.0,
+                    0.3579636491617906,
+                    0.0,
+                    0.93373552244668
+                  ],
+                  "easing": {
+                    "type": "linear"
+                  }
+                },
+                {
+                  "frame": 224,
+                  "value_xyzw": [
+                    0.0,
+                    0.44922938519710054,
+                    0.0,
+                    0.8934164535508818
+                  ],
+                  "easing": {
+                    "type": "linear"
+                  }
+                },
+                {
+                  "frame": 261,
+                  "value_xyzw": [
+                    0.0,
+                    0.5338036572673608,
+                    0.0,
+                    0.8456084528243496
+                  ],
+                  "easing": {
+                    "type": "linear"
+                  }
+                },
+                {
+                  "frame": 299,
+                  "value_xyzw": [
+                    0.0,
+                    0.6154122094026359,
+                    0.0,
+                    0.7882054380161091
+                  ],
+                  "easing": {
+                    "type": "linear"
+                  }
+                }
+              ]
+            },
+            "projection": {
+              "type": "perspective",
+              "vertical_fov_degrees": 22.895192527371208
+            },
+            "near": 0.1,
+            "far": 20.0
+          },
+          "ambient_rgb": [
+            0.2,
+            0.2,
+            0.2
+          ],
+          "lights": [
+            {
+              "id": "key",
+              "rotation_xyzw": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "rotation_keys": [],
+              "linear_rgb": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "intensity": 0.8,
+              "intensity_keys": [],
+              "shadow": {
+                "type": "none"
+              }
+            }
+          ]
+        }
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    }
+  ]
+}

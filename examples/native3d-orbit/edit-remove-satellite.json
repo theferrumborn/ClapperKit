@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "operations": [
+    {"type": "remove_native_object", "id": "native-geometry", "object_id": "edit-satellite-object"},
+    {"type": "remove_native_mesh", "id": "native-geometry", "mesh_id": "edit-satellite-mesh"},
+    {"type": "remove_native_material", "id": "native-geometry", "material_id": "edit-satellite-material"}
+  ]
+}

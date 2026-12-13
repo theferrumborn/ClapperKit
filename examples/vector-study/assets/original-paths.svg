@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="260">
+<path id="seal" fill-rule="evenodd" d="M20 20H220V220H20Z M80 80H160V160H80Z"/>
+<path id="diamond" fill-rule="evenodd" d="M120 10L230 120L120 230L10 120Z M120 80L160 120L120 160L80 120Z"/>
+<path id="trace" fill="none" stroke="black" d="M25 130C70 10 170 10 200 130C230 250 330 250 375 130"/>
+</svg>

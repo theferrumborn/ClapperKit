@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "operations": [
+    {
+      "type": "replace_native_light",
+      "id": "sculpture",
+      "light": {
+        "id": "soft-key",
+        "rotation_xyzw": [
+          -0.0,
+          -0.224951054343865,
+          -0.0,
+          0.9743700647852352
+        ],
+        "rotation_keys": [],
+        "linear_rgb": [
+          1,
+          0.88,
+          0.76
+        ],
+        "intensity": 3.0,
+        "intensity_keys": [],
+        "shadow": {
+          "type": "none"
+        }
+      }
+    }
+  ]
+}

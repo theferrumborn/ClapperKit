@@ -1,0 +1,843 @@
+{
+  "authoring_version": 1,
+  "id": "liquid-line-study",
+  "revision": 1,
+  "name": "Liquid and Line Study",
+  "description": "Themed liquid and a drawn vector underline with separately controlled timing.",
+  "parameters": {},
+  "required_capabilities": [
+    "liquid_fields",
+    "text",
+    "shapes",
+    "color_tokens",
+    "content_substitution",
+    "vectors"
+  ],
+  "background": {
+    "type": "token",
+    "name": "background"
+  },
+  "nodes": [
+    {
+      "type": "layer",
+      "layer": {
+        "role": "eyebrow",
+        "content": {
+          "type": "text",
+          "text": {
+            "type": "slot",
+            "name": "eyebrow"
+          },
+          "font": "sans",
+          "size": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.033
+          },
+          "max_width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.88
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "muted"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.056
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.078
+          }
+        },
+        "animations": []
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "rule",
+        "content": {
+          "type": "rect",
+          "width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.888
+          },
+          "height": {
+            "type": "literal",
+            "value": 1
+          },
+          "radius": {
+            "type": "literal",
+            "value": 0
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "muted"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.056
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.17
+          }
+        },
+        "animations": []
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "flow",
+        "content": {
+          "type": "liquid_field",
+          "field": {
+            "blobs": [
+              {
+                "center": [
+                  -122.0,
+                  -6.0
+                ],
+                "radius": 55.0,
+                "animations": [
+                  {
+                    "property": "x",
+                    "keyframes": [
+                      {
+                        "frame": 0,
+                        "value": -122.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      },
+                      {
+                        "frame": 95,
+                        "value": -37.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      },
+                      {
+                        "frame": 160,
+                        "value": -37.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      },
+                      {
+                        "frame": 299,
+                        "value": -122.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "property": "y",
+                    "keyframes": [
+                      {
+                        "frame": 0,
+                        "value": -6.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      },
+                      {
+                        "frame": 95,
+                        "value": 2.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      },
+                      {
+                        "frame": 160,
+                        "value": 2.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      },
+                      {
+                        "frame": 299,
+                        "value": -6.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "center": [
+                  0.0,
+                  0.0
+                ],
+                "radius": 65.0,
+                "animations": [
+                  {
+                    "property": "x",
+                    "keyframes": [
+                      {
+                        "frame": 0,
+                        "value": 0.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      },
+                      {
+                        "frame": 95,
+                        "value": 0.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      },
+                      {
+                        "frame": 160,
+                        "value": 0.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      },
+                      {
+                        "frame": 299,
+                        "value": 0.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "property": "y",
+                    "keyframes": [
+                      {
+                        "frame": 0,
+                        "value": 0.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      },
+                      {
+                        "frame": 95,
+                        "value": 0.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      },
+                      {
+                        "frame": 160,
+                        "value": 0.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      },
+                      {
+                        "frame": 299,
+                        "value": 0.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "center": [
+                  122.0,
+                  8.0
+                ],
+                "radius": 49.0,
+                "animations": [
+                  {
+                    "property": "x",
+                    "keyframes": [
+                      {
+                        "frame": 0,
+                        "value": 122.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      },
+                      {
+                        "frame": 95,
+                        "value": 40.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      },
+                      {
+                        "frame": 160,
+                        "value": 40.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      },
+                      {
+                        "frame": 299,
+                        "value": 122.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "property": "y",
+                    "keyframes": [
+                      {
+                        "frame": 0,
+                        "value": 8.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      },
+                      {
+                        "frame": 95,
+                        "value": -5.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      },
+                      {
+                        "frame": 160,
+                        "value": -5.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      },
+                      {
+                        "frame": 299,
+                        "value": 8.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "center": [
+                  -64.0,
+                  80.0
+                ],
+                "radius": 27.0,
+                "animations": [
+                  {
+                    "property": "x",
+                    "keyframes": [
+                      {
+                        "frame": 0,
+                        "value": -64.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      },
+                      {
+                        "frame": 95,
+                        "value": -24.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      },
+                      {
+                        "frame": 160,
+                        "value": -24.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      },
+                      {
+                        "frame": 299,
+                        "value": -64.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "property": "y",
+                    "keyframes": [
+                      {
+                        "frame": 0,
+                        "value": 80.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      },
+                      {
+                        "frame": 95,
+                        "value": 34.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      },
+                      {
+                        "frame": 160,
+                        "value": 34.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      },
+                      {
+                        "frame": 299,
+                        "value": 80.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "center": [
+                  72.0,
+                  -80.0
+                ],
+                "radius": 24.0,
+                "animations": [
+                  {
+                    "property": "x",
+                    "keyframes": [
+                      {
+                        "frame": 0,
+                        "value": 72.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      },
+                      {
+                        "frame": 95,
+                        "value": 22.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      },
+                      {
+                        "frame": 160,
+                        "value": 22.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      },
+                      {
+                        "frame": 299,
+                        "value": 72.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "property": "y",
+                    "keyframes": [
+                      {
+                        "frame": 0,
+                        "value": -80.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      },
+                      {
+                        "frame": 95,
+                        "value": -30.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      },
+                      {
+                        "frame": 160,
+                        "value": -30.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      },
+                      {
+                        "frame": 299,
+                        "value": -80.0,
+                        "easing": {
+                          "type": "cubic_bezier",
+                          "x1": 0.42,
+                          "y1": 0.0,
+                          "x2": 0.58,
+                          "y2": 1.0
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "smoothness": 38.0,
+            "soft_edge": 1.3
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "liquid"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.5
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.53
+          },
+          "scale_x": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.002777777777777778
+          },
+          "scale_y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.002777777777777778
+          }
+        },
+        "animations": []
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "trace",
+        "content": {
+          "type": "vector",
+          "shape": {
+            "source": {
+              "type": "inline",
+              "path": {
+                "commands": [
+                  {
+                    "type": "move",
+                    "to": [
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "to": [
+                      240,
+                      0
+                    ]
+                  }
+                ]
+              }
+            },
+            "fill": false,
+            "stroke": {
+              "width": 2,
+              "line_cap": "round"
+            },
+            "reveal": {
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "range": {
+                    "start": 0,
+                    "end": 0
+                  }
+                },
+                {
+                  "frame": 250,
+                  "range": {
+                    "start": 0,
+                    "end": 1
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "muted"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.31
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.76
+          },
+          "scale_x": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.002777777777777778
+          },
+          "scale_y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.002777777777777778
+          }
+        },
+        "animations": []
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "title",
+        "content": {
+          "type": "text",
+          "text": {
+            "type": "slot",
+            "name": "title"
+          },
+          "font": "sans",
+          "size": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.067
+          },
+          "max_width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.88
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "primary"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.056
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.8
+          }
+        },
+        "animations": []
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "caption",
+        "content": {
+          "type": "text",
+          "text": {
+            "type": "slot",
+            "name": "caption"
+          },
+          "font": "sans",
+          "size": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.031
+          },
+          "max_width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.88
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "muted"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.056
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.895
+          }
+        },
+        "animations": []
+      }
+    }
+  ]
+}

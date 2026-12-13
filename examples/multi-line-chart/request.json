@@ -1,0 +1,14 @@
+{
+  "authoring_version": 1,
+  "recipe": {"id": "data-multi-line-chart", "revision": 1},
+  "instance_id": "chart", "name": "Two data series",
+  "canvas": {"width": 320, "height": 180, "fps": {"numerator": 30, "denominator": 1}},
+  "timeline": {"duration_frames": 90, "events": {}},
+  "content": {"text": {}, "items": {}},
+  "theme": {
+    "background": [0, 0, 0, 1], "axes": [0, 0, 1, 1],
+    "series-0": [1, 0, 0, 1], "marker-0": [1, 0, 0, 1],
+    "series-1": [0, 1, 0, 1], "marker-1": [0, 1, 0, 1]
+  },
+  "parameters": {}, "seed": 1, "fonts": [], "assets": []
+}

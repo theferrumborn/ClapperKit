@@ -1,0 +1,85 @@
+{
+  "authoring_version": 1,
+  "recipe": {
+    "id": "aurora-glass",
+    "revision": 2
+  },
+  "instance_id": "dusk-square",
+  "name": "dusk-square original glass study",
+  "canvas": {
+    "width": 480,
+    "height": 480,
+    "fps": {
+      "numerator": 30,
+      "denominator": 1
+    }
+  },
+  "timeline": {
+    "duration_frames": 300,
+    "events": {
+      "flow_start": 0,
+      "flow_turn": 179,
+      "flow_end": 299
+    }
+  },
+  "content": {
+    "text": {
+      "eyebrow": "LIGHT STUDY / 02",
+      "title": "Dusk field",
+      "detail": "Color crosses the glass."
+    }
+  },
+  "theme": {
+    "background": [
+      0.06,
+      0.02,
+      0.08,
+      1
+    ],
+    "aurora_a": [
+      1,
+      0.24,
+      0.3,
+      0.7
+    ],
+    "aurora_b": [
+      0.4,
+      0.2,
+      0.9,
+      0.8
+    ],
+    "aurora_c": [
+      1,
+      0.65,
+      0.18,
+      0.65
+    ],
+    "glass": [
+      0.06,
+      0.1,
+      0.16,
+      0.18
+    ],
+    "ink": [
+      0.96,
+      0.98,
+      1,
+      1
+    ]
+  },
+  "parameters": {
+    "field_radius": 0.34,
+    "panel_height": 0.62,
+    "title_size": 0.065,
+    "detail_size": 0.032
+  },
+  "seed": 17,
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "assets": []
+}

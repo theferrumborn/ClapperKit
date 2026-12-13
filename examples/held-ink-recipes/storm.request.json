@@ -1,0 +1,70 @@
+{
+  "authoring_version": 1,
+  "recipe": {
+    "id": "held-ink",
+    "revision": 1
+  },
+  "instance_id": "storm",
+  "name": "Held ink storm",
+  "canvas": {
+    "width": 720,
+    "height": 480,
+    "fps": {
+      "numerator": 30,
+      "denominator": 1
+    }
+  },
+  "timeline": {
+    "duration_frames": 300,
+    "events": {}
+  },
+  "content": {
+    "text": {
+      "title": "WEATHER / INK",
+      "footer": "ORIGINAL VECTOR STUDY  /  8 DRAWINGS PER SECOND"
+    },
+    "items": {}
+  },
+  "theme": {
+    "background": [
+      0.025,
+      0.04,
+      0.07,
+      1
+    ],
+    "text": [
+      0.95,
+      0.96,
+      0.92,
+      1
+    ],
+    "wake": [
+      0.65,
+      0.8,
+      0.85,
+      1
+    ],
+    "shell": [
+      1,
+      0.72,
+      0.25,
+      1
+    ],
+    "accent": [
+      0.3,
+      0.65,
+      1,
+      1
+    ]
+  },
+  "parameters": {},
+  "seed": 1970,
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "assets": []
+}

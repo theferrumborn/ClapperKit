@@ -1,0 +1,7 @@
+{"authoring_version":1,"recipe":{"id":"storyboard-shots","revision":1},"instance_id":"story","name":"Three original storyboard shots",
+"canvas":{"width":640,"height":360,"fps":{"numerator":30,"denominator":1}},
+"timeline":{"duration_frames":64,"events":{"a_start":0,"a_enter":4,"a_exit":18,"a_end":24,"b_start":20,"b_enter":24,"b_exit":38,"b_end":44,"c_start":40,"c_enter":44,"c_exit":54,"c_end":60}},
+"content":{"text":{"opening":"Begin with a question","change":"Make room for the answer","resolve":"Carry the idea forward"}},
+"theme":{"background":[0,0,0,1],"image":[1,1,1,1],"ink":[1,1,1,1],"first":[1,0,0,1],"second":[0,0,1,1],"third":[0,1,0,1]},
+"parameters":{},"seed":18,"fonts":[{"id":"sans","path":"assets/fonts/NotoSans-Regular.ttf","family":"Noto Sans"}],
+"assets":[{"id":"cut-a","path":"assets/cutout-a.png","kind":"png"},{"id":"cut-b","path":"assets/cutout-b.png","kind":"png"},{"id":"cut-c","path":"assets/cutout-c.png","kind":"png"}]}

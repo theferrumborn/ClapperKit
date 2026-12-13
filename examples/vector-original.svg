@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="160" viewBox="0 0 256 160">
+  <title>Original vector composition for Rust Video Engine</title>
+  <desc>Independently authored rectangles, circles and a path with a local gradient and clip. No reference assets.</desc>
+  <defs>
+    <linearGradient id="warm" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f6c879"/>
+      <stop offset="1" stop-color="#ee7466"/>
+    </linearGradient>
+    <clipPath id="window"><rect x="16" y="16" width="224" height="128" rx="16"/></clipPath>
+  </defs>
+  <rect width="256" height="160" fill="#111c32"/>
+  <g clip-path="url(#window)">
+    <rect x="16" y="16" width="224" height="128" fill="url(#warm)"/>
+    <circle cx="194" cy="48" r="30" fill="#ffffff" fill-opacity="0.45"/>
+    <path d="M16 124 L76 65 L116 107 L160 48 L240 144 L16 144 Z" fill="#204e59"/>
+    <path d="M16 140 Q96 108 156 136 T240 130 L240 160 L16 160 Z" fill="#a4e1cd"/>
+  </g>
+</svg>

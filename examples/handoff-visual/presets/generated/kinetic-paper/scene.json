@@ -1,0 +1,523 @@
+{
+  "background": [
+    0.9647058844566345,
+    0.9529411792755127,
+    0.9254902005195618,
+    1.0
+  ],
+  "duration_frames": 136,
+  "fonts": [
+    {
+      "family": "Noto Sans",
+      "id": "motion-font",
+      "path": "assets/NotoSans-Regular.ttf"
+    }
+  ],
+  "fps": {
+    "denominator": 1,
+    "numerator": 30
+  },
+  "height": 360,
+  "layers": [
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.36,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 0,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.36,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 14,
+              "value": 1.0
+            }
+          ],
+          "property": "opacity"
+        },
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.36,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 0,
+              "value": 96.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.36,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 14,
+              "value": 60.0
+            }
+          ],
+          "property": "y"
+        }
+      ],
+      "color": [
+        0.08235294371843338,
+        0.08627451211214066,
+        0.10196078568696976,
+        1.0
+      ],
+      "content": {
+        "font": "motion-font",
+        "max_width": 550.0,
+        "size": 64.0,
+        "text": "MOVE",
+        "type": "text"
+      },
+      "end_frame": 90,
+      "id": "kinetic-1",
+      "mask": {
+        "animations": [
+          {
+            "keyframes": [
+              {
+                "easing": {
+                  "type": "linear"
+                },
+                "frame": 76,
+                "value": 0.0
+              },
+              {
+                "easing": {
+                  "type": "linear"
+                },
+                "frame": 90,
+                "value": 640.0
+              }
+            ],
+            "property": "x"
+          }
+        ],
+        "content": {
+          "height": 360,
+          "radius": 0.0,
+          "type": "rect",
+          "width": 640
+        }
+      },
+      "start_frame": 0,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 48.0,
+        "y": 60.0
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.36,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 6,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.36,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 20,
+              "value": 1.0
+            }
+          ],
+          "property": "opacity"
+        },
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.36,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 6,
+              "value": 170.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.36,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 20,
+              "value": 134.0
+            }
+          ],
+          "property": "y"
+        }
+      ],
+      "color": [
+        0.08235294371843338,
+        0.08627451211214066,
+        0.10196078568696976,
+        1.0
+      ],
+      "content": {
+        "font": "motion-font",
+        "max_width": 550.0,
+        "size": 64.0,
+        "text": "EVERY",
+        "type": "text"
+      },
+      "end_frame": 90,
+      "id": "kinetic-2",
+      "mask": {
+        "animations": [
+          {
+            "keyframes": [
+              {
+                "easing": {
+                  "type": "linear"
+                },
+                "frame": 76,
+                "value": 0.0
+              },
+              {
+                "easing": {
+                  "type": "linear"
+                },
+                "frame": 90,
+                "value": 640.0
+              }
+            ],
+            "property": "x"
+          }
+        ],
+        "content": {
+          "height": 360,
+          "radius": 0.0,
+          "type": "rect",
+          "width": 640
+        }
+      },
+      "start_frame": 0,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 48.0,
+        "y": 134.0
+      }
+    },
+    {
+      "animations": [
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.36,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 12,
+              "value": 0.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.36,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 26,
+              "value": 1.0
+            }
+          ],
+          "property": "opacity"
+        },
+        {
+          "keyframes": [
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.36,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 12,
+              "value": 244.0
+            },
+            {
+              "easing": {
+                "type": "cubic_bezier",
+                "x1": 0.22,
+                "x2": 0.36,
+                "y1": 1.0,
+                "y2": 1.0
+              },
+              "frame": 26,
+              "value": 208.0
+            }
+          ],
+          "property": "y"
+        }
+      ],
+      "color": [
+        0.7607843279838562,
+        0.2549019753932953,
+        0.0470588244497776,
+        1.0
+      ],
+      "content": {
+        "font": "motion-font",
+        "max_width": 550.0,
+        "size": 64.0,
+        "text": "WORD.",
+        "type": "text"
+      },
+      "end_frame": 90,
+      "id": "kinetic-3",
+      "mask": {
+        "animations": [
+          {
+            "keyframes": [
+              {
+                "easing": {
+                  "type": "linear"
+                },
+                "frame": 76,
+                "value": 0.0
+              },
+              {
+                "easing": {
+                  "type": "linear"
+                },
+                "frame": 90,
+                "value": 640.0
+              }
+            ],
+            "property": "x"
+          }
+        ],
+        "content": {
+          "height": 360,
+          "radius": 0.0,
+          "type": "rect",
+          "width": 640
+        }
+      },
+      "start_frame": 0,
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 48.0,
+        "y": 208.0
+      }
+    },
+    {
+      "animations": [],
+      "color": [
+        0.41960784792900085,
+        0.43529412150382996,
+        0.4627451002597809,
+        1.0
+      ],
+      "content": {
+        "font": "motion-font",
+        "max_width": 550.0,
+        "size": 18.0,
+        "text": "one cluster at a time",
+        "type": "text"
+      },
+      "end_frame": 90,
+      "id": "kinetic-note",
+      "mask": {
+        "animations": [
+          {
+            "keyframes": [
+              {
+                "easing": {
+                  "type": "linear"
+                },
+                "frame": 76,
+                "value": 0.0
+              },
+              {
+                "easing": {
+                  "type": "linear"
+                },
+                "frame": 90,
+                "value": 640.0
+              }
+            ],
+            "property": "x"
+          }
+        ],
+        "content": {
+          "height": 360,
+          "radius": 0.0,
+          "type": "rect",
+          "width": 640
+        }
+      },
+      "start_frame": 0,
+      "text_motion": {
+        "stagger_frames": 2,
+        "start_frame": 30,
+        "tracks": [
+          {
+            "keyframes": [
+              {
+                "easing": {
+                  "type": "step"
+                },
+                "frame": 0,
+                "value": 0.0
+              },
+              {
+                "easing": {
+                  "type": "linear"
+                },
+                "frame": 1,
+                "value": 1.0
+              }
+            ],
+            "property": "opacity"
+          }
+        ],
+        "unit": "shaped_cluster"
+      },
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 50.0,
+        "y": 296.0
+      }
+    },
+    {
+      "animations": [],
+      "color": [
+        0.7607843279838562,
+        0.2549019753932953,
+        0.0470588244497776,
+        1.0
+      ],
+      "content": {
+        "font": "motion-font",
+        "max_width": 550.0,
+        "size": 72.0,
+        "text": "IN RUST.",
+        "type": "text"
+      },
+      "end_frame": 136,
+      "id": "kinetic-end",
+      "mask": {
+        "animations": [
+          {
+            "keyframes": [
+              {
+                "easing": {
+                  "type": "linear"
+                },
+                "frame": 76,
+                "value": -640.0
+              },
+              {
+                "easing": {
+                  "type": "linear"
+                },
+                "frame": 90,
+                "value": 0.0
+              }
+            ],
+            "property": "x"
+          }
+        ],
+        "content": {
+          "height": 360,
+          "radius": 0.0,
+          "type": "rect",
+          "width": 640
+        }
+      },
+      "start_frame": 76,
+      "text_motion": {
+        "stagger_frames": 2,
+        "start_frame": 10,
+        "tracks": [
+          {
+            "keyframes": [
+              {
+                "easing": {
+                  "type": "linear"
+                },
+                "frame": 0,
+                "value": 0.0
+              },
+              {
+                "easing": {
+                  "type": "linear"
+                },
+                "frame": 8,
+                "value": 1.0
+              }
+            ],
+            "property": "opacity"
+          }
+        ],
+        "unit": "shaped_cluster"
+      },
+      "transform": {
+        "opacity": 1.0,
+        "rotation_degrees": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "x": 48.0,
+        "y": 140.0
+      }
+    }
+  ],
+  "name": "kinetic template",
+  "schema_version": 35,
+  "width": 640
+}

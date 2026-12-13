@@ -1,0 +1,132 @@
+{
+  "authoring_version": 1,
+  "recipe": {
+    "id": "hud-telemetry",
+    "revision": 1
+  },
+  "instance_id": "garden",
+  "name": "Garden control",
+  "canvas": {
+    "width": 360,
+    "height": 640,
+    "fps": {
+      "numerator": 30,
+      "denominator": 1
+    }
+  },
+  "timeline": {
+    "duration_frames": 300,
+    "events": {
+      "headline_in": 20,
+      "cards_in": 90
+    }
+  },
+  "content": {
+    "text": {
+      "eyebrow": "GARDEN / 04",
+      "title": "GROWTH ARRAY",
+      "subtitle": "Invented greenhouse readings",
+      "footer": "ORIGINAL TELEMETRY STUDY / 02"
+    },
+    "items": {
+      "channels": [
+        {
+          "id": "light",
+          "text": {
+            "label": "LIGHT"
+          },
+          "numbers": {
+            "y": 0.38,
+            "label_y": 0.41200000000000003,
+            "bar_y": 0.428,
+            "value": 0.72
+          }
+        },
+        {
+          "id": "water",
+          "text": {
+            "label": "WATER"
+          },
+          "numbers": {
+            "y": 0.5,
+            "label_y": 0.532,
+            "bar_y": 0.548,
+            "value": 0.48
+          }
+        },
+        {
+          "id": "heat",
+          "text": {
+            "label": "HEAT"
+          },
+          "numbers": {
+            "y": 0.62,
+            "label_y": 0.652,
+            "bar_y": 0.668,
+            "value": 0.91
+          }
+        },
+        {
+          "id": "soil",
+          "text": {
+            "label": "SOIL"
+          },
+          "numbers": {
+            "y": 0.74,
+            "label_y": 0.772,
+            "bar_y": 0.788,
+            "value": 0.66
+          }
+        }
+      ]
+    }
+  },
+  "theme": {
+    "background": [
+      0.08,
+      0.055,
+      0.08,
+      1
+    ],
+    "primary": [
+      1,
+      0.95,
+      0.89,
+      1
+    ],
+    "accent": [
+      1,
+      0.58,
+      0.32,
+      1
+    ],
+    "muted": [
+      0.72,
+      0.6,
+      0.62,
+      1
+    ],
+    "panel": [
+      0.19,
+      0.12,
+      0.16,
+      1
+    ],
+    "track": [
+      0.3,
+      0.19,
+      0.22,
+      1
+    ]
+  },
+  "parameters": {},
+  "seed": 3411,
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "assets": []
+}

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "takes": [
+    {
+      "speaker": "Ece ve Duru",
+      "voice": "Aoede / Leda",
+      "text": "Duru, seçmelerin saati değişti. On birde buradayız. On bir mi? Denemenin son oturumu o.",
+      "pcm16le": { "path": "exchange.pcm", "sample_rate": 24000, "channels": 1 }
+    }
+  ]
+}

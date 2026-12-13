@@ -1,0 +1,147 @@
+{
+  "$defs": {
+    "BoilBinding": {
+      "additionalProperties": false,
+      "properties": {
+        "geometry": {
+          "$ref": "#/$defs/GeometryModifiers"
+        },
+        "member_path": {
+          "description": "Concrete path below the recipe instance, including explicit repeated item IDs.",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 32,
+          "minItems": 1,
+          "type": "array"
+        }
+      },
+      "required": [
+        "member_path",
+        "geometry"
+      ],
+      "type": "object"
+    },
+    "FrameRate": {
+      "additionalProperties": false,
+      "properties": {
+        "denominator": {
+          "description": "Positive denominator of the rational rate.",
+          "format": "uint32",
+          "minimum": 1,
+          "type": "integer"
+        },
+        "numerator": {
+          "description": "Positive numerator of the rational rate.",
+          "format": "uint32",
+          "minimum": 1,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "numerator",
+        "denominator"
+      ],
+      "type": "object"
+    },
+    "GeometryModifiers": {
+      "additionalProperties": false,
+      "properties": {
+        "mask_boil": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LineBoil"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Optional animated variation of mask vector geometry."
+        },
+        "source_boil": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LineBoil"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Optional animated variation of source vector geometry."
+        }
+      },
+      "type": "object"
+    },
+    "LineBoil": {
+      "additionalProperties": false,
+      "properties": {
+        "amplitude": {
+          "description": "Maximum absolute X/Y offsets in path-local units; both zero is exact identity.",
+          "items": {
+            "minimum": 0,
+            "type": "number"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "type": "array"
+        },
+        "drawing_rate_hz": {
+          "$ref": "#/$defs/FrameRate",
+          "description": "Rational drawings per second, independently of the output FPS."
+        },
+        "path_id": {
+          "description": "ID of the vector path whose points move.",
+          "type": "string"
+        },
+        "point_ids": {
+          "description": "Move/Line contribute to; Cubic contributes control1/control2/to; Close adds no slot.",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 49152,
+          "minItems": 1,
+          "type": "array"
+        },
+        "seed": {
+          "default": 0,
+          "description": "Seed for deterministic drawing variation.",
+          "format": "uint64",
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "path_id",
+        "drawing_rate_hz",
+        "amplitude",
+        "point_ids"
+      ],
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Independently versioned modifiers for concrete Compiler1-expanded members.",
+  "properties": {
+    "bindings": {
+      "items": {
+        "$ref": "#/$defs/BoilBinding"
+      },
+      "maxItems": 64,
+      "minItems": 1,
+      "type": "array"
+    },
+    "overlay_version": {
+      "format": "uint32",
+      "maximum": 1,
+      "minimum": 1,
+      "type": "integer"
+    }
+  },
+  "required": [
+    "overlay_version",
+    "bindings"
+  ],
+  "title": "BoilOverlay",
+  "type": "object"
+}

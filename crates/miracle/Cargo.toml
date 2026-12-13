@@ -1,0 +1,23 @@
+[package]
+name = "rve-miracle"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+description = "Native post-production layer decomposition for Rust Video Engine scenes"
+
+[dependencies]
+rve-core = { version = "0.1.0", path = "../core" }
+rve-scene = { version = "0.1.0", path = "../scene" }
+rve-project = { version = "0.1.0", path = "../project" }
+rve-render = { version = "0.1.0", path = "../render" }
+serde = { workspace = true, features = ["derive"] }
+serde_json.workspace = true
+schemars.workspace = true
+thiserror.workspace = true
+blake3.workspace = true
+png = "=0.18.1"
+
+[lints]
+workspace = true

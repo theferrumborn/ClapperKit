@@ -1,0 +1,751 @@
+{
+  "schema_version": 35,
+  "name": "Relay telemetry",
+  "width": 640,
+  "height": 360,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "duration_frames": 300,
+  "seed": 3411,
+  "background": [
+    0.025,
+    0.055,
+    0.08,
+    1.0
+  ],
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "layers": [
+    {
+      "id": "r.relay.eyebrow",
+      "content": {
+        "type": "text",
+        "text": "RELAY / 07",
+        "font": "sans",
+        "size": 19.2,
+        "max_width": 524.8
+      },
+      "color": [
+        0.17,
+        0.9,
+        0.84,
+        1.0
+      ],
+      "transform": {
+        "x": 51.2,
+        "y": 32.4,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.relay.headline",
+      "content": {
+        "type": "composition",
+        "composition": "c.r.relay.headline"
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 30,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.relay.channels.link.panel",
+      "content": {
+        "type": "rect",
+        "width": 537.6,
+        "height": 37.8,
+        "radius": 2.0
+      },
+      "color": [
+        0.07,
+        0.14,
+        0.18,
+        1.0
+      ],
+      "transform": {
+        "x": 51.2,
+        "y": 140.4,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 70,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.relay.channels.link.label",
+      "content": {
+        "type": "text",
+        "text": "LINK",
+        "font": "sans",
+        "size": 22.4,
+        "max_width": 230.4
+      },
+      "color": [
+        0.9,
+        0.98,
+        0.98,
+        1.0
+      ],
+      "transform": {
+        "x": 70.4,
+        "y": 151.92,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 70,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.relay.channels.link.track",
+      "content": {
+        "type": "rect",
+        "width": 172.8,
+        "height": 5.04,
+        "radius": 1.0
+      },
+      "color": [
+        0.14,
+        0.24,
+        0.27,
+        1.0
+      ],
+      "transform": {
+        "x": 384.0,
+        "y": 157.68,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 70,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.relay.channels.link.reading",
+      "content": {
+        "type": "rect",
+        "width": 143.424,
+        "height": 5.04,
+        "radius": 1.0
+      },
+      "color": [
+        0.17,
+        0.9,
+        0.84,
+        1.0
+      ],
+      "transform": {
+        "x": 384.0,
+        "y": 157.68,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 70,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.relay.channels.power.panel",
+      "content": {
+        "type": "rect",
+        "width": 537.6,
+        "height": 37.8,
+        "radius": 2.0
+      },
+      "color": [
+        0.07,
+        0.14,
+        0.18,
+        1.0
+      ],
+      "transform": {
+        "x": 51.2,
+        "y": 198.00000000000003,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 70,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.relay.channels.power.label",
+      "content": {
+        "type": "text",
+        "text": "POWER",
+        "font": "sans",
+        "size": 22.4,
+        "max_width": 230.4
+      },
+      "color": [
+        0.9,
+        0.98,
+        0.98,
+        1.0
+      ],
+      "transform": {
+        "x": 70.4,
+        "y": 209.52000000000004,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 70,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.relay.channels.power.track",
+      "content": {
+        "type": "rect",
+        "width": 172.8,
+        "height": 5.04,
+        "radius": 1.0
+      },
+      "color": [
+        0.14,
+        0.24,
+        0.27,
+        1.0
+      ],
+      "transform": {
+        "x": 384.0,
+        "y": 215.28000000000003,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 70,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.relay.channels.power.reading",
+      "content": {
+        "type": "rect",
+        "width": 105.408,
+        "height": 5.04,
+        "radius": 1.0
+      },
+      "color": [
+        0.17,
+        0.9,
+        0.84,
+        1.0
+      ],
+      "transform": {
+        "x": 384.0,
+        "y": 215.28000000000003,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 70,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.relay.channels.buffer.panel",
+      "content": {
+        "type": "rect",
+        "width": 537.6,
+        "height": 37.8,
+        "radius": 2.0
+      },
+      "color": [
+        0.07,
+        0.14,
+        0.18,
+        1.0
+      ],
+      "transform": {
+        "x": 51.2,
+        "y": 255.6,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 70,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.relay.channels.buffer.label",
+      "content": {
+        "type": "text",
+        "text": "BUFFER",
+        "font": "sans",
+        "size": 22.4,
+        "max_width": 230.4
+      },
+      "color": [
+        0.9,
+        0.98,
+        0.98,
+        1.0
+      ],
+      "transform": {
+        "x": 70.4,
+        "y": 267.12,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 70,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.relay.channels.buffer.track",
+      "content": {
+        "type": "rect",
+        "width": 172.8,
+        "height": 5.04,
+        "radius": 1.0
+      },
+      "color": [
+        0.14,
+        0.24,
+        0.27,
+        1.0
+      ],
+      "transform": {
+        "x": 384.0,
+        "y": 272.88,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 70,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.relay.channels.buffer.reading",
+      "content": {
+        "type": "rect",
+        "width": 72.57600000000001,
+        "height": 5.04,
+        "radius": 1.0
+      },
+      "color": [
+        0.17,
+        0.9,
+        0.84,
+        1.0
+      ],
+      "transform": {
+        "x": 384.0,
+        "y": 272.88,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 70,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.relay.footer",
+      "content": {
+        "type": "text",
+        "text": "ORIGINAL TELEMETRY STUDY / 01",
+        "font": "sans",
+        "size": 16.64,
+        "max_width": 524.8
+      },
+      "color": [
+        0.48,
+        0.68,
+        0.72,
+        1.0
+      ],
+      "transform": {
+        "x": 51.2,
+        "y": 327.6,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    }
+  ],
+  "compositions": [
+    {
+      "id": "c.r.relay.headline",
+      "width": 640,
+      "height": 360,
+      "duration_frames": 300,
+      "seed": 10166087439133933672,
+      "background": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layers": [
+        {
+          "id": "r.relay.headline.title",
+          "content": {
+            "type": "text",
+            "text": "SIGNAL STATUS",
+            "font": "sans",
+            "size": 41.6,
+            "max_width": 537.6
+          },
+          "color": [
+            0.9,
+            0.98,
+            0.98,
+            1.0
+          ],
+          "transform": {
+            "x": 51.2,
+            "y": 50.400000000000006,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "r.relay.headline.subtitle",
+          "content": {
+            "type": "text",
+            "text": "Fictional station telemetry",
+            "font": "sans",
+            "size": 19.2,
+            "max_width": 524.8
+          },
+          "color": [
+            0.48,
+            0.68,
+            0.72,
+            1.0
+          ],
+          "transform": {
+            "x": 51.2,
+            "y": 97.2,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        }
+      ]
+    }
+  ]
+}

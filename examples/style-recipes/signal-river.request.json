@@ -1,0 +1,113 @@
+{
+  "authoring_version": 1,
+  "recipe": {
+    "id": "signal-workshop",
+    "revision": 1
+  },
+  "instance_id": "river",
+  "name": "River sensor workshop",
+  "canvas": {
+    "width": 720,
+    "height": 480,
+    "fps": {
+      "numerator": 30,
+      "denominator": 1
+    }
+  },
+  "timeline": {
+    "duration_frames": 180,
+    "events": {
+      "title_in": 24,
+      "data_in": 48,
+      "data_ready": 72,
+      "accent": 108,
+      "settle": 150
+    }
+  },
+  "content": {
+    "text": {
+      "eyebrow": "OPEN SIGNAL / WORKSHOP 02",
+      "title": "LISTEN TO\nTHE RIVER.",
+      "subtitle": "A second content pack, a different set of measures.",
+      "footer": "ORIGINAL STUDY  /  FOUR FICTIONAL SENSORS  /  30 FPS"
+    },
+    "items": {
+      "metrics": [
+        {
+          "id": "flow",
+          "text": {
+            "label": "FLOW / 48"
+          },
+          "numbers": {
+            "value": 48
+          }
+        },
+        {
+          "id": "clarity",
+          "text": {
+            "label": "CLARITY / 78"
+          },
+          "numbers": {
+            "value": 78
+          }
+        },
+        {
+          "id": "charge",
+          "text": {
+            "label": "CHARGE / 92"
+          },
+          "numbers": {
+            "value": 92
+          }
+        },
+        {
+          "id": "uptime",
+          "text": {
+            "label": "UPTIME / 66"
+          },
+          "numbers": {
+            "value": 66
+          }
+        }
+      ]
+    }
+  },
+  "theme": {
+    "background": [
+      0.96,
+      0.93,
+      0.86,
+      1
+    ],
+    "primary": [
+      0.08,
+      0.16,
+      0.23,
+      1
+    ],
+    "accent": [
+      0.94,
+      0.31,
+      0.17,
+      1
+    ],
+    "muted": [
+      0.33,
+      0.4,
+      0.43,
+      1
+    ]
+  },
+  "parameters": {
+    "hero_radius": 0.12
+  },
+  "seed": 6107,
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "assets": []
+}

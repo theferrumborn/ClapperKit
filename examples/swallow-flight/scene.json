@@ -1,0 +1,541 @@
+{
+  "schema_version": 35,
+  "name": "Marsh swallow / flight on twos",
+  "width": 320,
+  "height": 180,
+  "fps": {
+    "numerator": 24,
+    "denominator": 1
+  },
+  "duration_frames": 24,
+  "background": [
+    0.968627,
+    0.898039,
+    0.733333,
+    1
+  ],
+  "fonts": [],
+  "assets": [
+    {
+      "id": "flight",
+      "kind": "svg",
+      "path": "flight.svg"
+    }
+  ],
+  "camera": {
+    "position": [
+      160,
+      90,
+      -100
+    ],
+    "projection": {
+      "type": "orthographic",
+      "pixels_per_unit": 1
+    },
+    "near": 1,
+    "far": 500,
+    "animations": [
+      {
+        "property": "x",
+        "keyframes": [
+          {
+            "frame": 0,
+            "value": 160,
+            "easing": {
+              "type": "linear"
+            }
+          },
+          {
+            "frame": 23,
+            "value": 206,
+            "easing": {
+              "type": "linear"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "compositions": [
+    {
+      "id": "bird-cels",
+      "width": 320,
+      "height": 180,
+      "duration_frames": 24,
+      "background": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "layers": [
+        {
+          "id": "body",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "flight",
+                "path_id": "body"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.094118,
+            0.2,
+            0.282353,
+            1
+          ]
+        },
+        {
+          "id": "breast",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "flight",
+                "path_id": "breast"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.917647,
+            0.811765,
+            0.67451,
+            1
+          ]
+        },
+        {
+          "id": "throat",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "flight",
+                "path_id": "throat"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.788235,
+            0.415686,
+            0.290196,
+            1
+          ]
+        },
+        {
+          "id": "eye",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "flight",
+                "path_id": "eye"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            1.0,
+            0.945098,
+            0.807843,
+            1
+          ]
+        },
+        {
+          "id": "wing-high",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "flight",
+                "path_id": "wing-high"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.188235,
+            0.352941,
+            0.439216,
+            1
+          ],
+          "animations": [
+            {
+              "property": "opacity",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 1,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 2,
+                  "value": 0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 8,
+                  "value": 1,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 10,
+                  "value": 0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 16,
+                  "value": 1,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 18,
+                  "value": 0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "wing-level",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "flight",
+                "path_id": "wing-level"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.188235,
+            0.352941,
+            0.439216,
+            1
+          ],
+          "animations": [
+            {
+              "property": "opacity",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 2,
+                  "value": 1,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 4,
+                  "value": 0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 10,
+                  "value": 1,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 12,
+                  "value": 0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 18,
+                  "value": 1,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 20,
+                  "value": 0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "wing-low",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "flight",
+                "path_id": "wing-low"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.188235,
+            0.352941,
+            0.439216,
+            1
+          ],
+          "animations": [
+            {
+              "property": "opacity",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 4,
+                  "value": 1,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 6,
+                  "value": 0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 12,
+                  "value": 1,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 14,
+                  "value": 0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 20,
+                  "value": 1,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 22,
+                  "value": 0,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "wing-fold",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "flight",
+                "path_id": "wing-fold"
+              },
+              "fill": true
+            }
+          },
+          "color": [
+            0.188235,
+            0.352941,
+            0.439216,
+            1
+          ],
+          "animations": [
+            {
+              "property": "opacity",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 6,
+                  "value": 1,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 8,
+                  "value": 0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 14,
+                  "value": 1,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 16,
+                  "value": 0,
+                  "easing": {
+                    "type": "step"
+                  }
+                },
+                {
+                  "frame": 22,
+                  "value": 1,
+                  "easing": {
+                    "type": "step"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "layers": [
+    {
+      "id": "ridge",
+      "content": {
+        "type": "vector",
+        "shape": {
+          "source": {
+            "type": "svg_path",
+            "asset": "flight",
+            "path_id": "ridge"
+          },
+          "fill": true
+        }
+      },
+      "color": [
+        0.756863,
+        0.705882,
+        0.568627,
+        1
+      ]
+    },
+    {
+      "id": "marsh",
+      "content": {
+        "type": "vector",
+        "shape": {
+          "source": {
+            "type": "svg_path",
+            "asset": "flight",
+            "path_id": "marsh"
+          },
+          "fill": true
+        }
+      },
+      "color": [
+        0.52549,
+        0.607843,
+        0.521569,
+        1
+      ]
+    },
+    {
+      "id": "reeds",
+      "content": {
+        "type": "vector",
+        "shape": {
+          "source": {
+            "type": "svg_path",
+            "asset": "flight",
+            "path_id": "reeds"
+          },
+          "fill": true
+        }
+      },
+      "color": [
+        0.32549,
+        0.435294,
+        0.4,
+        1
+      ]
+    },
+    {
+      "id": "bird",
+      "content": {
+        "type": "composition",
+        "composition": "bird-cels"
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "animations": [
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 23,
+              "value": 46,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

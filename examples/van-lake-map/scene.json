@@ -1,0 +1,685 @@
+{
+  "schema_version": 35,
+  "name": "Van ve Erçek",
+  "width": 960,
+  "height": 540,
+  "fps": {
+    "numerator": 24,
+    "denominator": 1
+  },
+  "duration_frames": 120,
+  "fonts": [
+    {
+      "id": "sans",
+      "family": "Noto Sans",
+      "path": "fonts/NotoSans-Regular.ttf"
+    }
+  ],
+  "assets": [
+    {
+      "id": "shore",
+      "kind": "svg",
+      "path": "shore.svg"
+    }
+  ],
+  "background": [
+    0.95294,
+    0.92941,
+    0.8549,
+    1
+  ],
+  "layers": [
+    {
+      "id": "atlas",
+      "content": {
+        "type": "composition",
+        "composition": "map"
+      },
+      "transform": {
+        "x": 0,
+        "y": 0
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1
+      ]
+    },
+    {
+      "id": "heading",
+      "content": {
+        "type": "rect",
+        "width": 960,
+        "height": 62,
+        "radius": 0
+      },
+      "transform": {
+        "x": 0,
+        "y": 0
+      },
+      "color": [
+        0.13333,
+        0.23529,
+        0.25098,
+        1
+      ]
+    },
+    {
+      "id": "title",
+      "content": {
+        "type": "text",
+        "text": "Van Gölü ve doğu kıyısı",
+        "font": "sans",
+        "size": 29,
+        "max_width": 460
+      },
+      "transform": {
+        "x": 30,
+        "y": 12
+      },
+      "color": [
+        1.0,
+        0.96078,
+        0.87451,
+        1
+      ]
+    },
+    {
+      "id": "orientation",
+      "content": {
+        "type": "text",
+        "text": "Kuzey üstte",
+        "font": "sans",
+        "size": 20,
+        "max_width": 460
+      },
+      "transform": {
+        "x": 822,
+        "y": 18
+      },
+      "color": [
+        1.0,
+        0.96078,
+        0.87451,
+        1
+      ]
+    },
+    {
+      "id": "key-band",
+      "content": {
+        "type": "rect",
+        "width": 960,
+        "height": 51,
+        "radius": 0
+      },
+      "transform": {
+        "x": 0,
+        "y": 489
+      },
+      "color": [
+        0.91765,
+        0.88627,
+        0.8,
+        1
+      ]
+    },
+    {
+      "id": "water-key",
+      "content": {
+        "type": "rect",
+        "width": 26,
+        "height": 12,
+        "radius": 0
+      },
+      "transform": {
+        "x": 32,
+        "y": 507
+      },
+      "color": [
+        0.13725,
+        0.38039,
+        0.44706,
+        1
+      ]
+    },
+    {
+      "id": "water-note",
+      "content": {
+        "type": "text",
+        "text": "Göl kıyısı",
+        "font": "sans",
+        "size": 18,
+        "max_width": 460
+      },
+      "transform": {
+        "x": 69,
+        "y": 500
+      },
+      "color": [
+        0.13333,
+        0.23529,
+        0.25098,
+        1
+      ]
+    },
+    {
+      "id": "point-key",
+      "content": {
+        "type": "rect",
+        "width": 12,
+        "height": 12,
+        "radius": 6
+      },
+      "transform": {
+        "x": 235,
+        "y": 507
+      },
+      "color": [
+        0.78824,
+        0.47451,
+        0.2549,
+        1
+      ]
+    },
+    {
+      "id": "point-note",
+      "content": {
+        "type": "text",
+        "text": "Yer adı konumu",
+        "font": "sans",
+        "size": 18,
+        "max_width": 460
+      },
+      "transform": {
+        "x": 259,
+        "y": 500
+      },
+      "color": [
+        0.13333,
+        0.23529,
+        0.25098,
+        1
+      ]
+    }
+  ],
+  "compositions": [
+    {
+      "id": "map",
+      "width": 960,
+      "height": 540,
+      "duration_frames": 120,
+      "background": [
+        0.95294,
+        0.92941,
+        0.8549,
+        1
+      ],
+      "layers": [
+        {
+          "id": "meridian-0",
+          "content": {
+            "type": "rect",
+            "width": 1,
+            "height": 540,
+            "radius": 0
+          },
+          "transform": {
+            "x": -31.55,
+            "y": 0
+          },
+          "color": [
+            0.86667,
+            0.84706,
+            0.76863,
+            1
+          ]
+        },
+        {
+          "id": "meridian-1",
+          "content": {
+            "type": "rect",
+            "width": 1,
+            "height": 540,
+            "radius": 0
+          },
+          "transform": {
+            "x": 79.74,
+            "y": 0
+          },
+          "color": [
+            0.86667,
+            0.84706,
+            0.76863,
+            1
+          ]
+        },
+        {
+          "id": "meridian-2",
+          "content": {
+            "type": "rect",
+            "width": 1,
+            "height": 540,
+            "radius": 0
+          },
+          "transform": {
+            "x": 191.03,
+            "y": 0
+          },
+          "color": [
+            0.86667,
+            0.84706,
+            0.76863,
+            1
+          ]
+        },
+        {
+          "id": "meridian-3",
+          "content": {
+            "type": "rect",
+            "width": 1,
+            "height": 540,
+            "radius": 0
+          },
+          "transform": {
+            "x": 302.32,
+            "y": 0
+          },
+          "color": [
+            0.86667,
+            0.84706,
+            0.76863,
+            1
+          ]
+        },
+        {
+          "id": "meridian-4",
+          "content": {
+            "type": "rect",
+            "width": 1,
+            "height": 540,
+            "radius": 0
+          },
+          "transform": {
+            "x": 413.61,
+            "y": 0
+          },
+          "color": [
+            0.86667,
+            0.84706,
+            0.76863,
+            1
+          ]
+        },
+        {
+          "id": "meridian-5",
+          "content": {
+            "type": "rect",
+            "width": 1,
+            "height": 540,
+            "radius": 0
+          },
+          "transform": {
+            "x": 524.9,
+            "y": 0
+          },
+          "color": [
+            0.86667,
+            0.84706,
+            0.76863,
+            1
+          ]
+        },
+        {
+          "id": "meridian-6",
+          "content": {
+            "type": "rect",
+            "width": 1,
+            "height": 540,
+            "radius": 0
+          },
+          "transform": {
+            "x": 636.19,
+            "y": 0
+          },
+          "color": [
+            0.86667,
+            0.84706,
+            0.76863,
+            1
+          ]
+        },
+        {
+          "id": "meridian-7",
+          "content": {
+            "type": "rect",
+            "width": 1,
+            "height": 540,
+            "radius": 0
+          },
+          "transform": {
+            "x": 747.48,
+            "y": 0
+          },
+          "color": [
+            0.86667,
+            0.84706,
+            0.76863,
+            1
+          ]
+        },
+        {
+          "id": "parallel-0",
+          "content": {
+            "type": "rect",
+            "width": 960,
+            "height": 1,
+            "radius": 0
+          },
+          "transform": {
+            "x": 0,
+            "y": 570.5
+          },
+          "color": [
+            0.86667,
+            0.84706,
+            0.76863,
+            1
+          ]
+        },
+        {
+          "id": "parallel-1",
+          "content": {
+            "type": "rect",
+            "width": 960,
+            "height": 1,
+            "radius": 0
+          },
+          "transform": {
+            "x": 0,
+            "y": 428.0
+          },
+          "color": [
+            0.86667,
+            0.84706,
+            0.76863,
+            1
+          ]
+        },
+        {
+          "id": "parallel-2",
+          "content": {
+            "type": "rect",
+            "width": 960,
+            "height": 1,
+            "radius": 0
+          },
+          "transform": {
+            "x": 0,
+            "y": 285.5
+          },
+          "color": [
+            0.86667,
+            0.84706,
+            0.76863,
+            1
+          ]
+        },
+        {
+          "id": "parallel-3",
+          "content": {
+            "type": "rect",
+            "width": 960,
+            "height": 1,
+            "radius": 0
+          },
+          "transform": {
+            "x": 0,
+            "y": 143.0
+          },
+          "color": [
+            0.86667,
+            0.84706,
+            0.76863,
+            1
+          ]
+        },
+        {
+          "id": "parallel-4",
+          "content": {
+            "type": "rect",
+            "width": 960,
+            "height": 1,
+            "radius": 0
+          },
+          "transform": {
+            "x": 0,
+            "y": 0.5
+          },
+          "color": [
+            0.86667,
+            0.84706,
+            0.76863,
+            1
+          ]
+        },
+        {
+          "id": "van-shore",
+          "content": {
+            "type": "vector",
+            "shape": {
+              "source": {
+                "type": "svg_path",
+                "asset": "shore",
+                "path_id": "van"
+              },
+              "fill": true
+            }
+          },
+          "transform": {
+            "x": 0,
+            "y": 0
+          },
+          "color": [
+            0.13725,
+            0.38039,
+            0.44706,
+            1
+          ]
+        },
+        {
+          "id": "van-name",
+          "content": {
+            "type": "text",
+            "text": "Van Gölü",
+            "font": "sans",
+            "size": 25,
+            "max_width": 460
+          },
+          "transform": {
+            "x": 320,
+            "y": 290
+          },
+          "color": [
+            0.97647,
+            0.9451,
+            0.85098,
+            1
+          ]
+        },
+        {
+          "id": "point-halo",
+          "content": {
+            "type": "rect",
+            "width": 14,
+            "height": 14,
+            "radius": 7
+          },
+          "transform": {
+            "x": 661.93,
+            "y": 267.5
+          },
+          "color": [
+            0.13333,
+            0.23529,
+            0.25098,
+            1
+          ]
+        },
+        {
+          "id": "point-centre",
+          "content": {
+            "type": "rect",
+            "width": 8,
+            "height": 8,
+            "radius": 4
+          },
+          "transform": {
+            "x": 664.93,
+            "y": 270.5
+          },
+          "color": [
+            0.78824,
+            0.47451,
+            0.2549,
+            1
+          ]
+        },
+        {
+          "id": "ercek-name",
+          "content": {
+            "type": "text",
+            "text": "Erçek Gölü",
+            "font": "sans",
+            "size": 20,
+            "max_width": 460
+          },
+          "transform": {
+            "x": 682.93,
+            "y": 281.5
+          },
+          "color": [
+            0.13333,
+            0.23529,
+            0.25098,
+            1
+          ]
+        }
+      ],
+      "camera": {
+        "position": [
+          480,
+          270,
+          -100
+        ],
+        "projection": {
+          "type": "orthographic",
+          "pixels_per_unit": 1
+        },
+        "near": 1,
+        "far": 500,
+        "animations": [
+          {
+            "property": "x",
+            "keyframes": [
+              {
+                "frame": 0,
+                "value": 480
+              },
+              {
+                "frame": 24,
+                "value": 480
+              },
+              {
+                "frame": 34,
+                "value": 489.68
+              },
+              {
+                "frame": 60,
+                "value": 540.5
+              },
+              {
+                "frame": 86,
+                "value": 591.32
+              },
+              {
+                "frame": 96,
+                "value": 601
+              },
+              {
+                "frame": 119,
+                "value": 601
+              }
+            ]
+          },
+          {
+            "property": "y",
+            "keyframes": [
+              {
+                "frame": 0,
+                "value": 270
+              },
+              {
+                "frame": 24,
+                "value": 270
+              },
+              {
+                "frame": 34,
+                "value": 270.56
+              },
+              {
+                "frame": 60,
+                "value": 273.5
+              },
+              {
+                "frame": 86,
+                "value": 276.44
+              },
+              {
+                "frame": 96,
+                "value": 277
+              },
+              {
+                "frame": 119,
+                "value": 277
+              }
+            ]
+          },
+          {
+            "property": "zoom",
+            "keyframes": [
+              {
+                "frame": 0,
+                "value": 1.0
+              },
+              {
+                "frame": 24,
+                "value": 1.0
+              },
+              {
+                "frame": 34,
+                "value": 1.0496
+              },
+              {
+                "frame": 60,
+                "value": 1.31
+              },
+              {
+                "frame": 86,
+                "value": 1.5704
+              },
+              {
+                "frame": 96,
+                "value": 1.62
+              },
+              {
+                "frame": 119,
+                "value": 1.62
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

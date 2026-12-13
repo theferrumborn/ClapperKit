@@ -1,0 +1,1100 @@
+{
+  "schema_version": 35,
+  "name": "İki Sağ Eldiven",
+  "width": 1080,
+  "height": 1920,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "duration_frames": 213,
+  "background": [
+    0.15,
+    0.18,
+    0.2,
+    1
+  ],
+  "fonts": [],
+  "assets": [
+    {
+      "id": "gise",
+      "kind": "svg",
+      "path": "cizimler/gise.svg"
+    },
+    {
+      "id": "palto",
+      "kind": "svg",
+      "path": "cizimler/palto.svg"
+    },
+    {
+      "id": "bas",
+      "kind": "svg",
+      "path": "cizimler/bas.svg"
+    },
+    {
+      "id": "gozaklari",
+      "kind": "svg",
+      "path": "cizimler/gozaklari.svg"
+    },
+    {
+      "id": "bakis",
+      "kind": "svg",
+      "path": "cizimler/bakis.svg"
+    },
+    {
+      "id": "kaslar",
+      "kind": "svg",
+      "path": "cizimler/kaslar.svg"
+    },
+    {
+      "id": "dudak",
+      "kind": "svg",
+      "path": "cizimler/dudak.svg"
+    },
+    {
+      "id": "gulumseme",
+      "kind": "svg",
+      "path": "cizimler/gulumseme.svg"
+    },
+    {
+      "id": "goz-kapali",
+      "kind": "svg",
+      "path": "cizimler/goz-kapali.svg"
+    },
+    {
+      "id": "tezgah",
+      "kind": "svg",
+      "path": "cizimler/tezgah.svg"
+    },
+    {
+      "id": "elde-eldiven",
+      "kind": "svg",
+      "path": "cizimler/elde-eldiven.svg"
+    },
+    {
+      "id": "tutan-el",
+      "kind": "svg",
+      "path": "cizimler/tutan-el.svg"
+    },
+    {
+      "id": "ustten-tezgah",
+      "kind": "svg",
+      "path": "cizimler/ustten-tezgah.svg"
+    },
+    {
+      "id": "birinci-sag",
+      "kind": "svg",
+      "path": "cizimler/birinci-sag.svg"
+    },
+    {
+      "id": "ikinci-sag",
+      "kind": "svg",
+      "path": "cizimler/ikinci-sag.svg"
+    },
+    {
+      "id": "gorevli-el",
+      "kind": "svg",
+      "path": "cizimler/gorevli-el.svg"
+    },
+    {
+      "id": "levha",
+      "kind": "svg",
+      "path": "cizimler/levha.svg"
+    },
+    {
+      "id": "isaret-ust-kol",
+      "kind": "svg",
+      "path": "cizimler/isaret-ust-kol.svg"
+    },
+    {
+      "id": "pencereyi-isaret",
+      "kind": "svg",
+      "path": "cizimler/pencereyi-isaret.svg"
+    }
+  ],
+  "layers": [
+    {
+      "id": "gise",
+      "content": {
+        "type": "svg",
+        "asset": "gise",
+        "width": 1080,
+        "height": 1920
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 0,
+        "y": 0
+      },
+      "start_frame": 0,
+      "end_frame": 72
+    },
+    {
+      "id": "ilk-palto",
+      "content": {
+        "type": "svg",
+        "asset": "palto",
+        "width": 868,
+        "height": 1016
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 106,
+        "y": 904
+      },
+      "start_frame": 0,
+      "end_frame": 72
+    },
+    {
+      "id": "ilk-bas",
+      "content": {
+        "type": "svg",
+        "asset": "bas",
+        "width": 590,
+        "height": 798
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 208,
+        "y": 264
+      },
+      "start_frame": 0,
+      "end_frame": 72
+    },
+    {
+      "id": "ilk-gozaklari",
+      "content": {
+        "type": "svg",
+        "asset": "gozaklari",
+        "width": 316,
+        "height": 104
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 422,
+        "y": 620
+      },
+      "start_frame": 0,
+      "end_frame": 72
+    },
+    {
+      "id": "ilk-goz",
+      "content": {
+        "type": "svg",
+        "asset": "bakis",
+        "width": 278,
+        "height": 100
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 456,
+        "y": 618
+      },
+      "start_frame": 0,
+      "end_frame": 72,
+      "animations": [
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 454
+            },
+            {
+              "frame": 12,
+              "value": 454
+            },
+            {
+              "frame": 20,
+              "value": 458
+            },
+            {
+              "frame": 71,
+              "value": 458
+            }
+          ]
+        },
+        {
+          "property": "y",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 618
+            },
+            {
+              "frame": 12,
+              "value": 618
+            },
+            {
+              "frame": 20,
+              "value": 624
+            },
+            {
+              "frame": 71,
+              "value": 624
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ilk-kas",
+      "content": {
+        "type": "svg",
+        "asset": "kaslar",
+        "width": 322,
+        "height": 88
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 416,
+        "y": 564
+      },
+      "start_frame": 0,
+      "end_frame": 72,
+      "animations": [
+        {
+          "property": "y",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 566
+            },
+            {
+              "frame": 20,
+              "value": 560
+            },
+            {
+              "frame": 71,
+              "value": 560
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ilk-kirp",
+      "content": {
+        "type": "svg",
+        "asset": "goz-kapali",
+        "width": 322,
+        "height": 118
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 420,
+        "y": 614
+      },
+      "start_frame": 22,
+      "end_frame": 25
+    },
+    {
+      "id": "dudak",
+      "content": {
+        "type": "svg",
+        "asset": "dudak",
+        "width": 112,
+        "height": 70
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 498,
+        "y": 796
+      },
+      "start_frame": 0,
+      "end_frame": 72
+    },
+    {
+      "id": "ilk-masa",
+      "content": {
+        "type": "svg",
+        "asset": "tezgah",
+        "width": 1080,
+        "height": 452
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 0,
+        "y": 1468
+      },
+      "start_frame": 0,
+      "end_frame": 72
+    },
+    {
+      "id": "son-gise",
+      "content": {
+        "type": "svg",
+        "asset": "gise",
+        "width": 1080,
+        "height": 1920
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 0,
+        "y": 0
+      },
+      "start_frame": 153,
+      "end_frame": 213
+    },
+    {
+      "id": "son-palto",
+      "content": {
+        "type": "svg",
+        "asset": "palto",
+        "width": 868,
+        "height": 1016
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 106,
+        "y": 904
+      },
+      "start_frame": 153,
+      "end_frame": 213
+    },
+    {
+      "id": "son-bas",
+      "content": {
+        "type": "svg",
+        "asset": "bas",
+        "width": 590,
+        "height": 798
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 208,
+        "y": 264
+      },
+      "start_frame": 153,
+      "end_frame": 213
+    },
+    {
+      "id": "son-gozaklari",
+      "content": {
+        "type": "svg",
+        "asset": "gozaklari",
+        "width": 316,
+        "height": 104
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 422,
+        "y": 620
+      },
+      "start_frame": 153,
+      "end_frame": 213
+    },
+    {
+      "id": "son-goz",
+      "content": {
+        "type": "svg",
+        "asset": "bakis",
+        "width": 278,
+        "height": 100
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 456,
+        "y": 618
+      },
+      "start_frame": 153,
+      "end_frame": 213,
+      "animations": [
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 153,
+              "value": 454
+            },
+            {
+              "frame": 165,
+              "value": 454
+            },
+            {
+              "frame": 173,
+              "value": 438
+            },
+            {
+              "frame": 212,
+              "value": 438
+            }
+          ]
+        },
+        {
+          "property": "y",
+          "keyframes": [
+            {
+              "frame": 153,
+              "value": 618
+            },
+            {
+              "frame": 165,
+              "value": 618
+            },
+            {
+              "frame": 173,
+              "value": 624
+            },
+            {
+              "frame": 212,
+              "value": 624
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "son-kas",
+      "content": {
+        "type": "svg",
+        "asset": "kaslar",
+        "width": 322,
+        "height": 88
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 416,
+        "y": 564
+      },
+      "start_frame": 153,
+      "end_frame": 213,
+      "animations": [
+        {
+          "property": "y",
+          "keyframes": [
+            {
+              "frame": 153,
+              "value": 566
+            },
+            {
+              "frame": 173,
+              "value": 560
+            },
+            {
+              "frame": 212,
+              "value": 560
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "son-kirp",
+      "content": {
+        "type": "svg",
+        "asset": "goz-kapali",
+        "width": 322,
+        "height": 118
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 420,
+        "y": 614
+      },
+      "start_frame": 186,
+      "end_frame": 189
+    },
+    {
+      "id": "son-agiz",
+      "content": {
+        "type": "svg",
+        "asset": "dudak",
+        "width": 112,
+        "height": 70
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 498,
+        "y": 796
+      },
+      "start_frame": 153,
+      "end_frame": 172
+    },
+    {
+      "id": "gulumseme",
+      "content": {
+        "type": "svg",
+        "asset": "gulumseme",
+        "width": 124,
+        "height": 84
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 496,
+        "y": 784
+      },
+      "start_frame": 172,
+      "end_frame": 213
+    },
+    {
+      "id": "son-masa",
+      "content": {
+        "type": "svg",
+        "asset": "tezgah",
+        "width": 1080,
+        "height": 452
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 0,
+        "y": 1468
+      },
+      "start_frame": 153,
+      "end_frame": 213
+    },
+    {
+      "id": "ilk-elde-eldiven",
+      "content": {
+        "type": "svg",
+        "asset": "elde-eldiven",
+        "width": 350,
+        "height": 388
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 412,
+        "y": 1206
+      },
+      "start_frame": 0,
+      "end_frame": 72,
+      "animations": [
+        {
+          "property": "y",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 1334
+            },
+            {
+              "frame": 10,
+              "value": 1330
+            },
+            {
+              "frame": 32,
+              "value": 1220
+            },
+            {
+              "frame": 40,
+              "value": 1206
+            },
+            {
+              "frame": 71,
+              "value": 1206
+            }
+          ]
+        },
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 366
+            },
+            {
+              "frame": 10,
+              "value": 366
+            },
+            {
+              "frame": 38,
+              "value": 412
+            },
+            {
+              "frame": 71,
+              "value": 412
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ilk-tutan-el",
+      "content": {
+        "type": "svg",
+        "asset": "tutan-el",
+        "width": 448,
+        "height": 338
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 158,
+        "y": 1202
+      },
+      "start_frame": 0,
+      "end_frame": 72,
+      "animations": [
+        {
+          "property": "y",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 1330
+            },
+            {
+              "frame": 10,
+              "value": 1326
+            },
+            {
+              "frame": 32,
+              "value": 1216
+            },
+            {
+              "frame": 40,
+              "value": 1202
+            },
+            {
+              "frame": 71,
+              "value": 1202
+            }
+          ]
+        },
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 112
+            },
+            {
+              "frame": 10,
+              "value": 112
+            },
+            {
+              "frame": 38,
+              "value": 158
+            },
+            {
+              "frame": 71,
+              "value": 158
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ustten-tezgah",
+      "content": {
+        "type": "svg",
+        "asset": "ustten-tezgah",
+        "width": 1080,
+        "height": 1920
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 0,
+        "y": 0
+      },
+      "start_frame": 72,
+      "end_frame": 153
+    },
+    {
+      "id": "birinci-sag",
+      "content": {
+        "type": "svg",
+        "asset": "birinci-sag",
+        "width": 460,
+        "height": 560
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 108,
+        "y": 708
+      },
+      "start_frame": 72,
+      "end_frame": 153,
+      "animations": [
+        {
+          "property": "y",
+          "keyframes": [
+            {
+              "frame": 72,
+              "value": 900
+            },
+            {
+              "frame": 87,
+              "value": 708
+            },
+            {
+              "frame": 152,
+              "value": 708
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikinci-sag",
+      "content": {
+        "type": "svg",
+        "asset": "ikinci-sag",
+        "width": 460,
+        "height": 560
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 514,
+        "y": 702
+      },
+      "start_frame": 72,
+      "end_frame": 153,
+      "animations": [
+        {
+          "property": "y",
+          "keyframes": [
+            {
+              "frame": 72,
+              "value": -138
+            },
+            {
+              "frame": 85,
+              "value": 92
+            },
+            {
+              "frame": 105,
+              "value": 672
+            },
+            {
+              "frame": 112,
+              "value": 702
+            },
+            {
+              "frame": 152,
+              "value": 702
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gorevli-el",
+      "content": {
+        "type": "svg",
+        "asset": "gorevli-el",
+        "width": 322,
+        "height": 1086
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 596,
+        "y": -404
+      },
+      "start_frame": 72,
+      "end_frame": 146,
+      "animations": [
+        {
+          "property": "y",
+          "keyframes": [
+            {
+              "frame": 72,
+              "value": -1036
+            },
+            {
+              "frame": 85,
+              "value": -806
+            },
+            {
+              "frame": 105,
+              "value": -234
+            },
+            {
+              "frame": 112,
+              "value": -204
+            },
+            {
+              "frame": 117,
+              "value": -204
+            },
+            {
+              "frame": 137,
+              "value": -954
+            },
+            {
+              "frame": 145,
+              "value": -1054
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ilk-levha",
+      "content": {
+        "type": "svg",
+        "asset": "levha",
+        "width": 560,
+        "height": 198
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 256,
+        "y": 1628
+      },
+      "start_frame": 0,
+      "end_frame": 72
+    },
+    {
+      "id": "son-levha",
+      "content": {
+        "type": "svg",
+        "asset": "levha",
+        "width": 560,
+        "height": 198
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 256,
+        "y": 1628
+      },
+      "start_frame": 153,
+      "end_frame": 213
+    },
+    {
+      "id": "isaret-ust-kol",
+      "content": {
+        "type": "svg",
+        "asset": "isaret-ust-kol",
+        "width": 450,
+        "height": 510
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 390,
+        "y": 1036
+      },
+      "start_frame": 153,
+      "end_frame": 213,
+      "animations": [
+        {
+          "property": "y",
+          "keyframes": [
+            {
+              "frame": 153,
+              "value": 1096
+            },
+            {
+              "frame": 165,
+              "value": 1088
+            },
+            {
+              "frame": 184,
+              "value": 1036
+            },
+            {
+              "frame": 212,
+              "value": 1036
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pencereyi-isaret",
+      "content": {
+        "type": "svg",
+        "asset": "pencereyi-isaret",
+        "width": 382,
+        "height": 574
+      },
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transform": {
+        "x": 152,
+        "y": 996
+      },
+      "start_frame": 153,
+      "end_frame": 213,
+      "animations": [
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 153,
+              "value": 192
+            },
+            {
+              "frame": 165,
+              "value": 184
+            },
+            {
+              "frame": 184,
+              "value": 152
+            },
+            {
+              "frame": 212,
+              "value": 152
+            }
+          ]
+        },
+        {
+          "property": "y",
+          "keyframes": [
+            {
+              "frame": 153,
+              "value": 1096
+            },
+            {
+              "frame": 162,
+              "value": 1092
+            },
+            {
+              "frame": 183,
+              "value": 996
+            },
+            {
+              "frame": 190,
+              "value": 988
+            },
+            {
+              "frame": 212,
+              "value": 988
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

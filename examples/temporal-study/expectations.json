@@ -1,0 +1,278 @@
+{
+  "audio": false,
+  "authorship": "Original geometry, layout, text and motion; no reference art, character, source or music copied",
+  "font_sha256": "b85c38ecea8a7cfb39c24e395a4007474fa5a4fc864f6ee33309eb4948d232d5",
+  "fps": [
+    30,
+    1
+  ],
+  "frames": 90,
+  "glass": {
+    "child_timeline": {
+      "direction": "alternate",
+      "duration_frames": 30
+    },
+    "mask_space": "owner",
+    "owner_isolated": true
+  },
+  "recommended_frames": [
+    0,
+    10,
+    19,
+    20,
+    30,
+    40,
+    60,
+    80,
+    89
+  ],
+  "rotor": {
+    "end_frame": 89,
+    "native_size": [
+      160,
+      116
+    ],
+    "pivot": [
+      80,
+      58
+    ],
+    "radius_px": 35,
+    "unwrapped_angle_range_degrees": [
+      0,
+      2880
+    ]
+  },
+  "schema_version": 35,
+  "scope": "Three-second silent study. Actual fractional evaluation and linear integration are provided by the engine. No opaque trail approximation, physical camera optics, audio cue proof, real-time or human-review claim.",
+  "sharp_control": "scene-sharp.json",
+  "shutter": {
+    "boundary": "clamp",
+    "centered": true,
+    "samples": 8,
+    "width_frames": [
+      1,
+      1
+    ]
+  },
+  "size": [
+    640,
+    360
+  ],
+  "translation_frame10": {
+    "background_color_srgb": [
+      0.055,
+      0.105,
+      0.15,
+      1.0
+    ],
+    "centroid_x": 315,
+    "continuous_shutter_support_x": [
+      300,
+      330
+    ],
+    "coverage_profile": [
+      {
+        "coverage": 0.0,
+        "x": 296
+      },
+      {
+        "coverage": 0.0,
+        "x": 297
+      },
+      {
+        "coverage": 0.0,
+        "x": 298
+      },
+      {
+        "coverage": 0.0,
+        "x": 299
+      },
+      {
+        "coverage": 0.0,
+        "x": 300
+      },
+      {
+        "coverage": 0.0625,
+        "x": 301
+      },
+      {
+        "coverage": 0.125,
+        "x": 302
+      },
+      {
+        "coverage": 0.125,
+        "x": 303
+      },
+      {
+        "coverage": 0.1875,
+        "x": 304
+      },
+      {
+        "coverage": 0.25,
+        "x": 305
+      },
+      {
+        "coverage": 0.25,
+        "x": 306
+      },
+      {
+        "coverage": 0.25,
+        "x": 307
+      },
+      {
+        "coverage": 0.25,
+        "x": 308
+      },
+      {
+        "coverage": 0.25,
+        "x": 309
+      },
+      {
+        "coverage": 0.25,
+        "x": 310
+      },
+      {
+        "coverage": 0.25,
+        "x": 311
+      },
+      {
+        "coverage": 0.25,
+        "x": 312
+      },
+      {
+        "coverage": 0.25,
+        "x": 313
+      },
+      {
+        "coverage": 0.25,
+        "x": 314
+      },
+      {
+        "coverage": 0.25,
+        "x": 315
+      },
+      {
+        "coverage": 0.25,
+        "x": 316
+      },
+      {
+        "coverage": 0.25,
+        "x": 317
+      },
+      {
+        "coverage": 0.25,
+        "x": 318
+      },
+      {
+        "coverage": 0.25,
+        "x": 319
+      },
+      {
+        "coverage": 0.25,
+        "x": 320
+      },
+      {
+        "coverage": 0.25,
+        "x": 321
+      },
+      {
+        "coverage": 0.25,
+        "x": 322
+      },
+      {
+        "coverage": 0.25,
+        "x": 323
+      },
+      {
+        "coverage": 0.25,
+        "x": 324
+      },
+      {
+        "coverage": 0.1875,
+        "x": 325
+      },
+      {
+        "coverage": 0.125,
+        "x": 326
+      },
+      {
+        "coverage": 0.125,
+        "x": 327
+      },
+      {
+        "coverage": 0.0625,
+        "x": 328
+      },
+      {
+        "coverage": 0.0,
+        "x": 329
+      },
+      {
+        "coverage": 0.0,
+        "x": 330
+      },
+      {
+        "coverage": 0.0,
+        "x": 331
+      },
+      {
+        "coverage": 0.0,
+        "x": 332
+      },
+      {
+        "coverage": 0.0,
+        "x": 333
+      },
+      {
+        "coverage": 0.0,
+        "x": 334
+      },
+      {
+        "coverage": 0.0,
+        "x": 335
+      },
+      {
+        "coverage": 0.0,
+        "x": 336
+      }
+    ],
+    "height": 28,
+    "integrated_area_output_pixels": 168,
+    "left_at_center": 312,
+    "midpoint_left_edges": [
+      301.5,
+      304.5,
+      307.5,
+      310.5,
+      313.5,
+      316.5,
+      319.5,
+      322.5
+    ],
+    "midpoint_support_x": [
+      301.5,
+      328.5
+    ],
+    "midpoint_time_offsets_frames": [
+      -0.4375,
+      -0.3125,
+      -0.1875,
+      -0.0625,
+      0.0625,
+      0.1875,
+      0.3125,
+      0.4375
+    ],
+    "oracle": "Average of analytic pixel/rectangle overlaps at the eight exact shutter midpoints. It does not call scene evaluation or average rendered screenshots. Finite midpoint quadrature is not claimed identical to continuous integration at all velocities.",
+    "profile_pixel_y": 150,
+    "source_color_srgb": [
+      0.25,
+      0.95,
+      0.78,
+      1.0
+    ],
+    "top": 139,
+    "velocity_px_per_frame": 24,
+    "width": 6
+  }
+}

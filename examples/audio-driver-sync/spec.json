@@ -1,0 +1,12 @@
+{
+  "fps_num": 30000,
+  "fps_den": 1001,
+  "frame_count": 300,
+  "sample_rate": 48000,
+  "pulses": [
+    {"frame": 17, "text": "ışık", "cue_end_sample": 27231},
+    {"frame": 60, "text": "ritim", "cue_end_sample": 96100},
+    {"frame": 150, "text": "eşleşme", "cue_end_sample": 240244},
+    {"frame": 299, "text": "bitiş", "cue_end_sample": 478882}
+  ]
+}

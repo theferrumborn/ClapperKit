@@ -1,0 +1,236 @@
+{
+  "amplitude_source_local": [
+    5.0,
+    5.0
+  ],
+  "audio": false,
+  "authorship": "Original buoy, weather aperture, geometry, text, palette and motion. No reference art, prompt, music or code copied.",
+  "control_slots": {
+    "mast": 4,
+    "shell": 20,
+    "wake": 7,
+    "weather_mask": 26,
+    "weather_source": 9
+  },
+  "explicit_closing_aliases": {
+    "shell": [
+      "outer.start",
+      "hole.start"
+    ],
+    "weather_mask": [
+      "window.start",
+      "aperture.start"
+    ],
+    "weather_source": [
+      "band.start"
+    ]
+  },
+  "font_sha256": "b85c38ecea8a7cfb39c24e395a4007474fa5a4fc864f6ee33309eb4948d232d5",
+  "fps": {
+    "denominator": 1,
+    "numerator": 60
+  },
+  "frames": 240,
+  "integer_phase_oracle": [
+    {
+      "buoy_source_phase": "0",
+      "frame": 0,
+      "window_mask_owner_phase": "0",
+      "window_source_local_frame": 0,
+      "window_source_phase": "0"
+    },
+    {
+      "buoy_source_phase": "0",
+      "frame": 1,
+      "window_mask_owner_phase": "0",
+      "window_source_local_frame": 1,
+      "window_source_phase": "0"
+    },
+    {
+      "buoy_source_phase": "0",
+      "frame": 2,
+      "window_mask_owner_phase": "0",
+      "window_source_local_frame": 2,
+      "window_source_phase": "0"
+    },
+    {
+      "buoy_source_phase": "0",
+      "frame": 3,
+      "window_mask_owner_phase": "0",
+      "window_source_local_frame": 3,
+      "window_source_phase": "0"
+    },
+    {
+      "buoy_source_phase": "0",
+      "frame": 4,
+      "window_mask_owner_phase": "0",
+      "window_source_local_frame": 4,
+      "window_source_phase": "0"
+    },
+    {
+      "buoy_source_phase": "1",
+      "frame": 5,
+      "window_mask_owner_phase": "0",
+      "window_source_local_frame": 5,
+      "window_source_phase": "1"
+    },
+    {
+      "buoy_source_phase": "1",
+      "frame": 9,
+      "window_mask_owner_phase": "1",
+      "window_source_local_frame": 9,
+      "window_source_phase": "1"
+    },
+    {
+      "buoy_source_phase": "2",
+      "frame": 10,
+      "window_mask_owner_phase": "1",
+      "window_source_local_frame": 10,
+      "window_source_phase": "2"
+    },
+    {
+      "buoy_source_phase": "5",
+      "frame": 29,
+      "window_mask_owner_phase": "3",
+      "window_source_local_frame": 29,
+      "window_source_phase": "5"
+    },
+    {
+      "buoy_source_phase": "6",
+      "frame": 30,
+      "window_mask_owner_phase": "3",
+      "window_source_local_frame": 30,
+      "window_source_phase": "6"
+    },
+    {
+      "buoy_source_phase": "8",
+      "frame": 44,
+      "window_mask_owner_phase": "5",
+      "window_source_local_frame": 44,
+      "window_source_phase": "8"
+    },
+    {
+      "buoy_source_phase": "9",
+      "frame": 45,
+      "window_mask_owner_phase": "5",
+      "window_source_local_frame": 45,
+      "window_source_phase": "9"
+    },
+    {
+      "buoy_source_phase": "11",
+      "frame": 59,
+      "window_mask_owner_phase": "7",
+      "window_source_local_frame": 59,
+      "window_source_phase": "11"
+    },
+    {
+      "buoy_source_phase": "12",
+      "frame": 60,
+      "window_mask_owner_phase": "7",
+      "window_source_local_frame": 59,
+      "window_source_phase": "11"
+    },
+    {
+      "buoy_source_phase": "17",
+      "frame": 89,
+      "window_mask_owner_phase": "11",
+      "window_source_local_frame": 30,
+      "window_source_phase": "6"
+    },
+    {
+      "buoy_source_phase": "18",
+      "frame": 90,
+      "window_mask_owner_phase": "11",
+      "window_source_local_frame": 29,
+      "window_source_phase": "5"
+    },
+    {
+      "buoy_source_phase": "23",
+      "frame": 119,
+      "window_mask_owner_phase": "14",
+      "window_source_local_frame": 0,
+      "window_source_phase": "0"
+    },
+    {
+      "buoy_source_phase": "24",
+      "frame": 120,
+      "window_mask_owner_phase": "15",
+      "window_source_local_frame": 0,
+      "window_source_phase": "0"
+    },
+    {
+      "buoy_source_phase": "35",
+      "frame": 179,
+      "window_mask_owner_phase": "22",
+      "window_source_local_frame": 59,
+      "window_source_phase": "11"
+    },
+    {
+      "buoy_source_phase": "36",
+      "frame": 180,
+      "window_mask_owner_phase": "22",
+      "window_source_local_frame": 59,
+      "window_source_phase": "11"
+    },
+    {
+      "buoy_source_phase": "47",
+      "frame": 239,
+      "window_mask_owner_phase": "29",
+      "window_source_local_frame": 0,
+      "window_source_phase": "0"
+    }
+  ],
+  "limits": "Held local geometry coexists with continuously changing affine placement, so equal drawing phases do not imply identical full frames. This short silent fixture is not 1080p throughput, all-style completion, perfect tangent/topology preservation or human review.",
+  "mask_rate_hz": {
+    "denominator": 2,
+    "numerator": 15
+  },
+  "native_buoy_size": [
+    240,
+    168
+  ],
+  "native_window_size": [
+    200,
+    112
+  ],
+  "oracle_scope": "Finite authored integer times derived by direct rational arithmetic; phase strings avoid a JSON u128 assumption. This does not predict random offsets, prepared contours or rendered pixels.",
+  "recommended_frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    9,
+    10,
+    29,
+    30,
+    44,
+    45,
+    59,
+    60,
+    89,
+    90,
+    119,
+    120,
+    179,
+    180,
+    239
+  ],
+  "schema_version": 35,
+  "shuffled_seek_order": [
+    30,
+    0,
+    10,
+    30
+  ],
+  "size": [
+    640,
+    360
+  ],
+  "source_loop_frames": 60,
+  "source_rate_hz": {
+    "denominator": 1,
+    "numerator": 12
+  }
+}

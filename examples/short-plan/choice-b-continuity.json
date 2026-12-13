@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "shots": {
+    "door": {
+      "incoming": {"baget.location": "Ece’de"},
+      "outgoing": {"baget.location": "Ece’de"}
+    },
+    "stage": {
+      "incoming": {"baget.location": "Ece’de"},
+      "outgoing": {"baget.location": "Duru’da", "duru.location": "prova minibüsünün kapısı"}
+    }
+  }
+}

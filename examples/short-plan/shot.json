@@ -1,0 +1,62 @@
+{
+  "schema_version": 35,
+  "name": "Short plan timing fixture",
+  "width": 64,
+  "height": 64,
+  "fps": {
+    "numerator": 25,
+    "denominator": 1
+  },
+  "duration_frames": 75,
+  "background": [
+    0.12,
+    0.16,
+    0.2,
+    1
+  ],
+  "layers": [
+    {
+      "id": "marker",
+      "content": {
+        "type": "rect",
+        "width": 12,
+        "height": 12
+      },
+      "color": [
+        1,
+        0.45,
+        0.25,
+        1
+      ],
+      "start_frame": 0,
+      "end_frame": 75,
+      "transform": {
+        "x": 5,
+        "y": 25
+      },
+      "animations": [
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 5,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 74,
+              "value": 46,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fonts": [],
+  "assets": []
+}

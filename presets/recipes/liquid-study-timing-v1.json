@@ -1,0 +1,28 @@
+{
+  "timing_version": 1,
+  "bindings": [
+    {
+      "role_path": [
+        "flow"
+      ],
+      "frames": [
+        {
+          "type": "frame",
+          "frame": 0
+        },
+        {
+          "type": "event",
+          "name": "gather"
+        },
+        {
+          "type": "event",
+          "name": "hold"
+        },
+        {
+          "type": "event",
+          "name": "release"
+        }
+      ]
+    }
+  ]
+}

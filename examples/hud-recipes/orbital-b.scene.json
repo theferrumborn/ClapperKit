@@ -1,0 +1,703 @@
+{
+  "schema_version": 35,
+  "name": "GARDEN STATION",
+  "width": 640,
+  "height": 360,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "duration_frames": 120,
+  "seed": 0,
+  "background": [
+    0.008,
+    0.025,
+    0.045,
+    1.0
+  ],
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "layers": [
+    {
+      "id": "r.orbital-b.eyebrow",
+      "content": {
+        "type": "text",
+        "text": "NODE / ORBITAL-B",
+        "font": "sans",
+        "size": 14.719999999999999,
+        "max_width": 537.6
+      },
+      "color": [
+        0.06,
+        0.9,
+        0.95,
+        1.0
+      ],
+      "transform": {
+        "x": 44.800000000000004,
+        "y": 19.8,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.orbital-b.title",
+      "content": {
+        "type": "text",
+        "text": "GARDEN STATION",
+        "font": "sans",
+        "size": 26.880000000000003,
+        "max_width": 550.4
+      },
+      "color": [
+        0.82,
+        0.95,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 44.800000000000004,
+        "y": 37.8,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.orbital-b.globe",
+      "content": {
+        "type": "vector",
+        "shape": {
+          "source": {
+            "type": "inline",
+            "path": {
+              "commands": [
+                {
+                  "type": "move",
+                  "to": [
+                    100.0,
+                    0.0
+                  ]
+                },
+                {
+                  "type": "cubic",
+                  "control1": [
+                    155.228,
+                    0.0
+                  ],
+                  "control2": [
+                    200.0,
+                    44.772
+                  ],
+                  "to": [
+                    200.0,
+                    100.0
+                  ]
+                },
+                {
+                  "type": "cubic",
+                  "control1": [
+                    200.0,
+                    155.228
+                  ],
+                  "control2": [
+                    155.228,
+                    200.0
+                  ],
+                  "to": [
+                    100.0,
+                    200.0
+                  ]
+                },
+                {
+                  "type": "cubic",
+                  "control1": [
+                    44.772,
+                    200.0
+                  ],
+                  "control2": [
+                    0.0,
+                    155.228
+                  ],
+                  "to": [
+                    0.0,
+                    100.0
+                  ]
+                },
+                {
+                  "type": "cubic",
+                  "control1": [
+                    0.0,
+                    44.772
+                  ],
+                  "control2": [
+                    44.772,
+                    0.0
+                  ],
+                  "to": [
+                    100.0,
+                    0.0
+                  ]
+                },
+                {
+                  "type": "move",
+                  "to": [
+                    100.0,
+                    0.0
+                  ]
+                },
+                {
+                  "type": "cubic",
+                  "control1": [
+                    46.0,
+                    0.0
+                  ],
+                  "control2": [
+                    46.0,
+                    200.0
+                  ],
+                  "to": [
+                    100.0,
+                    200.0
+                  ]
+                },
+                {
+                  "type": "cubic",
+                  "control1": [
+                    154.0,
+                    200.0
+                  ],
+                  "control2": [
+                    154.0,
+                    0.0
+                  ],
+                  "to": [
+                    100.0,
+                    0.0
+                  ]
+                },
+                {
+                  "type": "move",
+                  "to": [
+                    13.4,
+                    50.0
+                  ]
+                },
+                {
+                  "type": "cubic",
+                  "control1": [
+                    50.0,
+                    75.0
+                  ],
+                  "control2": [
+                    150.0,
+                    75.0
+                  ],
+                  "to": [
+                    186.6,
+                    50.0
+                  ]
+                },
+                {
+                  "type": "move",
+                  "to": [
+                    0.0,
+                    100.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    200.0,
+                    100.0
+                  ]
+                },
+                {
+                  "type": "move",
+                  "to": [
+                    13.4,
+                    150.0
+                  ]
+                },
+                {
+                  "type": "cubic",
+                  "control1": [
+                    50.0,
+                    125.0
+                  ],
+                  "control2": [
+                    150.0,
+                    125.0
+                  ],
+                  "to": [
+                    186.6,
+                    150.0
+                  ]
+                },
+                {
+                  "type": "move",
+                  "to": [
+                    100.0,
+                    0.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    100.0,
+                    200.0
+                  ]
+                }
+              ],
+              "fill_rule": "non_zero"
+            }
+          },
+          "fill": false,
+          "stroke": {
+            "width": 1.7,
+            "line_cap": "round",
+            "line_join": "round",
+            "miter_limit": 4.0,
+            "dash_array": [],
+            "dash_offset": 0.0
+          }
+        }
+      },
+      "color": [
+        0.06,
+        0.9,
+        0.95,
+        1.0
+      ],
+      "transform": {
+        "x": 48.0,
+        "y": 90.0,
+        "scale_x": 0.8099999999999999,
+        "scale_y": 0.8099999999999999,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null,
+      "effects": [
+        {
+          "type": "glow",
+          "sigma": 5.0,
+          "color": [
+            0.05,
+            0.85,
+            1.0,
+            0.8
+          ],
+          "intensity": 0.55
+        }
+      ]
+    },
+    {
+      "id": "r.orbital-b.scan",
+      "content": {
+        "type": "rect",
+        "width": 160.0,
+        "height": 1.44,
+        "radius": 0.0
+      },
+      "color": [
+        0.05,
+        0.8,
+        1.0,
+        0.5
+      ],
+      "transform": {
+        "x": 48.0,
+        "y": 90.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "y",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 90.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 119,
+              "value": 251.99999999999997,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.orbital-b.channels.channel-1.label",
+      "content": {
+        "type": "text",
+        "text": "OXYGEN",
+        "font": "sans",
+        "size": 14.719999999999999,
+        "max_width": 108.80000000000001
+      },
+      "color": [
+        0.82,
+        0.95,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 358.40000000000003,
+        "y": 115.2,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.orbital-b.channels.channel-1.number",
+      "content": {
+        "type": "text",
+        "text": "72%",
+        "font": "sans",
+        "size": 14.719999999999999,
+        "max_width": 96.0
+      },
+      "color": [
+        0.06,
+        0.9,
+        0.95,
+        1.0
+      ],
+      "transform": {
+        "x": 499.20000000000005,
+        "y": 115.2,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.orbital-b.channels.channel-1.track",
+      "content": {
+        "type": "rect",
+        "width": 198.4,
+        "height": 4.32,
+        "radius": 0.0
+      },
+      "color": [
+        0.04,
+        0.16,
+        0.2,
+        1.0
+      ],
+      "transform": {
+        "x": 377.59999999999997,
+        "y": 147.6,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.orbital-b.channels.channel-1.reading",
+      "content": {
+        "type": "rect",
+        "width": 198.4,
+        "height": 4.32,
+        "radius": 0.0
+      },
+      "color": [
+        0.06,
+        0.9,
+        0.95,
+        1.0
+      ],
+      "transform": {
+        "x": 377.59999999999997,
+        "y": 147.6,
+        "scale_x": 0.72,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.orbital-b.channels.channel-2.label",
+      "content": {
+        "type": "text",
+        "text": "WATER",
+        "font": "sans",
+        "size": 14.719999999999999,
+        "max_width": 108.80000000000001
+      },
+      "color": [
+        0.82,
+        0.95,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 358.40000000000003,
+        "y": 172.79999999999998,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.orbital-b.channels.channel-2.number",
+      "content": {
+        "type": "text",
+        "text": "48%",
+        "font": "sans",
+        "size": 14.719999999999999,
+        "max_width": 96.0
+      },
+      "color": [
+        0.06,
+        0.9,
+        0.95,
+        1.0
+      ],
+      "transform": {
+        "x": 499.20000000000005,
+        "y": 172.79999999999998,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.orbital-b.channels.channel-2.track",
+      "content": {
+        "type": "rect",
+        "width": 198.4,
+        "height": 4.32,
+        "radius": 0.0
+      },
+      "color": [
+        0.04,
+        0.16,
+        0.2,
+        1.0
+      ],
+      "transform": {
+        "x": 377.59999999999997,
+        "y": 205.2,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.orbital-b.channels.channel-2.reading",
+      "content": {
+        "type": "rect",
+        "width": 198.4,
+        "height": 4.32,
+        "radius": 0.0
+      },
+      "color": [
+        0.06,
+        0.9,
+        0.95,
+        1.0
+      ],
+      "transform": {
+        "x": 377.59999999999997,
+        "y": 205.2,
+        "scale_x": 0.48,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.orbital-b.channels.channel-3.label",
+      "content": {
+        "type": "text",
+        "text": "THERMAL",
+        "font": "sans",
+        "size": 14.719999999999999,
+        "max_width": 108.80000000000001
+      },
+      "color": [
+        0.82,
+        0.95,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 358.40000000000003,
+        "y": 230.4,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.orbital-b.channels.channel-3.number",
+      "content": {
+        "type": "text",
+        "text": "91%",
+        "font": "sans",
+        "size": 14.719999999999999,
+        "max_width": 96.0
+      },
+      "color": [
+        0.06,
+        0.9,
+        0.95,
+        1.0
+      ],
+      "transform": {
+        "x": 499.20000000000005,
+        "y": 230.4,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.orbital-b.channels.channel-3.track",
+      "content": {
+        "type": "rect",
+        "width": 198.4,
+        "height": 4.32,
+        "radius": 0.0
+      },
+      "color": [
+        0.04,
+        0.16,
+        0.2,
+        1.0
+      ],
+      "transform": {
+        "x": 377.59999999999997,
+        "y": 262.8,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.orbital-b.channels.channel-3.reading",
+      "content": {
+        "type": "rect",
+        "width": 198.4,
+        "height": 4.32,
+        "radius": 0.0
+      },
+      "color": [
+        0.06,
+        0.9,
+        0.95,
+        1.0
+      ],
+      "transform": {
+        "x": 377.59999999999997,
+        "y": 262.8,
+        "scale_x": 0.91,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.orbital-b.footer",
+      "content": {
+        "type": "text",
+        "text": "FICTIONAL TELEMETRY / OFFLINE RUST",
+        "font": "sans",
+        "size": 13.440000000000001,
+        "max_width": 544.0
+      },
+      "color": [
+        0.4,
+        0.65,
+        0.7,
+        1.0
+      ],
+      "transform": {
+        "x": 44.800000000000004,
+        "y": 316.8,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    }
+  ]
+}

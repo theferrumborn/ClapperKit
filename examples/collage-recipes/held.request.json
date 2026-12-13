@@ -1,0 +1,8 @@
+{
+  "authoring_version":1,"recipe":{"id":"held-cutouts","revision":1},"instance_id":"held","name":"Held cutout angles",
+  "canvas":{"width":640,"height":360,"fps":{"numerator":30,"denominator":1}},
+  "timeline":{"duration_frames":60,"events":{"start":0,"left_1":10,"left_2":35,"right_1":18,"right_2":45}},
+  "content":{"text":{},"items":{}},"theme":{"background":[0.91,0.88,0.79,1],"image":[1,1,1,1]},
+  "parameters":{},"seed":42,"fonts":[],
+  "assets":[{"id":"cut-a","path":"assets/cutout-a.png","kind":"png"},{"id":"cut-b","path":"assets/cutout-b.png","kind":"png"}]
+}

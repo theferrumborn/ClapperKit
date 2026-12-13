@@ -1,0 +1,24 @@
+{
+  "source_sha256": "f866909569a0c2cd7d61ad42ffed3e4eda4dd7d0bce1b291b68fbb2d42ab85cd",
+  "texture_sha256": "5a38fc08ca66958e9813797e98cdd515166650a90bf94880ca6566c41b4fcd05",
+  "texture_dimensions": [
+    512,
+    512
+  ],
+  "uv_count": 1080,
+  "native_scene_preserved_except_viewport_dimensions": true,
+  "canvas": [
+    1920,
+    1080
+  ],
+  "native_viewport": [
+    1920,
+    1080
+  ],
+  "duration_frames": 300,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "rendered": false
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": 35,
+  "name": "Ordered layer clocks",
+  "width": 32,
+  "height": 16,
+  "fps": {"numerator": 30, "denominator": 1},
+  "duration_frames": 20,
+  "background": [0, 0, 0, 0],
+  "fonts": [],
+  "layers": [
+    {
+      "id": "red",
+      "content": {"type": "rect", "width": 4, "height": 4},
+      "transform": {"y": 0},
+      "color": [1, 0, 0, 1],
+      "animations": [{"property": "x", "keyframes": [
+        {"frame": 0, "value": 0}, {"frame": 4, "value": 8}
+      ]}]
+    },
+    {
+      "id": "green",
+      "content": {"type": "rect", "width": 4, "height": 4},
+      "transform": {"y": 8},
+      "color": [0, 1, 0, 1],
+      "animations": [{"property": "x", "keyframes": [
+        {"frame": 0, "value": 0}, {"frame": 4, "value": 8}
+      ]}]
+    }
+  ]
+}

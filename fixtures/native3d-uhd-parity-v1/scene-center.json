@@ -1,0 +1,276 @@
+{
+  "schema_version": 15,
+  "name": "Native 3D orbit UHD resolution study",
+  "width": 3840,
+  "height": 2160,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "duration_frames": 300,
+  "background": [
+    0.025,
+    0.035,
+    0.08,
+    1.0
+  ],
+  "fonts": [],
+  "layers": [
+    {
+      "id": "native-geometry",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "content": {
+        "type": "scene3d",
+        "scene": {
+          "width": 3840,
+          "height": 2160,
+          "clear_rgba": [
+            0.025,
+            0.035,
+            0.08,
+            1
+          ],
+          "samples": "center",
+          "meshes": [
+            {
+              "id": "orb",
+              "source": {
+                "type": "uv_sphere",
+                "radius": 0.62,
+                "longitudes": 24,
+                "latitudes": 12
+              }
+            },
+            {
+              "id": "block",
+              "source": {
+                "type": "box",
+                "size": [
+                  1.1,
+                  1.1,
+                  1.1
+                ]
+              }
+            }
+          ],
+          "materials": [
+            {
+              "id": "coral",
+              "base_rgba": [
+                0.95,
+                0.25,
+                0.16,
+                1
+              ],
+              "alpha": {
+                "type": "opaque"
+              },
+              "diffuse": 0.9,
+              "specular_rgb": [
+                0.3,
+                0.3,
+                0.3
+              ],
+              "shininess": 32,
+              "cull": "back"
+            },
+            {
+              "id": "cyan",
+              "base_rgba": [
+                0.08,
+                0.7,
+                0.85,
+                1
+              ],
+              "alpha": {
+                "type": "opaque"
+              },
+              "diffuse": 0.9,
+              "specular_rgb": [
+                0.3,
+                0.3,
+                0.3
+              ],
+              "shininess": 24,
+              "cull": "back"
+            }
+          ],
+          "objects": [
+            {
+              "id": "orb",
+              "mesh": "orb",
+              "material": "coral",
+              "transform": {
+                "translation": [
+                  -1.0,
+                  0.0,
+                  -4.0
+                ],
+                "rotation_xyzw": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "animations": {
+                "translation": [
+                  {
+                    "axis": "y",
+                    "keyframes": [
+                      {
+                        "frame": 0,
+                        "value": -0.25
+                      },
+                      {
+                        "frame": 150,
+                        "value": 0.35
+                      },
+                      {
+                        "frame": 299,
+                        "value": -0.25
+                      }
+                    ]
+                  }
+                ],
+                "scale": [],
+                "rotation": []
+              },
+              "casts_shadow": false,
+              "receives_shadow": false
+            },
+            {
+              "id": "block",
+              "mesh": "block",
+              "material": "cyan",
+              "transform": {
+                "translation": [
+                  1.0,
+                  0.0,
+                  -4.0
+                ],
+                "rotation_xyzw": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "animations": {
+                "translation": [],
+                "scale": [],
+                "rotation": [
+                  {
+                    "frame": 0,
+                    "value_xyzw": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 150,
+                    "value_xyzw": [
+                      0,
+                      0.7071067811865476,
+                      0,
+                      0.7071067811865476
+                    ],
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 299,
+                    "value_xyzw": [
+                      0,
+                      1,
+                      0,
+                      0
+                    ],
+                    "easing": {
+                      "type": "linear"
+                    }
+                  }
+                ]
+              },
+              "casts_shadow": false,
+              "receives_shadow": false
+            }
+          ],
+          "camera": {
+            "pose": {
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "rotation_xyzw": [
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            "animations": {
+              "translation": [],
+              "rotation": []
+            },
+            "projection": {
+              "type": "perspective",
+              "vertical_fov_degrees": 45
+            },
+            "near": 0.1,
+            "far": 20
+          },
+          "ambient_rgb": [
+            0.2,
+            0.2,
+            0.2
+          ],
+          "lights": [
+            {
+              "id": "key",
+              "rotation_xyzw": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "rotation_keys": [],
+              "linear_rgb": [
+                1,
+                1,
+                1
+              ],
+              "intensity": 0.8,
+              "intensity_keys": [],
+              "shadow": {
+                "type": "none"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+asset: icon_1024.png
+title: RustVideo original application icon
+author: RustVideo project
+source: original work
+license: MIT OR Apache-2.0
+license-file: ../../../LICENSE-MIT, ../../../LICENSE-APACHE
+added: 2026-11-16 by RustVideo project
+notes: Original SVG artwork and derivatives rendered locally using the RVE Rust graphics engine; ICNS and ICO package those engine-rendered images.

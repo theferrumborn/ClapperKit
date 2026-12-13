@@ -1,0 +1,81 @@
+{
+  "authoring_version": 1,
+  "recipe": {
+    "id": "neon-horizon",
+    "revision": 2
+  },
+  "instance_id": "violet",
+  "name": "violet synthwave",
+  "canvas": {
+    "width": 640,
+    "height": 360,
+    "fps": {
+      "numerator": 30,
+      "denominator": 1
+    }
+  },
+  "timeline": {
+    "duration_frames": 300,
+    "events": {
+      "sun_settle": 75,
+      "grid_in": 40,
+      "title_in": 65
+    }
+  },
+  "content": {
+    "text": {
+      "eyebrow": "NIGHT DRIVE   /   01",
+      "title": "NEON / HORIZON",
+      "footer": "ORIGINAL MOTION STUDY  /  1985"
+    },
+    "items": {}
+  },
+  "theme": {
+    "background": [
+      0.018,
+      0.006,
+      0.055,
+      1
+    ],
+    "sun": [
+      1,
+      0.32,
+      0.42,
+      1
+    ],
+    "grid": [
+      0.87,
+      0.12,
+      0.62,
+      1
+    ],
+    "mountain": [
+      0.06,
+      0.015,
+      0.12,
+      1
+    ],
+    "primary": [
+      0.98,
+      0.93,
+      1,
+      1
+    ],
+    "muted": [
+      0.75,
+      0.55,
+      0.8,
+      1
+    ]
+  },
+  "parameters": {},
+  "seed": 1985,
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "assets": []
+}

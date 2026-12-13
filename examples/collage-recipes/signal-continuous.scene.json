@@ -1,0 +1,672 @@
+{
+  "schema_version": 35,
+  "name": "PAPER / SIGNAL / CONTINUOUS PIVOTS",
+  "width": 640,
+  "height": 360,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "duration_frames": 300,
+  "seed": 42,
+  "background": [
+    0.1,
+    0.14,
+    0.22,
+    1.0
+  ],
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "assets": [
+    {
+      "id": "cut-a",
+      "path": "assets/cutout-c.png",
+      "kind": "png"
+    },
+    {
+      "id": "cut-b",
+      "path": "assets/cutout-a.png",
+      "kind": "png"
+    }
+  ],
+  "layers": [
+    {
+      "id": "r.signal.title",
+      "content": {
+        "type": "text",
+        "text": "PAPER / SIGNAL",
+        "font": "sans",
+        "size": 34.0,
+        "max_width": 580.0
+      },
+      "color": [
+        0.95,
+        0.9,
+        0.7,
+        1.0
+      ],
+      "transform": {
+        "x": 32.0,
+        "y": 20.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.signal.subtitle",
+      "content": {
+        "type": "text",
+        "text": "FRAGMENTS FROM AN IMAGINARY TRANSMISSION",
+        "font": "sans",
+        "size": 11.0,
+        "max_width": 580.0
+      },
+      "color": [
+        0.95,
+        0.9,
+        0.7,
+        1.0
+      ],
+      "transform": {
+        "x": 34.0,
+        "y": 68.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.signal.paper",
+      "content": {
+        "type": "rect",
+        "width": 540.0,
+        "height": 195.0,
+        "radius": 3.0
+      },
+      "color": [
+        0.84,
+        0.81,
+        0.69,
+        1.0
+      ],
+      "transform": {
+        "x": 50.0,
+        "y": 105.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.signal.a",
+      "content": {
+        "type": "composition",
+        "composition": "c.r.signal.a"
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": -30,
+        "y": -150,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null,
+      "rig_attachment": {
+        "bone": "cutout-pivot-0",
+        "mask_space": "owner"
+      }
+    },
+    {
+      "id": "r.signal.b",
+      "content": {
+        "type": "composition",
+        "composition": "c.r.signal.b"
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": -150,
+        "y": -45,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null,
+      "rig_attachment": {
+        "bone": "cutout-pivot-1",
+        "mask_space": "owner"
+      }
+    },
+    {
+      "id": "r.signal.footer",
+      "content": {
+        "type": "text",
+        "text": "PAPER PIVOT / ORIGINAL CUTOUT STUDY",
+        "font": "sans",
+        "size": 11.0,
+        "max_width": 580.0
+      },
+      "color": [
+        0.95,
+        0.9,
+        0.7,
+        1.0
+      ],
+      "transform": {
+        "x": 34.0,
+        "y": 324.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    }
+  ],
+  "compositions": [
+    {
+      "id": "c.r.signal.a",
+      "width": 640,
+      "height": 360,
+      "duration_frames": 300,
+      "seed": 15582513397715823236,
+      "background": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layers": [
+        {
+          "id": "r.signal.a.cut",
+          "content": {
+            "type": "image",
+            "asset": "cut-a",
+            "width": 190.0,
+            "height": 190.0
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        }
+      ]
+    },
+    {
+      "id": "c.r.signal.b",
+      "width": 640,
+      "height": 360,
+      "duration_frames": 300,
+      "seed": 15675799692379669359,
+      "background": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layers": [
+        {
+          "id": "r.signal.b.cut",
+          "content": {
+            "type": "image",
+            "asset": "cut-b",
+            "width": 190.0,
+            "height": 190.0
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        }
+      ]
+    }
+  ],
+  "rig": {
+    "bones": [
+      {
+        "id": "cutout-pivot-0",
+        "rest": {
+          "x": 115.0,
+          "y": 258.0
+        }
+      },
+      {
+        "id": "cutout-pivot-1",
+        "rest": {
+          "x": 508.0,
+          "y": 153.0
+        }
+      }
+    ],
+    "poses": [
+      {
+        "id": "continuous-0",
+        "bones": [
+          {
+            "bone": "cutout-pivot-0",
+            "delta": {
+              "rotation_degrees": 0.0
+            }
+          },
+          {
+            "bone": "cutout-pivot-1",
+            "delta": {
+              "rotation_degrees": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "id": "continuous-18",
+        "bones": [
+          {
+            "bone": "cutout-pivot-0",
+            "delta": {
+              "rotation_degrees": 6.0
+            }
+          },
+          {
+            "bone": "cutout-pivot-1",
+            "delta": {
+              "rotation_degrees": -9.0
+            }
+          }
+        ]
+      },
+      {
+        "id": "continuous-24",
+        "bones": [
+          {
+            "bone": "cutout-pivot-0",
+            "delta": {
+              "rotation_degrees": 8.0
+            }
+          },
+          {
+            "bone": "cutout-pivot-1",
+            "delta": {
+              "rotation_degrees": -6.5
+            }
+          }
+        ]
+      },
+      {
+        "id": "continuous-54",
+        "bones": [
+          {
+            "bone": "cutout-pivot-0",
+            "delta": {
+              "rotation_degrees": -3.666666666666667
+            }
+          },
+          {
+            "bone": "cutout-pivot-1",
+            "delta": {
+              "rotation_degrees": 6.0
+            }
+          }
+        ]
+      },
+      {
+        "id": "continuous-60",
+        "bones": [
+          {
+            "bone": "cutout-pivot-0",
+            "delta": {
+              "rotation_degrees": -6.0
+            }
+          },
+          {
+            "bone": "cutout-pivot-1",
+            "delta": {
+              "rotation_degrees": 5.0
+            }
+          }
+        ]
+      },
+      {
+        "id": "continuous-90",
+        "bones": [
+          {
+            "bone": "cutout-pivot-0",
+            "delta": {
+              "rotation_degrees": -0.9999999999999998
+            }
+          },
+          {
+            "bone": "cutout-pivot-1",
+            "delta": {
+              "rotation_degrees": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "id": "continuous-96",
+        "bones": [
+          {
+            "bone": "cutout-pivot-0",
+            "delta": {
+              "rotation_degrees": 0.0
+            }
+          },
+          {
+            "bone": "cutout-pivot-1",
+            "delta": {
+              "rotation_degrees": -0.625
+            }
+          }
+        ]
+      },
+      {
+        "id": "continuous-138",
+        "bones": [
+          {
+            "bone": "cutout-pivot-0",
+            "delta": {
+              "rotation_degrees": 5.25
+            }
+          },
+          {
+            "bone": "cutout-pivot-1",
+            "delta": {
+              "rotation_degrees": -5.0
+            }
+          }
+        ]
+      },
+      {
+        "id": "continuous-144",
+        "bones": [
+          {
+            "bone": "cutout-pivot-0",
+            "delta": {
+              "rotation_degrees": 6.0
+            }
+          },
+          {
+            "bone": "cutout-pivot-1",
+            "delta": {
+              "rotation_degrees": -3.375
+            }
+          }
+        ]
+      },
+      {
+        "id": "continuous-186",
+        "bones": [
+          {
+            "bone": "cutout-pivot-0",
+            "delta": {
+              "rotation_degrees": -6.25
+            }
+          },
+          {
+            "bone": "cutout-pivot-1",
+            "delta": {
+              "rotation_degrees": 8.0
+            }
+          }
+        ]
+      },
+      {
+        "id": "continuous-192",
+        "bones": [
+          {
+            "bone": "cutout-pivot-0",
+            "delta": {
+              "rotation_degrees": -8.0
+            }
+          },
+          {
+            "bone": "cutout-pivot-1",
+            "delta": {
+              "rotation_degrees": 6.5
+            }
+          }
+        ]
+      },
+      {
+        "id": "continuous-234",
+        "bones": [
+          {
+            "bone": "cutout-pivot-0",
+            "delta": {
+              "rotation_degrees": 1.625
+            }
+          },
+          {
+            "bone": "cutout-pivot-1",
+            "delta": {
+              "rotation_degrees": -4.0
+            }
+          }
+        ]
+      },
+      {
+        "id": "continuous-240",
+        "bones": [
+          {
+            "bone": "cutout-pivot-0",
+            "delta": {
+              "rotation_degrees": 3.0
+            }
+          },
+          {
+            "bone": "cutout-pivot-1",
+            "delta": {
+              "rotation_degrees": -3.428571428571429
+            }
+          }
+        ]
+      },
+      {
+        "id": "continuous-276",
+        "bones": [
+          {
+            "bone": "cutout-pivot-0",
+            "delta": {
+              "rotation_degrees": 0.29999999999999993
+            }
+          },
+          {
+            "bone": "cutout-pivot-1",
+            "delta": {
+              "rotation_degrees": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "id": "continuous-280",
+        "bones": [
+          {
+            "bone": "cutout-pivot-0",
+            "delta": {
+              "rotation_degrees": 0.0
+            }
+          },
+          {
+            "bone": "cutout-pivot-1",
+            "delta": {
+              "rotation_degrees": 0.0
+            }
+          }
+        ]
+      }
+    ],
+    "expressions": [],
+    "playback": {
+      "poses": [
+        {
+          "frame": 0,
+          "value": "continuous-0",
+          "easing": {
+            "type": "linear"
+          }
+        },
+        {
+          "frame": 18,
+          "value": "continuous-18",
+          "easing": {
+            "type": "linear"
+          }
+        },
+        {
+          "frame": 24,
+          "value": "continuous-24",
+          "easing": {
+            "type": "linear"
+          }
+        },
+        {
+          "frame": 54,
+          "value": "continuous-54",
+          "easing": {
+            "type": "linear"
+          }
+        },
+        {
+          "frame": 60,
+          "value": "continuous-60",
+          "easing": {
+            "type": "linear"
+          }
+        },
+        {
+          "frame": 90,
+          "value": "continuous-90",
+          "easing": {
+            "type": "linear"
+          }
+        },
+        {
+          "frame": 96,
+          "value": "continuous-96",
+          "easing": {
+            "type": "linear"
+          }
+        },
+        {
+          "frame": 138,
+          "value": "continuous-138",
+          "easing": {
+            "type": "linear"
+          }
+        },
+        {
+          "frame": 144,
+          "value": "continuous-144",
+          "easing": {
+            "type": "linear"
+          }
+        },
+        {
+          "frame": 186,
+          "value": "continuous-186",
+          "easing": {
+            "type": "linear"
+          }
+        },
+        {
+          "frame": 192,
+          "value": "continuous-192",
+          "easing": {
+            "type": "linear"
+          }
+        },
+        {
+          "frame": 234,
+          "value": "continuous-234",
+          "easing": {
+            "type": "linear"
+          }
+        },
+        {
+          "frame": 240,
+          "value": "continuous-240",
+          "easing": {
+            "type": "linear"
+          }
+        },
+        {
+          "frame": 276,
+          "value": "continuous-276",
+          "easing": {
+            "type": "linear"
+          }
+        },
+        {
+          "frame": 280,
+          "value": "continuous-280",
+          "easing": {
+            "type": "linear"
+          }
+        }
+      ],
+      "expressions": []
+    }
+  }
+}

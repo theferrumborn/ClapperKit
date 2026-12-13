@@ -1,0 +1,15 @@
+{
+  "source_sha256": "44b8e23ef17845a4724aa78436c97119f97774f044bb806895f2624b44b31e2f",
+  "scene_sha256": "f893ec92cc5a797b390fc20f299ea83cde3bbade1e1df9e40f023d6c051f41ec",
+  "intentional_changes": [
+    "name",
+    "bloom vertex positions",
+    "bloom vertex normals"
+  ],
+  "camera_objects_lighting_animation_uvs_triangles_colors_skin_preserved": true,
+  "vertex_count": 1080,
+  "triangle_count": 1792,
+  "minimum_double_triangle_area": 8.997618028838099e-05,
+  "rendered": false,
+  "human_approved": false
+}

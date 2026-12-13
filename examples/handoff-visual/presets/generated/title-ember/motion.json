@@ -1,0 +1,77 @@
+{
+  "background": "#0b0b0f",
+  "font": {
+    "family": "Noto Sans",
+    "path": "assets/NotoSans-Regular.ttf"
+  },
+  "format_version": 1,
+  "fps": {
+    "denominator": 1,
+    "numerator": 30
+  },
+  "height": 360,
+  "name": "title template",
+  "scenes": [
+    {
+      "duration_frames": 90,
+      "elements": [
+        {
+          "color": "text",
+          "enter": {
+            "duration_frames": 18,
+            "kind": "slide_up"
+          },
+          "id": "title-main",
+          "kind": "text",
+          "max_width": 550.0,
+          "size": 68.0,
+          "text": "PURE RUST",
+          "x": 48.0,
+          "y": 96.0
+        },
+        {
+          "color": "muted",
+          "enter": {
+            "delay_frames": 6,
+            "duration_frames": 15,
+            "kind": "fade"
+          },
+          "id": "title-sub",
+          "kind": "text",
+          "max_width": 550.0,
+          "size": 18.0,
+          "text": "AGENT-NATIVE MOTION",
+          "x": 50.0,
+          "y": 180.0
+        },
+        {
+          "animate": [
+            {
+              "easing": "ease_in_out",
+              "end_frame": 62,
+              "from": 50.0,
+              "property": "x",
+              "start_frame": 12,
+              "to": 330.0
+            }
+          ],
+          "color": "accent",
+          "height": 5.0,
+          "id": "title-rule",
+          "kind": "rect",
+          "radius": 2.5,
+          "width": 160.0,
+          "x": 50.0,
+          "y": 222.0
+        }
+      ],
+      "id": "title"
+    }
+  ],
+  "theme": {
+    "accent": "#ffb76b",
+    "muted": "#8a8f98",
+    "text": "#f5f5f0"
+  },
+  "width": 640
+}

@@ -1,0 +1,3288 @@
+{
+  "schema_version": 35,
+  "name": "Slow light / original moonhouse nursery instruments",
+  "width": 720,
+  "height": 960,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "duration_frames": 300,
+  "seed": 131031,
+  "background": [
+    0.1,
+    0.14,
+    0.22,
+    1.0
+  ],
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "layers": [
+    {
+      "id": "top-rule",
+      "content": {
+        "type": "rect",
+        "width": 592.0,
+        "height": 2.0,
+        "radius": 0.0
+      },
+      "color": [
+        0.88,
+        0.91,
+        0.86,
+        1.0
+      ],
+      "transform": {
+        "x": 64.0,
+        "y": 49.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "edition",
+      "content": {
+        "type": "text",
+        "text": "THE LITTLE NURSERY / 013",
+        "font": "sans",
+        "size": 17.0,
+        "max_width": 592.0
+      },
+      "color": [
+        0.58,
+        0.67,
+        0.72,
+        1.0
+      ],
+      "transform": {
+        "x": 64.0,
+        "y": 68.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "title",
+      "content": {
+        "type": "text",
+        "text": "Slow light.",
+        "font": "sans",
+        "size": 48.0,
+        "max_width": 592.0
+      },
+      "color": [
+        0.88,
+        0.91,
+        0.86,
+        1.0
+      ],
+      "transform": {
+        "x": 64.0,
+        "y": 112.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "subtitle",
+      "content": {
+        "type": "text",
+        "text": "Three quiet instruments for a growing evening.",
+        "font": "sans",
+        "size": 22.0,
+        "max_width": 592.0
+      },
+      "color": [
+        0.58,
+        0.67,
+        0.72,
+        1.0
+      ],
+      "transform": {
+        "x": 64.0,
+        "y": 224.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "nursery-paper",
+      "content": {
+        "type": "rect",
+        "width": 576.0,
+        "height": 576.0,
+        "radius": 24.0
+      },
+      "color": [
+        0.15,
+        0.2,
+        0.28,
+        1.0
+      ],
+      "transform": {
+        "x": 72.0,
+        "y": 270.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "nursery-instance",
+      "content": {
+        "type": "composition",
+        "composition": "nursery"
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 72.0,
+        "y": 270.0,
+        "scale_x": 1.2,
+        "scale_y": 1.2,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "footer",
+      "content": {
+        "type": "text",
+        "text": "TEN SECONDS / THREE GESTURES / ROOM TO GROW",
+        "font": "sans",
+        "size": 14.0,
+        "max_width": 592.0
+      },
+      "color": [
+        0.58,
+        0.67,
+        0.72,
+        1.0
+      ],
+      "transform": {
+        "x": 64.0,
+        "y": 912.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "chapter-0",
+      "content": {
+        "type": "text",
+        "text": "01 / KEEP A LITTLE LIGHT",
+        "font": "sans",
+        "size": 26.0,
+        "max_width": 592.0
+      },
+      "color": [
+        0.88,
+        0.91,
+        0.86,
+        1.0
+      ],
+      "transform": {
+        "x": 64.0,
+        "y": 842.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": 200
+    },
+    {
+      "id": "chapter-1",
+      "content": {
+        "type": "text",
+        "text": "02 / LEAN INTO EVENING",
+        "font": "sans",
+        "size": 26.0,
+        "max_width": 592.0
+      },
+      "color": [
+        0.88,
+        0.91,
+        0.86,
+        1.0
+      ],
+      "transform": {
+        "x": 64.0,
+        "y": 842.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 200,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 212,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 200,
+      "end_frame": 300
+    }
+  ],
+  "compositions": [
+    {
+      "id": "nursery",
+      "width": 480,
+      "height": 480,
+      "duration_frames": 300,
+      "seed": 131031,
+      "background": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layers": [
+        {
+          "id": "bed",
+          "content": {
+            "type": "rect",
+            "width": 424.0,
+            "height": 2.0,
+            "radius": 1.0
+          },
+          "color": [
+            0.58,
+            0.67,
+            0.72,
+            1.0
+          ],
+          "transform": {
+            "x": 28.0,
+            "y": 392.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "pot-0",
+          "content": {
+            "type": "rect",
+            "width": 80.0,
+            "height": 64.0,
+            "radius": 12.0
+          },
+          "color": [
+            0.88,
+            0.65,
+            0.35,
+            1.0
+          ],
+          "transform": {
+            "x": 40.0,
+            "y": 326.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "rim-0",
+          "content": {
+            "type": "rect",
+            "width": 92.0,
+            "height": 11.0,
+            "radius": 5.0
+          },
+          "color": [
+            0.88,
+            0.91,
+            0.86,
+            1.0
+          ],
+          "transform": {
+            "x": 34.0,
+            "y": 323.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "tick-0-0",
+          "content": {
+            "type": "rect",
+            "width": 14.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.1,
+            0.14,
+            0.22,
+            1.0
+          ],
+          "transform": {
+            "x": 55.0,
+            "y": 344.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "tick-0-1",
+          "content": {
+            "type": "rect",
+            "width": 8.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.1,
+            0.14,
+            0.22,
+            1.0
+          ],
+          "transform": {
+            "x": 55.0,
+            "y": 353.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "tick-0-2",
+          "content": {
+            "type": "rect",
+            "width": 8.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.1,
+            0.14,
+            0.22,
+            1.0
+          ],
+          "transform": {
+            "x": 55.0,
+            "y": 362.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "tick-0-3",
+          "content": {
+            "type": "rect",
+            "width": 8.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.1,
+            0.14,
+            0.22,
+            1.0
+          ],
+          "transform": {
+            "x": 55.0,
+            "y": 371.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "plant-0-stroke-0",
+          "content": {
+            "type": "brush_stroke",
+            "stroke": {
+              "source": {
+                "type": "inline",
+                "path": {
+                  "commands": [
+                    {
+                      "type": "move",
+                      "to": [
+                        0.0,
+                        0.0
+                      ]
+                    },
+                    {
+                      "type": "cubic",
+                      "control1": [
+                        -8.0,
+                        -37.5
+                      ],
+                      "control2": [
+                        -7.0,
+                        -67.5
+                      ],
+                      "to": [
+                        -7.0,
+                        -87.0
+                      ]
+                    },
+                    {
+                      "type": "cubic",
+                      "control1": [
+                        -2.0,
+                        -112.5
+                      ],
+                      "control2": [
+                        -11.0,
+                        -135.0
+                      ],
+                      "to": [
+                        -7.0,
+                        -150.0
+                      ]
+                    }
+                  ],
+                  "fill_rule": "non_zero"
+                }
+              },
+              "reveal": {
+                "keyframes": [
+                  {
+                    "frame": 0,
+                    "range": {
+                      "start": 0.0,
+                      "end": 0.0
+                    },
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 3,
+                    "range": {
+                      "start": 0.0,
+                      "end": 0.0
+                    },
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 38,
+                    "range": {
+                      "start": 0.0,
+                      "end": 1.0
+                    },
+                    "easing": {
+                      "type": "linear"
+                    }
+                  }
+                ]
+              },
+              "width": 24.0,
+              "spacing": 12.0,
+              "tip": {
+                "aspect": 1.1,
+                "angle_deg": 7.0,
+                "hardness": 0.38
+              },
+              "opacity": 0.48,
+              "pigment_variation": 0.22,
+              "jitter": 0.025,
+              "grain": {
+                "amount": 0.48,
+                "cell_size": 2.6
+              },
+              "seed": 131030
+            }
+          },
+          "color": [
+            0.37,
+            0.65,
+            0.65,
+            1.0
+          ],
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null,
+          "rig_attachment": {
+            "bone": "plant-0",
+            "mask_space": "owner"
+          },
+          "geometry": {
+            "source_boil": {
+              "path_id": "plant-0-stroke-0",
+              "drawing_rate_hz": {
+                "numerator": 12,
+                "denominator": 1
+              },
+              "amplitude": [
+                0.35,
+                0.35
+              ],
+              "seed": 80641,
+              "point_ids": [
+                "base",
+                "a1",
+                "a2",
+                "middle",
+                "b1",
+                "b2",
+                "tip"
+              ]
+            }
+          }
+        },
+        {
+          "id": "plant-0-stroke-1",
+          "content": {
+            "type": "brush_stroke",
+            "stroke": {
+              "source": {
+                "type": "inline",
+                "path": {
+                  "commands": [
+                    {
+                      "type": "move",
+                      "to": [
+                        -7.0,
+                        -79.5
+                      ]
+                    },
+                    {
+                      "type": "cubic",
+                      "control1": [
+                        -18.5,
+                        -135.0
+                      ],
+                      "control2": [
+                        -37.0,
+                        -127.5
+                      ],
+                      "to": [
+                        -37.0,
+                        -96.0
+                      ]
+                    },
+                    {
+                      "type": "cubic",
+                      "control1": [
+                        -37.0,
+                        -67.5
+                      ],
+                      "control2": [
+                        -11.1,
+                        -64.5
+                      ],
+                      "to": [
+                        -1.0,
+                        -84.00000000000001
+                      ]
+                    }
+                  ],
+                  "fill_rule": "non_zero"
+                }
+              },
+              "reveal": {
+                "keyframes": [
+                  {
+                    "frame": 0,
+                    "range": {
+                      "start": 0.0,
+                      "end": 0.0
+                    },
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 44,
+                    "range": {
+                      "start": 0.0,
+                      "end": 0.0
+                    },
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 93,
+                    "range": {
+                      "start": 0.0,
+                      "end": 1.0
+                    },
+                    "easing": {
+                      "type": "linear"
+                    }
+                  }
+                ]
+              },
+              "width": 24.0,
+              "spacing": 12.0,
+              "tip": {
+                "aspect": 1.1,
+                "angle_deg": 7.0,
+                "hardness": 0.38
+              },
+              "opacity": 0.48,
+              "pigment_variation": 0.22,
+              "jitter": 0.025,
+              "grain": {
+                "amount": 0.48,
+                "cell_size": 2.6
+              },
+              "seed": 131029
+            }
+          },
+          "color": [
+            0.62,
+            0.68,
+            0.8,
+            1.0
+          ],
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null,
+          "rig_attachment": {
+            "bone": "plant-0",
+            "mask_space": "owner"
+          },
+          "geometry": {
+            "source_boil": {
+              "path_id": "plant-0-stroke-1",
+              "drawing_rate_hz": {
+                "numerator": 12,
+                "denominator": 1
+              },
+              "amplitude": [
+                0.35,
+                0.35
+              ],
+              "seed": 80641,
+              "point_ids": [
+                "base",
+                "a1",
+                "a2",
+                "middle",
+                "b1",
+                "b2",
+                "tip"
+              ]
+            }
+          }
+        },
+        {
+          "id": "plant-0-stroke-2",
+          "content": {
+            "type": "brush_stroke",
+            "stroke": {
+              "source": {
+                "type": "inline",
+                "path": {
+                  "commands": [
+                    {
+                      "type": "move",
+                      "to": [
+                        -13.0,
+                        -105.0
+                      ]
+                    },
+                    {
+                      "type": "cubic",
+                      "control1": [
+                        12.95,
+                        -153.0
+                      ],
+                      "control2": [
+                        37.0,
+                        -159.0
+                      ],
+                      "to": [
+                        37.0,
+                        -126.0
+                      ]
+                    },
+                    {
+                      "type": "cubic",
+                      "control1": [
+                        37.0,
+                        -96.0
+                      ],
+                      "control2": [
+                        12.95,
+                        -91.5
+                      ],
+                      "to": [
+                        -9.0,
+                        -105.0
+                      ]
+                    }
+                  ],
+                  "fill_rule": "non_zero"
+                }
+              },
+              "reveal": {
+                "keyframes": [
+                  {
+                    "frame": 0,
+                    "range": {
+                      "start": 0.0,
+                      "end": 0.0
+                    },
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 100,
+                    "range": {
+                      "start": 0.0,
+                      "end": 0.0
+                    },
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 157,
+                    "range": {
+                      "start": 0.0,
+                      "end": 1.0
+                    },
+                    "easing": {
+                      "type": "linear"
+                    }
+                  }
+                ]
+              },
+              "morph": {
+                "target": {
+                  "type": "inline",
+                  "path": {
+                    "commands": [
+                      {
+                        "type": "move",
+                        "to": [
+                          -13.0,
+                          -105.0
+                        ]
+                      },
+                      {
+                        "type": "cubic",
+                        "control1": [
+                          12.95,
+                          -153.0
+                        ],
+                        "control2": [
+                          41.0,
+                          -159.0
+                        ],
+                        "to": [
+                          42.0,
+                          -126.0
+                        ]
+                      },
+                      {
+                        "type": "cubic",
+                        "control1": [
+                          41.0,
+                          -96.0
+                        ],
+                        "control2": [
+                          12.95,
+                          -91.5
+                        ],
+                        "to": [
+                          -9.0,
+                          -105.0
+                        ]
+                      }
+                    ],
+                    "fill_rule": "non_zero"
+                  }
+                },
+                "keyframes": [
+                  {
+                    "frame": 0,
+                    "progress": 0.0,
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 200,
+                    "progress": 0.0,
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 236,
+                    "progress": 1.0,
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 299,
+                    "progress": 1.0,
+                    "easing": {
+                      "type": "linear"
+                    }
+                  }
+                ]
+              },
+              "width": 24.0,
+              "spacing": 12.0,
+              "tip": {
+                "aspect": 1.1,
+                "angle_deg": 7.0,
+                "hardness": 0.38
+              },
+              "opacity": 0.48,
+              "pigment_variation": 0.22,
+              "jitter": 0.025,
+              "grain": {
+                "amount": 0.48,
+                "cell_size": 2.6
+              },
+              "seed": 131028
+            }
+          },
+          "color": [
+            0.88,
+            0.65,
+            0.35,
+            1.0
+          ],
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null,
+          "rig_attachment": {
+            "bone": "plant-0",
+            "mask_space": "owner"
+          },
+          "geometry": {
+            "source_boil": {
+              "path_id": "plant-0-stroke-2",
+              "drawing_rate_hz": {
+                "numerator": 12,
+                "denominator": 1
+              },
+              "amplitude": [
+                0.35,
+                0.35
+              ],
+              "seed": 80641,
+              "point_ids": [
+                "base",
+                "a1",
+                "a2",
+                "middle",
+                "b1",
+                "b2",
+                "tip"
+              ]
+            }
+          }
+        },
+        {
+          "id": "eye-0--1",
+          "content": {
+            "type": "circle",
+            "radius": 2.6
+          },
+          "color": [
+            0.88,
+            0.91,
+            0.86,
+            1.0
+          ],
+          "transform": {
+            "x": -7.0,
+            "y": -78.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 157,
+          "end_frame": null,
+          "rig_attachment": {
+            "bone": "plant-0",
+            "mask_space": "owner"
+          }
+        },
+        {
+          "id": "lid-0--1",
+          "content": {
+            "type": "rect",
+            "width": 6.0,
+            "height": 1.5,
+            "radius": 0.75
+          },
+          "color": [
+            0.88,
+            0.91,
+            0.86,
+            1.0
+          ],
+          "transform": {
+            "x": -10.0,
+            "y": -78.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 157,
+          "end_frame": null,
+          "rig_attachment": {
+            "bone": "plant-0",
+            "mask_space": "owner"
+          }
+        },
+        {
+          "id": "eye-0-1",
+          "content": {
+            "type": "circle",
+            "radius": 2.6
+          },
+          "color": [
+            0.88,
+            0.91,
+            0.86,
+            1.0
+          ],
+          "transform": {
+            "x": 7.0,
+            "y": -78.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 157,
+          "end_frame": null,
+          "rig_attachment": {
+            "bone": "plant-0",
+            "mask_space": "owner"
+          }
+        },
+        {
+          "id": "lid-0-1",
+          "content": {
+            "type": "rect",
+            "width": 6.0,
+            "height": 1.5,
+            "radius": 0.75
+          },
+          "color": [
+            0.88,
+            0.91,
+            0.86,
+            1.0
+          ],
+          "transform": {
+            "x": 4.0,
+            "y": -78.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 157,
+          "end_frame": null,
+          "rig_attachment": {
+            "bone": "plant-0",
+            "mask_space": "owner"
+          }
+        },
+        {
+          "id": "name-0",
+          "content": {
+            "type": "text",
+            "text": "MOON CUP",
+            "font": "sans",
+            "size": 12.0,
+            "max_width": 128.0
+          },
+          "color": [
+            0.88,
+            0.91,
+            0.86,
+            1.0
+          ],
+          "transform": {
+            "x": 16.0,
+            "y": 414.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "number-0",
+          "content": {
+            "type": "text",
+            "text": "01",
+            "font": "sans",
+            "size": 12.0,
+            "max_width": 35.0
+          },
+          "color": [
+            0.1,
+            0.14,
+            0.22,
+            1.0
+          ],
+          "transform": {
+            "x": 68.0,
+            "y": 362.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "pot-1",
+          "content": {
+            "type": "rect",
+            "width": 80.0,
+            "height": 64.0,
+            "radius": 12.0
+          },
+          "color": [
+            0.88,
+            0.65,
+            0.35,
+            1.0
+          ],
+          "transform": {
+            "x": 200.0,
+            "y": 326.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "rim-1",
+          "content": {
+            "type": "rect",
+            "width": 92.0,
+            "height": 11.0,
+            "radius": 5.0
+          },
+          "color": [
+            0.88,
+            0.91,
+            0.86,
+            1.0
+          ],
+          "transform": {
+            "x": 194.0,
+            "y": 323.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "tick-1-0",
+          "content": {
+            "type": "rect",
+            "width": 14.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.1,
+            0.14,
+            0.22,
+            1.0
+          ],
+          "transform": {
+            "x": 215.0,
+            "y": 344.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "tick-1-1",
+          "content": {
+            "type": "rect",
+            "width": 8.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.1,
+            0.14,
+            0.22,
+            1.0
+          ],
+          "transform": {
+            "x": 215.0,
+            "y": 353.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "tick-1-2",
+          "content": {
+            "type": "rect",
+            "width": 8.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.1,
+            0.14,
+            0.22,
+            1.0
+          ],
+          "transform": {
+            "x": 215.0,
+            "y": 362.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "tick-1-3",
+          "content": {
+            "type": "rect",
+            "width": 8.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.1,
+            0.14,
+            0.22,
+            1.0
+          ],
+          "transform": {
+            "x": 215.0,
+            "y": 371.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "plant-1-stroke-0",
+          "content": {
+            "type": "brush_stroke",
+            "stroke": {
+              "source": {
+                "type": "inline",
+                "path": {
+                  "commands": [
+                    {
+                      "type": "move",
+                      "to": [
+                        0.0,
+                        0.0
+                      ]
+                    },
+                    {
+                      "type": "cubic",
+                      "control1": [
+                        -8.0,
+                        -51.5
+                      ],
+                      "control2": [
+                        5.0,
+                        -92.7
+                      ],
+                      "to": [
+                        5.0,
+                        -119.48
+                      ]
+                    },
+                    {
+                      "type": "cubic",
+                      "control1": [
+                        10.0,
+                        -154.5
+                      ],
+                      "control2": [
+                        1.0,
+                        -185.4
+                      ],
+                      "to": [
+                        5.0,
+                        -206.0
+                      ]
+                    }
+                  ],
+                  "fill_rule": "non_zero"
+                }
+              },
+              "reveal": {
+                "keyframes": [
+                  {
+                    "frame": 0,
+                    "range": {
+                      "start": 0.0,
+                      "end": 0.0
+                    },
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 3,
+                    "range": {
+                      "start": 0.0,
+                      "end": 0.0
+                    },
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 38,
+                    "range": {
+                      "start": 0.0,
+                      "end": 1.0
+                    },
+                    "easing": {
+                      "type": "linear"
+                    }
+                  }
+                ]
+              },
+              "width": 26.0,
+              "spacing": 12.0,
+              "tip": {
+                "aspect": 1.1,
+                "angle_deg": 7.0,
+                "hardness": 0.38
+              },
+              "opacity": 0.48,
+              "pigment_variation": 0.22,
+              "jitter": 0.025,
+              "grain": {
+                "amount": 0.48,
+                "cell_size": 2.6
+              },
+              "seed": 131013
+            }
+          },
+          "color": [
+            0.37,
+            0.65,
+            0.65,
+            1.0
+          ],
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null,
+          "rig_attachment": {
+            "bone": "plant-1",
+            "mask_space": "owner"
+          },
+          "geometry": {
+            "source_boil": {
+              "path_id": "plant-1-stroke-0",
+              "drawing_rate_hz": {
+                "numerator": 12,
+                "denominator": 1
+              },
+              "amplitude": [
+                0.35,
+                0.35
+              ],
+              "seed": 80642,
+              "point_ids": [
+                "base",
+                "a1",
+                "a2",
+                "middle",
+                "b1",
+                "b2",
+                "tip"
+              ]
+            }
+          }
+        },
+        {
+          "id": "plant-1-stroke-1",
+          "content": {
+            "type": "brush_stroke",
+            "stroke": {
+              "source": {
+                "type": "inline",
+                "path": {
+                  "commands": [
+                    {
+                      "type": "move",
+                      "to": [
+                        5.0,
+                        -109.18
+                      ]
+                    },
+                    {
+                      "type": "cubic",
+                      "control1": [
+                        -17.5,
+                        -185.4
+                      ],
+                      "control2": [
+                        -35.0,
+                        -175.1
+                      ],
+                      "to": [
+                        -35.0,
+                        -131.84
+                      ]
+                    },
+                    {
+                      "type": "cubic",
+                      "control1": [
+                        -35.0,
+                        -92.7
+                      ],
+                      "control2": [
+                        -10.5,
+                        -88.58
+                      ],
+                      "to": [
+                        11.0,
+                        -115.36
+                      ]
+                    }
+                  ],
+                  "fill_rule": "non_zero"
+                }
+              },
+              "reveal": {
+                "keyframes": [
+                  {
+                    "frame": 0,
+                    "range": {
+                      "start": 0.0,
+                      "end": 0.0
+                    },
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 44,
+                    "range": {
+                      "start": 0.0,
+                      "end": 0.0
+                    },
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 93,
+                    "range": {
+                      "start": 0.0,
+                      "end": 1.0
+                    },
+                    "easing": {
+                      "type": "linear"
+                    }
+                  }
+                ]
+              },
+              "width": 26.0,
+              "spacing": 12.0,
+              "tip": {
+                "aspect": 1.1,
+                "angle_deg": 7.0,
+                "hardness": 0.38
+              },
+              "opacity": 0.48,
+              "pigment_variation": 0.22,
+              "jitter": 0.025,
+              "grain": {
+                "amount": 0.48,
+                "cell_size": 2.6
+              },
+              "seed": 131012
+            }
+          },
+          "color": [
+            0.62,
+            0.68,
+            0.8,
+            1.0
+          ],
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null,
+          "rig_attachment": {
+            "bone": "plant-1",
+            "mask_space": "owner"
+          },
+          "geometry": {
+            "source_boil": {
+              "path_id": "plant-1-stroke-1",
+              "drawing_rate_hz": {
+                "numerator": 12,
+                "denominator": 1
+              },
+              "amplitude": [
+                0.35,
+                0.35
+              ],
+              "seed": 80642,
+              "point_ids": [
+                "base",
+                "a1",
+                "a2",
+                "middle",
+                "b1",
+                "b2",
+                "tip"
+              ]
+            }
+          }
+        },
+        {
+          "id": "plant-1-stroke-2",
+          "content": {
+            "type": "brush_stroke",
+            "stroke": {
+              "source": {
+                "type": "inline",
+                "path": {
+                  "commands": [
+                    {
+                      "type": "move",
+                      "to": [
+                        -1.0,
+                        -144.2
+                      ]
+                    },
+                    {
+                      "type": "cubic",
+                      "control1": [
+                        12.25,
+                        -210.12
+                      ],
+                      "control2": [
+                        35.0,
+                        -218.36
+                      ],
+                      "to": [
+                        35.0,
+                        -173.04
+                      ]
+                    },
+                    {
+                      "type": "cubic",
+                      "control1": [
+                        35.0,
+                        -131.84
+                      ],
+                      "control2": [
+                        12.25,
+                        -125.66
+                      ],
+                      "to": [
+                        3.0,
+                        -144.2
+                      ]
+                    }
+                  ],
+                  "fill_rule": "non_zero"
+                }
+              },
+              "reveal": {
+                "keyframes": [
+                  {
+                    "frame": 0,
+                    "range": {
+                      "start": 0.0,
+                      "end": 0.0
+                    },
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 100,
+                    "range": {
+                      "start": 0.0,
+                      "end": 0.0
+                    },
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 157,
+                    "range": {
+                      "start": 0.0,
+                      "end": 1.0
+                    },
+                    "easing": {
+                      "type": "linear"
+                    }
+                  }
+                ]
+              },
+              "morph": {
+                "target": {
+                  "type": "inline",
+                  "path": {
+                    "commands": [
+                      {
+                        "type": "move",
+                        "to": [
+                          -1.0,
+                          -144.2
+                        ]
+                      },
+                      {
+                        "type": "cubic",
+                        "control1": [
+                          12.25,
+                          -210.12
+                        ],
+                        "control2": [
+                          39.0,
+                          -218.36
+                        ],
+                        "to": [
+                          40.0,
+                          -173.04
+                        ]
+                      },
+                      {
+                        "type": "cubic",
+                        "control1": [
+                          39.0,
+                          -131.84
+                        ],
+                        "control2": [
+                          12.25,
+                          -125.66
+                        ],
+                        "to": [
+                          3.0,
+                          -144.2
+                        ]
+                      }
+                    ],
+                    "fill_rule": "non_zero"
+                  }
+                },
+                "keyframes": [
+                  {
+                    "frame": 0,
+                    "progress": 0.0,
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 200,
+                    "progress": 0.0,
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 236,
+                    "progress": 1.0,
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 299,
+                    "progress": 1.0,
+                    "easing": {
+                      "type": "linear"
+                    }
+                  }
+                ]
+              },
+              "width": 26.0,
+              "spacing": 12.0,
+              "tip": {
+                "aspect": 1.1,
+                "angle_deg": 7.0,
+                "hardness": 0.38
+              },
+              "opacity": 0.48,
+              "pigment_variation": 0.22,
+              "jitter": 0.025,
+              "grain": {
+                "amount": 0.48,
+                "cell_size": 2.6
+              },
+              "seed": 131011
+            }
+          },
+          "color": [
+            0.88,
+            0.65,
+            0.35,
+            1.0
+          ],
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null,
+          "rig_attachment": {
+            "bone": "plant-1",
+            "mask_space": "owner"
+          },
+          "geometry": {
+            "source_boil": {
+              "path_id": "plant-1-stroke-2",
+              "drawing_rate_hz": {
+                "numerator": 12,
+                "denominator": 1
+              },
+              "amplitude": [
+                0.35,
+                0.35
+              ],
+              "seed": 80642,
+              "point_ids": [
+                "base",
+                "a1",
+                "a2",
+                "middle",
+                "b1",
+                "b2",
+                "tip"
+              ]
+            }
+          }
+        },
+        {
+          "id": "eye-1--1",
+          "content": {
+            "type": "circle",
+            "radius": 2.6
+          },
+          "color": [
+            0.88,
+            0.91,
+            0.86,
+            1.0
+          ],
+          "transform": {
+            "x": -7.0,
+            "y": -107.12,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 157,
+          "end_frame": null,
+          "rig_attachment": {
+            "bone": "plant-1",
+            "mask_space": "owner"
+          }
+        },
+        {
+          "id": "lid-1--1",
+          "content": {
+            "type": "rect",
+            "width": 6.0,
+            "height": 1.5,
+            "radius": 0.75
+          },
+          "color": [
+            0.88,
+            0.91,
+            0.86,
+            1.0
+          ],
+          "transform": {
+            "x": -10.0,
+            "y": -107.12,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 157,
+          "end_frame": null,
+          "rig_attachment": {
+            "bone": "plant-1",
+            "mask_space": "owner"
+          }
+        },
+        {
+          "id": "eye-1-1",
+          "content": {
+            "type": "circle",
+            "radius": 2.6
+          },
+          "color": [
+            0.88,
+            0.91,
+            0.86,
+            1.0
+          ],
+          "transform": {
+            "x": 7.0,
+            "y": -107.12,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 157,
+          "end_frame": null,
+          "rig_attachment": {
+            "bone": "plant-1",
+            "mask_space": "owner"
+          }
+        },
+        {
+          "id": "lid-1-1",
+          "content": {
+            "type": "rect",
+            "width": 6.0,
+            "height": 1.5,
+            "radius": 0.75
+          },
+          "color": [
+            0.88,
+            0.91,
+            0.86,
+            1.0
+          ],
+          "transform": {
+            "x": 4.0,
+            "y": -107.12,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 157,
+          "end_frame": null,
+          "rig_attachment": {
+            "bone": "plant-1",
+            "mask_space": "owner"
+          }
+        },
+        {
+          "id": "name-1",
+          "content": {
+            "type": "text",
+            "text": "NIGHT NEEDLE",
+            "font": "sans",
+            "size": 12.0,
+            "max_width": 128.0
+          },
+          "color": [
+            0.88,
+            0.91,
+            0.86,
+            1.0
+          ],
+          "transform": {
+            "x": 176.0,
+            "y": 414.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "number-1",
+          "content": {
+            "type": "text",
+            "text": "02",
+            "font": "sans",
+            "size": 12.0,
+            "max_width": 35.0
+          },
+          "color": [
+            0.1,
+            0.14,
+            0.22,
+            1.0
+          ],
+          "transform": {
+            "x": 228.0,
+            "y": 362.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "pot-2",
+          "content": {
+            "type": "rect",
+            "width": 80.0,
+            "height": 64.0,
+            "radius": 12.0
+          },
+          "color": [
+            0.88,
+            0.65,
+            0.35,
+            1.0
+          ],
+          "transform": {
+            "x": 360.0,
+            "y": 326.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "rim-2",
+          "content": {
+            "type": "rect",
+            "width": 92.0,
+            "height": 11.0,
+            "radius": 5.0
+          },
+          "color": [
+            0.88,
+            0.91,
+            0.86,
+            1.0
+          ],
+          "transform": {
+            "x": 354.0,
+            "y": 323.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "tick-2-0",
+          "content": {
+            "type": "rect",
+            "width": 14.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.1,
+            0.14,
+            0.22,
+            1.0
+          ],
+          "transform": {
+            "x": 375.0,
+            "y": 344.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "tick-2-1",
+          "content": {
+            "type": "rect",
+            "width": 8.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.1,
+            0.14,
+            0.22,
+            1.0
+          ],
+          "transform": {
+            "x": 375.0,
+            "y": 353.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "tick-2-2",
+          "content": {
+            "type": "rect",
+            "width": 8.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.1,
+            0.14,
+            0.22,
+            1.0
+          ],
+          "transform": {
+            "x": 375.0,
+            "y": 362.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "tick-2-3",
+          "content": {
+            "type": "rect",
+            "width": 8.0,
+            "height": 1.0,
+            "radius": 0.0
+          },
+          "color": [
+            0.1,
+            0.14,
+            0.22,
+            1.0
+          ],
+          "transform": {
+            "x": 375.0,
+            "y": 371.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "plant-2-stroke-0",
+          "content": {
+            "type": "brush_stroke",
+            "stroke": {
+              "source": {
+                "type": "inline",
+                "path": {
+                  "commands": [
+                    {
+                      "type": "move",
+                      "to": [
+                        0.0,
+                        0.0
+                      ]
+                    },
+                    {
+                      "type": "cubic",
+                      "control1": [
+                        -8.0,
+                        -43.5
+                      ],
+                      "control2": [
+                        -4.0,
+                        -78.3
+                      ],
+                      "to": [
+                        -4.0,
+                        -100.92
+                      ]
+                    },
+                    {
+                      "type": "cubic",
+                      "control1": [
+                        1.0,
+                        -130.5
+                      ],
+                      "control2": [
+                        -8.0,
+                        -156.6
+                      ],
+                      "to": [
+                        -4.0,
+                        -174.0
+                      ]
+                    }
+                  ],
+                  "fill_rule": "non_zero"
+                }
+              },
+              "reveal": {
+                "keyframes": [
+                  {
+                    "frame": 0,
+                    "range": {
+                      "start": 0.0,
+                      "end": 0.0
+                    },
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 3,
+                    "range": {
+                      "start": 0.0,
+                      "end": 0.0
+                    },
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 38,
+                    "range": {
+                      "start": 0.0,
+                      "end": 1.0
+                    },
+                    "easing": {
+                      "type": "linear"
+                    }
+                  }
+                ]
+              },
+              "width": 24.0,
+              "spacing": 12.0,
+              "tip": {
+                "aspect": 1.1,
+                "angle_deg": 7.0,
+                "hardness": 0.38
+              },
+              "opacity": 0.48,
+              "pigment_variation": 0.22,
+              "jitter": 0.025,
+              "grain": {
+                "amount": 0.48,
+                "cell_size": 2.6
+              },
+              "seed": 131060
+            }
+          },
+          "color": [
+            0.37,
+            0.65,
+            0.65,
+            1.0
+          ],
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null,
+          "rig_attachment": {
+            "bone": "plant-2",
+            "mask_space": "owner"
+          },
+          "geometry": {
+            "source_boil": {
+              "path_id": "plant-2-stroke-0",
+              "drawing_rate_hz": {
+                "numerator": 12,
+                "denominator": 1
+              },
+              "amplitude": [
+                0.35,
+                0.35
+              ],
+              "seed": 80643,
+              "point_ids": [
+                "base",
+                "a1",
+                "a2",
+                "middle",
+                "b1",
+                "b2",
+                "tip"
+              ]
+            }
+          }
+        },
+        {
+          "id": "plant-2-stroke-1",
+          "content": {
+            "type": "brush_stroke",
+            "stroke": {
+              "source": {
+                "type": "inline",
+                "path": {
+                  "commands": [
+                    {
+                      "type": "move",
+                      "to": [
+                        -4.0,
+                        -92.22
+                      ]
+                    },
+                    {
+                      "type": "cubic",
+                      "control1": [
+                        -19.0,
+                        -156.6
+                      ],
+                      "control2": [
+                        -38.0,
+                        -147.9
+                      ],
+                      "to": [
+                        -38.0,
+                        -111.36
+                      ]
+                    },
+                    {
+                      "type": "cubic",
+                      "control1": [
+                        -38.0,
+                        -78.3
+                      ],
+                      "control2": [
+                        -11.4,
+                        -74.82
+                      ],
+                      "to": [
+                        2.0,
+                        -97.44
+                      ]
+                    }
+                  ],
+                  "fill_rule": "non_zero"
+                }
+              },
+              "reveal": {
+                "keyframes": [
+                  {
+                    "frame": 0,
+                    "range": {
+                      "start": 0.0,
+                      "end": 0.0
+                    },
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 44,
+                    "range": {
+                      "start": 0.0,
+                      "end": 0.0
+                    },
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 93,
+                    "range": {
+                      "start": 0.0,
+                      "end": 1.0
+                    },
+                    "easing": {
+                      "type": "linear"
+                    }
+                  }
+                ]
+              },
+              "width": 24.0,
+              "spacing": 12.0,
+              "tip": {
+                "aspect": 1.1,
+                "angle_deg": 7.0,
+                "hardness": 0.38
+              },
+              "opacity": 0.48,
+              "pigment_variation": 0.22,
+              "jitter": 0.025,
+              "grain": {
+                "amount": 0.48,
+                "cell_size": 2.6
+              },
+              "seed": 131059
+            }
+          },
+          "color": [
+            0.62,
+            0.68,
+            0.8,
+            1.0
+          ],
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null,
+          "rig_attachment": {
+            "bone": "plant-2",
+            "mask_space": "owner"
+          },
+          "geometry": {
+            "source_boil": {
+              "path_id": "plant-2-stroke-1",
+              "drawing_rate_hz": {
+                "numerator": 12,
+                "denominator": 1
+              },
+              "amplitude": [
+                0.35,
+                0.35
+              ],
+              "seed": 80643,
+              "point_ids": [
+                "base",
+                "a1",
+                "a2",
+                "middle",
+                "b1",
+                "b2",
+                "tip"
+              ]
+            }
+          }
+        },
+        {
+          "id": "plant-2-stroke-2",
+          "content": {
+            "type": "brush_stroke",
+            "stroke": {
+              "source": {
+                "type": "inline",
+                "path": {
+                  "commands": [
+                    {
+                      "type": "move",
+                      "to": [
+                        -10.0,
+                        -121.8
+                      ]
+                    },
+                    {
+                      "type": "cubic",
+                      "control1": [
+                        13.3,
+                        -177.48
+                      ],
+                      "control2": [
+                        38.0,
+                        -184.44
+                      ],
+                      "to": [
+                        38.0,
+                        -146.16
+                      ]
+                    },
+                    {
+                      "type": "cubic",
+                      "control1": [
+                        38.0,
+                        -111.36
+                      ],
+                      "control2": [
+                        13.3,
+                        -106.14
+                      ],
+                      "to": [
+                        -6.0,
+                        -121.8
+                      ]
+                    }
+                  ],
+                  "fill_rule": "non_zero"
+                }
+              },
+              "reveal": {
+                "keyframes": [
+                  {
+                    "frame": 0,
+                    "range": {
+                      "start": 0.0,
+                      "end": 0.0
+                    },
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 100,
+                    "range": {
+                      "start": 0.0,
+                      "end": 0.0
+                    },
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 157,
+                    "range": {
+                      "start": 0.0,
+                      "end": 1.0
+                    },
+                    "easing": {
+                      "type": "linear"
+                    }
+                  }
+                ]
+              },
+              "morph": {
+                "target": {
+                  "type": "inline",
+                  "path": {
+                    "commands": [
+                      {
+                        "type": "move",
+                        "to": [
+                          -10.0,
+                          -121.8
+                        ]
+                      },
+                      {
+                        "type": "cubic",
+                        "control1": [
+                          13.3,
+                          -177.48
+                        ],
+                        "control2": [
+                          42.0,
+                          -184.44
+                        ],
+                        "to": [
+                          43.0,
+                          -146.16
+                        ]
+                      },
+                      {
+                        "type": "cubic",
+                        "control1": [
+                          42.0,
+                          -111.36
+                        ],
+                        "control2": [
+                          13.3,
+                          -106.14
+                        ],
+                        "to": [
+                          -6.0,
+                          -121.8
+                        ]
+                      }
+                    ],
+                    "fill_rule": "non_zero"
+                  }
+                },
+                "keyframes": [
+                  {
+                    "frame": 0,
+                    "progress": 0.0,
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 200,
+                    "progress": 0.0,
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 236,
+                    "progress": 1.0,
+                    "easing": {
+                      "type": "linear"
+                    }
+                  },
+                  {
+                    "frame": 299,
+                    "progress": 1.0,
+                    "easing": {
+                      "type": "linear"
+                    }
+                  }
+                ]
+              },
+              "width": 24.0,
+              "spacing": 12.0,
+              "tip": {
+                "aspect": 1.1,
+                "angle_deg": 7.0,
+                "hardness": 0.38
+              },
+              "opacity": 0.48,
+              "pigment_variation": 0.22,
+              "jitter": 0.025,
+              "grain": {
+                "amount": 0.48,
+                "cell_size": 2.6
+              },
+              "seed": 131058
+            }
+          },
+          "color": [
+            0.88,
+            0.65,
+            0.35,
+            1.0
+          ],
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null,
+          "rig_attachment": {
+            "bone": "plant-2",
+            "mask_space": "owner"
+          },
+          "geometry": {
+            "source_boil": {
+              "path_id": "plant-2-stroke-2",
+              "drawing_rate_hz": {
+                "numerator": 12,
+                "denominator": 1
+              },
+              "amplitude": [
+                0.35,
+                0.35
+              ],
+              "seed": 80643,
+              "point_ids": [
+                "base",
+                "a1",
+                "a2",
+                "middle",
+                "b1",
+                "b2",
+                "tip"
+              ]
+            }
+          }
+        },
+        {
+          "id": "eye-2--1",
+          "content": {
+            "type": "circle",
+            "radius": 2.6
+          },
+          "color": [
+            0.88,
+            0.91,
+            0.86,
+            1.0
+          ],
+          "transform": {
+            "x": -7.0,
+            "y": -90.48,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 157,
+          "end_frame": null,
+          "rig_attachment": {
+            "bone": "plant-2",
+            "mask_space": "owner"
+          }
+        },
+        {
+          "id": "lid-2--1",
+          "content": {
+            "type": "rect",
+            "width": 6.0,
+            "height": 1.5,
+            "radius": 0.75
+          },
+          "color": [
+            0.88,
+            0.91,
+            0.86,
+            1.0
+          ],
+          "transform": {
+            "x": -10.0,
+            "y": -90.48,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 157,
+          "end_frame": null,
+          "rig_attachment": {
+            "bone": "plant-2",
+            "mask_space": "owner"
+          }
+        },
+        {
+          "id": "eye-2-1",
+          "content": {
+            "type": "circle",
+            "radius": 2.6
+          },
+          "color": [
+            0.88,
+            0.91,
+            0.86,
+            1.0
+          ],
+          "transform": {
+            "x": 7.0,
+            "y": -90.48,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 157,
+          "end_frame": null,
+          "rig_attachment": {
+            "bone": "plant-2",
+            "mask_space": "owner"
+          }
+        },
+        {
+          "id": "lid-2-1",
+          "content": {
+            "type": "rect",
+            "width": 6.0,
+            "height": 1.5,
+            "radius": 0.75
+          },
+          "color": [
+            0.88,
+            0.91,
+            0.86,
+            1.0
+          ],
+          "transform": {
+            "x": 4.0,
+            "y": -90.48,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 157,
+          "end_frame": null,
+          "rig_attachment": {
+            "bone": "plant-2",
+            "mask_space": "owner"
+          }
+        },
+        {
+          "id": "name-2",
+          "content": {
+            "type": "text",
+            "text": "DUSK METER",
+            "font": "sans",
+            "size": 12.0,
+            "max_width": 128.0
+          },
+          "color": [
+            0.88,
+            0.91,
+            0.86,
+            1.0
+          ],
+          "transform": {
+            "x": 336.0,
+            "y": 414.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        },
+        {
+          "id": "number-2",
+          "content": {
+            "type": "text",
+            "text": "03",
+            "font": "sans",
+            "size": 12.0,
+            "max_width": 35.0
+          },
+          "color": [
+            0.1,
+            0.14,
+            0.22,
+            1.0
+          ],
+          "transform": {
+            "x": 388.0,
+            "y": 362.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        }
+      ],
+      "rig": {
+        "bones": [
+          {
+            "id": "plant-0",
+            "rest": {
+              "x": 80.0,
+              "y": 338.0,
+              "rotation_degrees": 0.0,
+              "scale_x": 1.0,
+              "scale_y": 1.0
+            }
+          },
+          {
+            "id": "plant-1",
+            "rest": {
+              "x": 240.0,
+              "y": 338.0,
+              "rotation_degrees": 0.0,
+              "scale_x": 1.0,
+              "scale_y": 1.0
+            }
+          },
+          {
+            "id": "plant-2",
+            "rest": {
+              "x": 400.0,
+              "y": 338.0,
+              "rotation_degrees": 0.0,
+              "scale_x": 1.0,
+              "scale_y": 1.0
+            }
+          }
+        ],
+        "poses": [
+          {
+            "id": "rest",
+            "bones": [
+              {
+                "bone": "plant-0",
+                "delta": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "rotation_degrees": 0.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0
+                }
+              },
+              {
+                "bone": "plant-1",
+                "delta": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "rotation_degrees": 0.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0
+                }
+              },
+              {
+                "bone": "plant-2",
+                "delta": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "rotation_degrees": 0.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0
+                }
+              }
+            ]
+          },
+          {
+            "id": "greet",
+            "bones": [
+              {
+                "bone": "plant-0",
+                "delta": {
+                  "x": 0.0,
+                  "y": -3.0,
+                  "rotation_degrees": -4.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0
+                }
+              },
+              {
+                "bone": "plant-1",
+                "delta": {
+                  "x": 0.0,
+                  "y": -3.0,
+                  "rotation_degrees": 5.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0
+                }
+              },
+              {
+                "bone": "plant-2",
+                "delta": {
+                  "x": 0.0,
+                  "y": -3.0,
+                  "rotation_degrees": -6.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0
+                }
+              }
+            ]
+          }
+        ],
+        "expressions": [
+          {
+            "id": "awake",
+            "parts": [
+              {
+                "layer": "eye-0--1",
+                "delta": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0,
+                  "rotation_degrees": 0.0,
+                  "opacity": 1.0
+                }
+              },
+              {
+                "layer": "lid-0--1",
+                "delta": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0,
+                  "rotation_degrees": 0.0,
+                  "opacity": 0.0
+                }
+              },
+              {
+                "layer": "eye-0-1",
+                "delta": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0,
+                  "rotation_degrees": 0.0,
+                  "opacity": 1.0
+                }
+              },
+              {
+                "layer": "lid-0-1",
+                "delta": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0,
+                  "rotation_degrees": 0.0,
+                  "opacity": 0.0
+                }
+              },
+              {
+                "layer": "eye-1--1",
+                "delta": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0,
+                  "rotation_degrees": 0.0,
+                  "opacity": 1.0
+                }
+              },
+              {
+                "layer": "lid-1--1",
+                "delta": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0,
+                  "rotation_degrees": 0.0,
+                  "opacity": 0.0
+                }
+              },
+              {
+                "layer": "eye-1-1",
+                "delta": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0,
+                  "rotation_degrees": 0.0,
+                  "opacity": 1.0
+                }
+              },
+              {
+                "layer": "lid-1-1",
+                "delta": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0,
+                  "rotation_degrees": 0.0,
+                  "opacity": 0.0
+                }
+              },
+              {
+                "layer": "eye-2--1",
+                "delta": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0,
+                  "rotation_degrees": 0.0,
+                  "opacity": 1.0
+                }
+              },
+              {
+                "layer": "lid-2--1",
+                "delta": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0,
+                  "rotation_degrees": 0.0,
+                  "opacity": 0.0
+                }
+              },
+              {
+                "layer": "eye-2-1",
+                "delta": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0,
+                  "rotation_degrees": 0.0,
+                  "opacity": 1.0
+                }
+              },
+              {
+                "layer": "lid-2-1",
+                "delta": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0,
+                  "rotation_degrees": 0.0,
+                  "opacity": 0.0
+                }
+              }
+            ]
+          },
+          {
+            "id": "blink",
+            "parts": [
+              {
+                "layer": "eye-0--1",
+                "delta": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0,
+                  "rotation_degrees": 0.0,
+                  "opacity": 0.0
+                }
+              },
+              {
+                "layer": "lid-0--1",
+                "delta": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0,
+                  "rotation_degrees": 0.0,
+                  "opacity": 1.0
+                }
+              },
+              {
+                "layer": "eye-0-1",
+                "delta": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0,
+                  "rotation_degrees": 0.0,
+                  "opacity": 0.0
+                }
+              },
+              {
+                "layer": "lid-0-1",
+                "delta": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0,
+                  "rotation_degrees": 0.0,
+                  "opacity": 1.0
+                }
+              },
+              {
+                "layer": "eye-1--1",
+                "delta": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0,
+                  "rotation_degrees": 0.0,
+                  "opacity": 0.0
+                }
+              },
+              {
+                "layer": "lid-1--1",
+                "delta": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0,
+                  "rotation_degrees": 0.0,
+                  "opacity": 1.0
+                }
+              },
+              {
+                "layer": "eye-1-1",
+                "delta": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0,
+                  "rotation_degrees": 0.0,
+                  "opacity": 0.0
+                }
+              },
+              {
+                "layer": "lid-1-1",
+                "delta": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0,
+                  "rotation_degrees": 0.0,
+                  "opacity": 1.0
+                }
+              },
+              {
+                "layer": "eye-2--1",
+                "delta": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0,
+                  "rotation_degrees": 0.0,
+                  "opacity": 0.0
+                }
+              },
+              {
+                "layer": "lid-2--1",
+                "delta": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0,
+                  "rotation_degrees": 0.0,
+                  "opacity": 1.0
+                }
+              },
+              {
+                "layer": "eye-2-1",
+                "delta": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0,
+                  "rotation_degrees": 0.0,
+                  "opacity": 0.0
+                }
+              },
+              {
+                "layer": "lid-2-1",
+                "delta": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "scale_x": 1.0,
+                  "scale_y": 1.0,
+                  "rotation_degrees": 0.0,
+                  "opacity": 1.0
+                }
+              }
+            ]
+          }
+        ],
+        "playback": {
+          "poses": [
+            {
+              "frame": 0,
+              "value": "rest",
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 200,
+              "value": "rest",
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 236,
+              "value": "greet",
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 290,
+              "value": "rest",
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ],
+          "expressions": [
+            {
+              "frame": 0,
+              "value": "awake",
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 270,
+              "value": "blink",
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 276,
+              "value": "awake",
+              "easing": {
+                "type": "step"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

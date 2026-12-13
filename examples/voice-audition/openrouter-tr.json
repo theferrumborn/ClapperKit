@@ -1,0 +1,16 @@
+{
+  "model": "google/gemini-3.8-flash-lite-tts",
+  "response_format": "pcm",
+  "input": [
+    {
+      "voice": "Aoede",
+      "text": "Duru, seçmelerin saati değişti. On birde buradayız.",
+      "instructions": "İstanbul Türkçesiyle, arkadaşına kısa bir sesli mesaj bırakıyorsun. Acele ediyorsun ama henüz bunun Duru için kötü haber olduğunu bilmiyorsun."
+    },
+    {
+      "voice": "Leda",
+      "text": "On bir mi? Denemenin son oturumu o.",
+      "instructions": "İlk iki kelime istemeden ağzından kaçıyor. Çevrendekiler duymasın diye ikinci cümlede sesini alçalt. Kederli bir anlatıcı gibi okuma."
+    }
+  ]
+}

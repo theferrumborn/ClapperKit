@@ -1,0 +1,180 @@
+[
+  {
+    "actors": 3,
+    "captions": [
+      "01 / BOOT THE CREW",
+      "02 / MOVE THE CELLS",
+      "03 / READ THE FIELD",
+      "04 / COLORS RETURN"
+    ],
+    "chart_title": "CHARGE / TILE UNITS",
+    "enlargement": 6,
+    "id": "scene",
+    "labels": [
+      "N1",
+      "N2",
+      "N3",
+      "N4"
+    ],
+    "name": "Signal crew / indexed field workshop",
+    "native": [
+      320,
+      180
+    ],
+    "palette": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        14,
+        21,
+        43,
+        255
+      ],
+      [
+        66,
+        211,
+        220,
+        255
+      ],
+      [
+        118,
+        223,
+        132,
+        255
+      ],
+      [
+        255,
+        201,
+        80,
+        255
+      ],
+      [
+        248,
+        109,
+        114,
+        255
+      ],
+      [
+        248,
+        242,
+        218,
+        255
+      ],
+      [
+        187,
+        157,
+        237,
+        255
+      ],
+      [
+        36,
+        51,
+        76,
+        255
+      ]
+    ],
+    "seed": 2026103012,
+    "subtitle": "Three rovers collect four charge readings",
+    "title": "SIGNAL CREW / SOLAR FIELD",
+    "values": [
+      4,
+      7,
+      9,
+      12
+    ]
+  },
+  {
+    "actors": 2,
+    "captions": [
+      "01 / WAKE THE RELAY",
+      "02 / CROSS THE GRID",
+      "03 / COUNT THE TILES",
+      "04 / SIGNALS REPEAT"
+    ],
+    "chart_title": "WATER / TILE UNITS",
+    "enlargement": 4,
+    "id": "alternate",
+    "labels": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "name": "Marsh relay / indexed field workshop",
+    "native": [
+      240,
+      180
+    ],
+    "palette": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        23,
+        33,
+        42,
+        255
+      ],
+      [
+        117,
+        221,
+        185,
+        255
+      ],
+      [
+        114,
+        183,
+        239,
+        255
+      ],
+      [
+        246,
+        211,
+        117,
+        255
+      ],
+      [
+        243,
+        145,
+        123,
+        255
+      ],
+      [
+        245,
+        244,
+        216,
+        255
+      ],
+      [
+        214,
+        167,
+        224,
+        255
+      ],
+      [
+        41,
+        65,
+        68,
+        255
+      ]
+    ],
+    "seed": 2026110207,
+    "subtitle": "Two rovers collect five water readings",
+    "title": "MARSH RELAY / REED BEDS",
+    "values": [
+      2,
+      5,
+      8,
+      10,
+      11
+    ]
+  }
+]

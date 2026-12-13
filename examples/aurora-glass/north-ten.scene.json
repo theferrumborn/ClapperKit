@@ -1,0 +1,325 @@
+{
+  "schema_version": 35,
+  "name": "north-ten original glass study",
+  "width": 640,
+  "height": 360,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "duration_frames": 300,
+  "seed": 17,
+  "background": [
+    0.02,
+    0.04,
+    0.09,
+    1.0
+  ],
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "layers": [
+    {
+      "id": "r.north-ten.light-0",
+      "content": {
+        "type": "circle",
+        "radius": 158.4
+      },
+      "color": [
+        0.15,
+        0.85,
+        0.65,
+        0.8
+      ],
+      "transform": {
+        "x": 96.0,
+        "y": 108.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 96.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 119,
+              "value": 544.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 299,
+              "value": 96.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null,
+      "effects": [
+        {
+          "type": "blur",
+          "sigma": 16.0
+        }
+      ]
+    },
+    {
+      "id": "r.north-ten.light-1",
+      "content": {
+        "type": "circle",
+        "radius": 158.4
+      },
+      "color": [
+        0.25,
+        0.35,
+        1.0,
+        0.7
+      ],
+      "transform": {
+        "x": 448.0,
+        "y": 234.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 448.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 119,
+              "value": 192.00000000000003,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 299,
+              "value": 448.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null,
+      "effects": [
+        {
+          "type": "blur",
+          "sigma": 16.0
+        }
+      ]
+    },
+    {
+      "id": "r.north-ten.light-2",
+      "content": {
+        "type": "circle",
+        "radius": 158.4
+      },
+      "color": [
+        0.65,
+        0.25,
+        0.9,
+        0.6
+      ],
+      "transform": {
+        "x": 576.0,
+        "y": 36.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 576.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 119,
+              "value": 63.999999999999986,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 299,
+              "value": 576.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null,
+      "effects": [
+        {
+          "type": "blur",
+          "sigma": 16.0
+        }
+      ]
+    },
+    {
+      "id": "r.north-ten.glass",
+      "content": {
+        "type": "rect",
+        "width": 486.4,
+        "height": 244.8,
+        "radius": 16.0
+      },
+      "color": [
+        0.06,
+        0.1,
+        0.16,
+        0.18
+      ],
+      "transform": {
+        "x": 76.8,
+        "y": 57.6,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null,
+      "backdrop": {
+        "sigma": 6.0,
+        "tint": [
+          0.8,
+          0.9,
+          1.0,
+          0.08
+        ],
+        "refraction": {
+          "amplitude_px": [
+            3.0,
+            2.0
+          ],
+          "cell_size_px": 36.0,
+          "seed": 3412674496726123527,
+          "hold_frames": 3,
+          "clock": "owner",
+          "edge": "clamp"
+        }
+      }
+    },
+    {
+      "id": "r.north-ten.eyebrow",
+      "content": {
+        "type": "text",
+        "text": "LIGHT STUDY / 01",
+        "font": "sans",
+        "size": 14.4,
+        "max_width": 409.6
+      },
+      "color": [
+        0.96,
+        0.98,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 115.2,
+        "y": 97.2,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.north-ten.title",
+      "content": {
+        "type": "text",
+        "text": "Northern drift",
+        "font": "sans",
+        "size": 30.6,
+        "max_width": 409.6
+      },
+      "color": [
+        0.96,
+        0.98,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 115.2,
+        "y": 136.8,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.north-ten.detail",
+      "content": {
+        "type": "text",
+        "text": "A quiet field in motion.",
+        "font": "sans",
+        "size": 15.12,
+        "max_width": 409.6
+      },
+      "color": [
+        0.96,
+        0.98,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 115.2,
+        "y": 223.2,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    }
+  ]
+}

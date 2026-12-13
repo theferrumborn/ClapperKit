@@ -1,0 +1,163 @@
+{
+  "format_version": 1,
+  "name": "Pure Rust / Native Motion",
+  "width": 640,
+  "height": 360,
+  "fps": { "numerator": 30, "denominator": 1 },
+  "background": "#0b0b0f",
+  "theme": {
+    "text": "#f5f5f0",
+    "accent": "#ffb76b",
+    "muted": "#8a8f98"
+  },
+  "font": {
+    "path": "assets/NotoSans-Regular.ttf",
+    "family": "Noto Sans"
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "duration_frames": 75,
+      "elements": [
+        {
+          "id": "intro-title",
+          "kind": "text",
+          "text": "PURE RUST",
+          "x": 48.0,
+          "y": 84.0,
+          "size": 68.0,
+          "max_width": 550.0,
+          "color": "text",
+          "enter": { "kind": "slide_up", "duration_frames": 18, "easing": "ease_out" }
+        },
+        {
+          "id": "intro-subtitle",
+          "kind": "text",
+          "text": "AGENT-NATIVE MOTION GRAPHICS",
+          "x": 50.0,
+          "y": 170.0,
+          "size": 18.0,
+          "max_width": 550.0,
+          "color": "muted",
+          "enter": { "kind": "fade", "delay_frames": 6, "duration_frames": 15 }
+        },
+        {
+          "id": "intro-rule",
+          "kind": "rect",
+          "x": 50.0,
+          "y": 212.0,
+          "width": 120.0,
+          "height": 5.0,
+          "radius": 2.5,
+          "color": "accent",
+          "enter": { "kind": "fade", "delay_frames": 8, "duration_frames": 10 },
+          "animate": [
+            {
+              "property": "x",
+              "from": 50.0,
+              "to": 310.0,
+              "start_frame": 12,
+              "end_frame": 62,
+              "easing": "ease_in_out"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "statement",
+      "duration_frames": 75,
+      "transition_frames": 15,
+      "elements": [
+        {
+          "id": "statement-1",
+          "kind": "text",
+          "text": "NO BROWSER.",
+          "x": 48.0,
+          "y": 76.0,
+          "size": 54.0,
+          "max_width": 550.0,
+          "color": "text",
+          "enter": { "kind": "slide_left", "duration_frames": 16, "easing": "ease_out" }
+        },
+        {
+          "id": "statement-2",
+          "kind": "text",
+          "text": "NO NODE.",
+          "x": 48.0,
+          "y": 145.0,
+          "size": 54.0,
+          "max_width": 550.0,
+          "color": "text",
+          "enter": {
+            "kind": "slide_left",
+            "delay_frames": 4,
+            "duration_frames": 16,
+            "easing": "ease_out"
+          }
+        },
+        {
+          "id": "statement-3",
+          "kind": "text",
+          "text": "JUST RUST.",
+          "x": 48.0,
+          "y": 214.0,
+          "size": 54.0,
+          "max_width": 550.0,
+          "color": "accent",
+          "enter": {
+            "kind": "slide_left",
+            "delay_frames": 8,
+            "duration_frames": 16,
+            "easing": "ease_out"
+          }
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "duration_frames": 60,
+      "transition_frames": 12,
+      "elements": [
+        {
+          "id": "outro-kicker",
+          "kind": "text",
+          "text": "HYPERFRAMES,",
+          "x": 48.0,
+          "y": 102.0,
+          "size": 36.0,
+          "max_width": 550.0,
+          "color": "muted",
+          "enter": { "kind": "fade", "duration_frames": 14 }
+        },
+        {
+          "id": "outro-title",
+          "kind": "text",
+          "text": "NATIVE.",
+          "x": 48.0,
+          "y": 158.0,
+          "size": 72.0,
+          "max_width": 550.0,
+          "color": "accent",
+          "enter": {
+            "kind": "scale_in",
+            "delay_frames": 4,
+            "duration_frames": 16,
+            "easing": "ease_out"
+          }
+        },
+        {
+          "id": "outro-rule",
+          "kind": "rect",
+          "x": 48.0,
+          "y": 258.0,
+          "width": 210.0,
+          "height": 4.0,
+          "radius": 2.0,
+          "color": "text",
+          "enter": { "kind": "fade", "delay_frames": 8, "duration_frames": 14 }
+        }
+      ]
+    }
+  ]
+}

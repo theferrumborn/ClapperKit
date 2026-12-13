@@ -1,0 +1,220 @@
+{
+  "version": 1,
+  "name": "Open horizons",
+  "width": 1920,
+  "height": 1080,
+  "fps_numerator": 30,
+  "fps_denominator": 1,
+  "duration_frames": 180,
+  "background": [
+    0.018,
+    0.03,
+    0.065,
+    1.0
+  ],
+  "fonts": [
+    {
+      "id": "body",
+      "path": "fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "commands": [
+    {
+      "op": "set_font",
+      "value": {
+        "font": "body",
+        "size": 24.0
+      }
+    },
+    {
+      "op": "set_text_align",
+      "value": "center"
+    },
+    {
+      "op": "set_fill",
+      "value": [
+        0.38,
+        0.76,
+        0.89,
+        1.0
+      ]
+    },
+    {
+      "op": "label_next_draw",
+      "value": {
+        "id": "eyebrow"
+      }
+    },
+    {
+      "op": "fill_text",
+      "value": {
+        "text": "RUSTVIDEO / EDITABLE CANVAS",
+        "x": 960.0,
+        "y": 345.0,
+        "max_width": 1500.0
+      }
+    },
+    {
+      "op": "set_font",
+      "value": {
+        "font": "body",
+        "size": 112.0
+      }
+    },
+    {
+      "op": "set_fill",
+      "value": [
+        0.96,
+        0.97,
+        0.99,
+        1.0
+      ]
+    },
+    {
+      "op": "label_next_draw",
+      "value": {
+        "id": "headline"
+      }
+    },
+    {
+      "op": "fill_text",
+      "value": {
+        "text": "Open horizons",
+        "x": 960.0,
+        "y": 478.0,
+        "max_width": 1600.0
+      }
+    },
+    {
+      "op": "set_font",
+      "value": {
+        "font": "body",
+        "size": 38.0
+      }
+    },
+    {
+      "op": "set_fill",
+      "value": [
+        0.68,
+        0.76,
+        0.86,
+        0.9
+      ]
+    },
+    {
+      "op": "label_next_draw",
+      "value": {
+        "id": "subtitle"
+      }
+    },
+    {
+      "op": "fill_text",
+      "value": {
+        "text": "Thoughtful stories, made to move.",
+        "x": 960.0,
+        "y": 556.0,
+        "max_width": 1400.0
+      }
+    }
+  ],
+  "named_motions": [
+    {
+      "draw_name": "eyebrow",
+      "start_frame": 0,
+      "end_frame": 180,
+      "tracks": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 12,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "draw_name": "headline",
+      "start_frame": 0,
+      "end_frame": 180,
+      "tracks": [
+        {
+          "property": "y",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 510.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 24,
+              "value": 478.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        },
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 24,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "draw_name": "subtitle",
+      "start_frame": 0,
+      "end_frame": 180,
+      "tracks": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 12,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 36,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

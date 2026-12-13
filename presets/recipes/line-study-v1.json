@@ -1,0 +1,286 @@
+{
+  "authoring_version": 1,
+  "id": "line-study",
+  "revision": 1,
+  "name": "Line Study",
+  "description": "Original vector-stroke reveal with replaceable SVG geometry, text and color.",
+  "parameters": {},
+  "required_capabilities": [
+    "vectors",
+    "text",
+    "svg",
+    "color_tokens",
+    "content_substitution",
+    "transform_tracks"
+  ],
+  "background": {
+    "type": "token",
+    "name": "background"
+  },
+  "nodes": [
+    {
+      "type": "layer",
+      "layer": {
+        "role": "eyebrow",
+        "content": {
+          "type": "text",
+          "text": {
+            "type": "slot",
+            "name": "eyebrow"
+          },
+          "font": "sans",
+          "size": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.035
+          },
+          "max_width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.39
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "accent"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.07
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.1
+          }
+        },
+        "animations": []
+      }
+    },
+    {
+      "type": "group",
+      "role": "headline",
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "at": {
+                "type": "frame",
+                "frame": 0
+              },
+              "value": {
+                "type": "literal",
+                "value": 0
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "title_in"
+              },
+              "value": {
+                "type": "literal",
+                "value": 1
+              }
+            }
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "type": "layer",
+          "layer": {
+            "role": "title",
+            "content": {
+              "type": "text",
+              "text": {
+                "type": "slot",
+                "name": "title"
+              },
+              "font": "sans",
+              "size": {
+                "type": "canvas",
+                "axis": "height",
+                "fraction": 0.08
+              },
+              "max_width": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.4
+              }
+            },
+            "color": {
+              "type": "token",
+              "name": "primary"
+            },
+            "transform": {
+              "x": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.07
+              },
+              "y": {
+                "type": "canvas",
+                "axis": "height",
+                "fraction": 0.22
+              }
+            },
+            "animations": []
+          }
+        },
+        {
+          "type": "layer",
+          "layer": {
+            "role": "subtitle",
+            "content": {
+              "type": "text",
+              "text": {
+                "type": "slot",
+                "name": "subtitle"
+              },
+              "font": "sans",
+              "size": {
+                "type": "canvas",
+                "axis": "height",
+                "fraction": 0.037
+              },
+              "max_width": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.38
+              }
+            },
+            "color": {
+              "type": "token",
+              "name": "muted"
+            },
+            "transform": {
+              "x": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.07
+              },
+              "y": {
+                "type": "canvas",
+                "axis": "height",
+                "fraction": 0.52
+              }
+            },
+            "animations": []
+          }
+        }
+      ]
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "drawing",
+        "content": {
+          "type": "vector",
+          "shape": {
+            "source": {
+              "type": "svg_path",
+              "asset": "drawing",
+              "path_id": "trace"
+            },
+            "fill": false,
+            "stroke": {
+              "width": 4,
+              "line_cap": "round",
+              "line_join": "round"
+            },
+            "reveal": {
+              "keyframes": [
+                {
+                  "frame": 10,
+                  "range": {
+                    "start": 0,
+                    "end": 0
+                  }
+                },
+                {
+                  "frame": 150,
+                  "range": {
+                    "start": 0,
+                    "end": 1
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "accent"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.52
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.28
+          },
+          "scale_x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.0015625
+          },
+          "scale_y": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.0015625
+          }
+        },
+        "animations": []
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "footer",
+        "content": {
+          "type": "text",
+          "text": {
+            "type": "slot",
+            "name": "footer"
+          },
+          "font": "sans",
+          "size": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.028
+          },
+          "max_width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.82
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "muted"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.07
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.91
+          }
+        },
+        "animations": []
+      }
+    }
+  ]
+}

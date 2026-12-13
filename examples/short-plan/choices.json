@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entry": "door",
+  "links": {
+    "door": [
+      {
+        "id": "A",
+        "action": "Sınav servisine bin",
+        "to": "bus"
+      },
+      {
+        "id": "B",
+        "action": "Prova minibüsüne yetiş",
+        "to": "stage"
+      }
+    ]
+  }
+}

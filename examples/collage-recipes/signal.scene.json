@@ -1,0 +1,646 @@
+{
+  "schema_version": 35,
+  "name": "PAPER / SIGNAL",
+  "width": 640,
+  "height": 360,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "duration_frames": 300,
+  "seed": 42,
+  "background": [
+    0.1,
+    0.14,
+    0.22,
+    1.0
+  ],
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "assets": [
+    {
+      "id": "cut-a",
+      "path": "assets/cutout-c.png",
+      "kind": "png"
+    },
+    {
+      "id": "cut-b",
+      "path": "assets/cutout-a.png",
+      "kind": "png"
+    }
+  ],
+  "layers": [
+    {
+      "id": "r.signal.title",
+      "content": {
+        "type": "text",
+        "text": "PAPER / SIGNAL",
+        "font": "sans",
+        "size": 34.0,
+        "max_width": 580.0
+      },
+      "color": [
+        0.95,
+        0.9,
+        0.7,
+        1.0
+      ],
+      "transform": {
+        "x": 32.0,
+        "y": 20.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.signal.subtitle",
+      "content": {
+        "type": "text",
+        "text": "FRAGMENTS FROM AN IMAGINARY TRANSMISSION",
+        "font": "sans",
+        "size": 11.0,
+        "max_width": 580.0
+      },
+      "color": [
+        0.95,
+        0.9,
+        0.7,
+        1.0
+      ],
+      "transform": {
+        "x": 34.0,
+        "y": 68.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.signal.paper",
+      "content": {
+        "type": "rect",
+        "width": 540.0,
+        "height": 195.0,
+        "radius": 3.0
+      },
+      "color": [
+        0.84,
+        0.81,
+        0.69,
+        1.0
+      ],
+      "transform": {
+        "x": 50.0,
+        "y": 105.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.signal.a",
+      "content": {
+        "type": "composition",
+        "composition": "c.r.signal.a"
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 85.0,
+        "y": 108.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 85.0,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 24,
+              "value": 106.16792308176271,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 60,
+              "value": 69.48507364880379,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 96,
+              "value": 85.0,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 144,
+              "value": 100.84361262909982,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 192,
+              "value": 64.41599279374307,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 240,
+              "value": 92.89150739380436,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 280,
+              "value": 85.0,
+              "easing": {
+                "type": "step"
+              }
+            }
+          ]
+        },
+        {
+          "property": "y",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 108.0,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 24,
+              "value": 105.28459665996249,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 60,
+              "value": 111.95756959278862,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 96,
+              "value": 108.0,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 144,
+              "value": 105.6858617967294,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 192,
+              "value": 113.6349827175664,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 240,
+              "value": 106.63549109952561,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 280,
+              "value": 108.0,
+              "easing": {
+                "type": "step"
+              }
+            }
+          ]
+        },
+        {
+          "property": "rotation_degrees",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 24,
+              "value": 8.0,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 60,
+              "value": -6.0,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 96,
+              "value": 0.0,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 144,
+              "value": 6.0,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 192,
+              "value": -8.0,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 240,
+              "value": 3.0,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 280,
+              "value": 0.0,
+              "easing": {
+                "type": "step"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.signal.b",
+      "content": {
+        "type": "composition",
+        "composition": "c.r.signal.b"
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 358.0,
+        "y": 108.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 358.0,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 18,
+              "value": 352.80719798391897,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 54,
+              "value": 363.5254965418034,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 90,
+              "value": 358.0,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 138,
+              "value": 354.64878686259357,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 186,
+              "value": 365.7225792319674,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 234,
+              "value": 355.22635114254075,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 276,
+              "value": 358.0,
+              "easing": {
+                "type": "step"
+              }
+            }
+          ]
+        },
+        {
+          "property": "y",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 108.0,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 18,
+              "value": 132.01919442925345,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 54,
+              "value": 92.56724521827968,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 90,
+              "value": 108.0,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 138,
+              "value": 121.24459999802018,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 186,
+              "value": 87.56197176261952,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 234,
+              "value": 118.57308879992671,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 276,
+              "value": 108.0,
+              "easing": {
+                "type": "step"
+              }
+            }
+          ]
+        },
+        {
+          "property": "rotation_degrees",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 18,
+              "value": -9.0,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 54,
+              "value": 6.0,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 90,
+              "value": 0.0,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 138,
+              "value": -5.0,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 186,
+              "value": 8.0,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 234,
+              "value": -4.0,
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "frame": 276,
+              "value": 0.0,
+              "easing": {
+                "type": "step"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.signal.footer",
+      "content": {
+        "type": "text",
+        "text": "PAPER PIVOT / ORIGINAL CUTOUT STUDY",
+        "font": "sans",
+        "size": 11.0,
+        "max_width": 580.0
+      },
+      "color": [
+        0.95,
+        0.9,
+        0.7,
+        1.0
+      ],
+      "transform": {
+        "x": 34.0,
+        "y": 324.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    }
+  ],
+  "compositions": [
+    {
+      "id": "c.r.signal.a",
+      "width": 640,
+      "height": 360,
+      "duration_frames": 300,
+      "seed": 15582513397715823236,
+      "background": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layers": [
+        {
+          "id": "r.signal.a.cut",
+          "content": {
+            "type": "image",
+            "asset": "cut-a",
+            "width": 190.0,
+            "height": 190.0
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        }
+      ]
+    },
+    {
+      "id": "c.r.signal.b",
+      "width": 640,
+      "height": 360,
+      "duration_frames": 300,
+      "seed": 15675799692379669359,
+      "background": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layers": [
+        {
+          "id": "r.signal.b.cut",
+          "content": {
+            "type": "image",
+            "asset": "cut-b",
+            "width": 190.0,
+            "height": 190.0
+          },
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "rotation_degrees": 0.0,
+            "opacity": 1.0
+          },
+          "animations": [],
+          "start_frame": 0,
+          "end_frame": null
+        }
+      ]
+    }
+  ]
+}

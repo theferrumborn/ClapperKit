@@ -1,0 +1,145 @@
+[
+  {
+    "accent": [
+      251,
+      168,
+      81,
+      255
+    ],
+    "background": [
+      19,
+      35,
+      48,
+      255
+    ],
+    "captions": [
+      "01 / CUT THE APERTURE",
+      "02 / KEEP THE LIGHT EDGE",
+      "03 / COMPARE THE READINGS",
+      "04 / READY FOR THE FIELD"
+    ],
+    "cutouts": [
+      "Lens carrier / open bore",
+      "Leaf sampler / clear slot"
+    ],
+    "id": "scene",
+    "ink": [
+      250,
+      241,
+      217,
+      255
+    ],
+    "labels": [
+      "Dawn",
+      "Noon",
+      "Dusk",
+      "Night"
+    ],
+    "muted": [
+      172,
+      192,
+      195,
+      255
+    ],
+    "name": "Open optics / original cutout field notes",
+    "outline": [
+      255,
+      252,
+      241,
+      255
+    ],
+    "secondary": [
+      77,
+      188,
+      181,
+      255
+    ],
+    "seed": 2026103041,
+    "size": [
+      1920,
+      1080
+    ],
+    "subtitle": "Two original aperture cuts. Four invented link readings.",
+    "title": "OPEN OPTICS / FIELD NOTES",
+    "unit": "LINK RELIABILITY / FICTIONAL TEST (%)",
+    "values": [
+      38,
+      56,
+      73,
+      88
+    ]
+  },
+  {
+    "accent": [
+      55,
+      143,
+      117,
+      255
+    ],
+    "background": [
+      239,
+      245,
+      229,
+      255
+    ],
+    "captions": [
+      "01 / OPEN THE SEED CASE",
+      "02 / FOLLOW THE CUT EDGE",
+      "03 / READ FIVE SEED BEDS",
+      "04 / KEEP THE GROWTH RECORD"
+    ],
+    "cutouts": [
+      "Open seed case",
+      "Reed window",
+      "Water marker"
+    ],
+    "id": "alternate",
+    "ink": [
+      24,
+      56,
+      48,
+      255
+    ],
+    "labels": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "muted": [
+      90,
+      116,
+      102,
+      255
+    ],
+    "name": "Reed nursery / original portrait survey",
+    "outline": [
+      24,
+      56,
+      48,
+      255
+    ],
+    "secondary": [
+      232,
+      171,
+      89,
+      255
+    ],
+    "seed": 2026110219,
+    "size": [
+      720,
+      960
+    ],
+    "subtitle": "Three original cuts. Five invented nursery readings.",
+    "title": "REED NURSERY / SURVEY",
+    "unit": "GERMINATION / FICTIONAL SURVEY (%)",
+    "values": [
+      26,
+      48,
+      67,
+      79,
+      91
+    ]
+  }
+]

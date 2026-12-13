@@ -1,0 +1,28 @@
+[package]
+name = "rve-motion"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+description = "Agent-native compact motion-graphics composition compiler for the Rust Video Engine"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+serde_json.workspace = true
+rve-scene = { version = "0.1.0", path = "../../crates/scene" }
+rve-graphics = { version = "0.1.0", path = "../../crates/graphics" }
+rve-render = { version = "0.1.0", path = "../../crates/render" }
+rve-audio = { version = "0.1.0", path = "../../crates/audio" }
+rve-project = { version = "0.1.0", path = "../../crates/project" }
+rve-import3d = { version = "0.1.0", path = "../../crates/import3d" }
+ttf-parser = { version = "0.25.1", default-features = false, features = ["std"] }
+
+[target.'cfg(unix)'.dependencies]
+nix = { version = "0.31.3", default-features = false, features = ["fs"] }
+
+[dev-dependencies]
+syn = { version = "=2.0.119", features = ["full"] }
+
+[lints]
+workspace = true

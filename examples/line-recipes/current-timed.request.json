@@ -1,0 +1,76 @@
+{
+  "authoring_version": 1,
+  "recipe": {
+    "id": "line-study",
+    "revision": 1
+  },
+  "instance_id": "current",
+  "name": "Current line study",
+  "canvas": {
+    "width": 720,
+    "height": 480,
+    "fps": {
+      "numerator": 30,
+      "denominator": 1
+    }
+  },
+  "timeline": {
+    "duration_frames": 300,
+    "events": {
+      "title_in": 50,
+      "draw_start": 60,
+      "draw_end": 220
+    }
+  },
+  "content": {
+    "text": {
+      "eyebrow": "FIELD / 02",
+      "title": "READ THE\nCURRENT",
+      "subtitle": "An invented flowing signal.",
+      "footer": "LINE STUDY / ORIGINAL GEOMETRY"
+    },
+    "items": {}
+  },
+  "theme": {
+    "background": [
+      0.96,
+      0.93,
+      0.85,
+      1
+    ],
+    "accent": [
+      0.78,
+      0.22,
+      0.16,
+      1
+    ],
+    "primary": [
+      0.12,
+      0.15,
+      0.2,
+      1
+    ],
+    "muted": [
+      0.35,
+      0.39,
+      0.4,
+      1
+    ]
+  },
+  "parameters": {},
+  "seed": 414,
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "assets": [
+    {
+      "id": "drawing",
+      "path": "assets/current.svg",
+      "kind": "svg"
+    }
+  ]
+}

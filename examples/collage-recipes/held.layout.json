@@ -1,0 +1,7 @@
+{
+  "version":1,
+  "cutouts":[
+    {"role":"left","asset":"cut-a","x":95,"y":105,"width":100,"height":100,"pivot_x":20,"pivot_y":85,"poses":[{"event":"start","rotation_degrees":-37.25},{"event":"left_1","rotation_degrees":122.5},{"event":"left_2","rotation_degrees":-14.75}]},
+    {"role":"right","asset":"cut-b","x":355,"y":115,"width":110,"height":90,"pivot_x":90,"pivot_y":20,"poses":[{"event":"start","rotation_degrees":17.125},{"event":"right_1","rotation_degrees":-53.75},{"event":"right_2","rotation_degrees":81.5}]}
+  ]
+}

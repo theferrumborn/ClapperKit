@@ -1,0 +1,416 @@
+{
+  "schema_version": 35,
+  "name": "Original asset and light study",
+  "width": 1920,
+  "height": 1080,
+  "fps": {
+    "numerator": 60,
+    "denominator": 1
+  },
+  "duration_frames": 180,
+  "seed": 2026,
+  "background": [
+    0.035,
+    0.055,
+    0.105,
+    1.0
+  ],
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "assets": [
+    {
+      "id": "landscape",
+      "path": "assets/landscape.svg",
+      "kind": "svg"
+    },
+    {
+      "id": "orbit",
+      "path": "assets/orbit.png",
+      "kind": "png"
+    }
+  ],
+  "layers": [
+    {
+      "id": "light-panel",
+      "content": {
+        "type": "rect",
+        "width": 550.0,
+        "height": 590.0,
+        "radius": 42.0
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 1250.0,
+        "y": 300.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 0.85
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null,
+      "gradient": {
+        "type": "linear",
+        "start": [
+          0.0,
+          0.0
+        ],
+        "end": [
+          550.0,
+          590.0
+        ],
+        "stops": [
+          {
+            "offset": 0.0,
+            "color": [
+              0.37,
+              0.16,
+              0.9,
+              0.6
+            ]
+          },
+          {
+            "offset": 0.5,
+            "color": [
+              0.05,
+              0.78,
+              0.85,
+              0.85
+            ]
+          },
+          {
+            "offset": 1.0,
+            "color": [
+              0.94,
+              0.2,
+              0.42,
+              0.45
+            ]
+          }
+        ]
+      },
+      "mask": {
+        "content": {
+          "type": "circle",
+          "radius": 265.0
+        },
+        "transform": {
+          "x": 1525.0,
+          "y": 595.0,
+          "scale_x": 1.0,
+          "scale_y": 1.0,
+          "rotation_degrees": 0.0,
+          "opacity": 1.0
+        },
+        "animations": [],
+        "invert": false
+      },
+      "effects": [
+        {
+          "type": "blur",
+          "sigma": 1.0
+        },
+        {
+          "type": "glow",
+          "sigma": 8.0,
+          "color": [
+            0.2,
+            0.38,
+            1.0,
+            0.5
+          ],
+          "intensity": 0.7
+        }
+      ]
+    },
+    {
+      "id": "landscape",
+      "content": {
+        "type": "svg",
+        "asset": "landscape",
+        "width": 1050.0,
+        "height": 590.0
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 80.0,
+        "y": 300.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null,
+      "mask": {
+        "content": {
+          "type": "rect",
+          "width": 1050.0,
+          "height": 590.0,
+          "radius": 18.0
+        },
+        "transform": {
+          "x": 80.0,
+          "y": 300.0,
+          "scale_x": 1.0,
+          "scale_y": 1.0,
+          "rotation_degrees": 0.0,
+          "opacity": 1.0
+        },
+        "animations": [
+          {
+            "property": "scale_x",
+            "keyframes": [
+              {
+                "frame": 0,
+                "value": 0.01,
+                "easing": {
+                  "type": "cubic_bezier",
+                  "x1": 0.2,
+                  "y1": 0.8,
+                  "x2": 0.2,
+                  "y2": 1.0
+                }
+              },
+              {
+                "frame": 60,
+                "value": 1.0,
+                "easing": {
+                  "type": "linear"
+                }
+              }
+            ]
+          }
+        ],
+        "invert": false
+      },
+      "effects": [
+        {
+          "type": "glow",
+          "sigma": 3.0,
+          "color": [
+            0.2,
+            0.75,
+            1.0,
+            0.6
+          ],
+          "intensity": 0.7
+        }
+      ]
+    },
+    {
+      "id": "orbit",
+      "content": {
+        "type": "image",
+        "asset": "orbit",
+        "width": 140.0,
+        "height": 140.0
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 1525.0,
+        "y": 555.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "rotation_degrees",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 180,
+              "value": 360.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null,
+      "effects": [
+        {
+          "type": "glow",
+          "sigma": 4.0,
+          "color": [
+            0.1,
+            1.0,
+            0.8,
+            0.8
+          ],
+          "intensity": 1.2
+        }
+      ]
+    },
+    {
+      "id": "accent",
+      "content": {
+        "type": "rect",
+        "width": 300.0,
+        "height": 10.0,
+        "radius": 5.0
+      },
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 80.0,
+        "y": 244.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null,
+      "gradient": {
+        "type": "linear",
+        "start": [
+          0.0,
+          0.0
+        ],
+        "end": [
+          300.0,
+          0.0
+        ],
+        "stops": [
+          {
+            "offset": 0.0,
+            "color": [
+              0.15,
+              1.0,
+              0.8,
+              1.0
+            ]
+          },
+          {
+            "offset": 1.0,
+            "color": [
+              0.65,
+              0.3,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "title",
+      "content": {
+        "type": "text",
+        "text": "RUST / MOTION",
+        "font": "sans",
+        "size": 78.0,
+        "max_width": 1740.0
+      },
+      "color": [
+        0.92,
+        0.97,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 80.0,
+        "y": 66.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "subtitle",
+      "content": {
+        "type": "text",
+        "text": "SVG + PNG  /  LINEAR LIGHT  /  METAL GPU",
+        "font": "sans",
+        "size": 29.0,
+        "max_width": 1740.0
+      },
+      "color": [
+        0.3,
+        0.91,
+        0.82,
+        1.0
+      ],
+      "transform": {
+        "x": 84.0,
+        "y": 182.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "footer",
+      "content": {
+        "type": "text",
+        "text": "ORIGINAL ASSETS  /  IMMUTABLE INPUTS  /  YOUR TIMELINE",
+        "font": "sans",
+        "size": 23.0,
+        "max_width": 1700.0
+      },
+      "color": [
+        0.7,
+        0.78,
+        0.9,
+        1.0
+      ],
+      "transform": {
+        "x": 84.0,
+        "y": 978.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    }
+  ]
+}

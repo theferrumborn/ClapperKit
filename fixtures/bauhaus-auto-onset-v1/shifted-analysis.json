@@ -1,0 +1,133 @@
+{
+  "analysis_version": 3,
+  "analyzed_samples": 480000,
+  "channels": 1,
+  "complete": true,
+  "content_hash": "0e50d791b5f5f7df9f747bd70696838879c318088d080542eb1acec0263257a2",
+  "events": [
+    {
+      "frame": 40,
+      "frame_minus_sample": {
+        "denominator": 30,
+        "negative": false,
+        "numerator": "0"
+      },
+      "sample": 64000,
+      "strength": 0.001517890094991875,
+      "within_scene": true
+    },
+    {
+      "frame": 100,
+      "frame_minus_sample": {
+        "denominator": 30,
+        "negative": false,
+        "numerator": "7680"
+      },
+      "sample": 159744,
+      "strength": 0.0007486372669873038,
+      "within_scene": true
+    },
+    {
+      "frame": 160,
+      "frame_minus_sample": {
+        "denominator": 30,
+        "negative": false,
+        "numerator": "0"
+      },
+      "sample": 256000,
+      "strength": 0.001517890094991875,
+      "within_scene": true
+    },
+    {
+      "frame": 220,
+      "frame_minus_sample": {
+        "denominator": 30,
+        "negative": false,
+        "numerator": "7680"
+      },
+      "sample": 351744,
+      "strength": 0.0007486372669873038,
+      "within_scene": true
+    }
+  ],
+  "fft_size": 1024,
+  "hop_samples": 512,
+  "method": "overlapping_channel_max_spectral_flux",
+  "recipe_event_clock": {
+    "duration_frames": 300,
+    "fps": {
+      "denominator": 1,
+      "numerator": 30
+    },
+    "kind": "root_frames"
+  },
+  "recipe_event_source": "spectral_local_peaks",
+  "recipe_events": {
+    "beat1": 40,
+    "beat2": 100,
+    "beat3": 160,
+    "beat4": 220
+  },
+  "refractory_samples": 6000,
+  "rounding": "nearest",
+  "sample_rate": 48000,
+  "scope": "root mixed channels; suggested window centers are not sample-exact onsets, beats or lyric alignment",
+  "spectral_peaks": {
+    "analysis_complete": true,
+    "events": [
+      {
+        "frame": 40,
+        "frame_minus_sample": {
+          "denominator": 30,
+          "negative": false,
+          "numerator": "0"
+        },
+        "sample": 64000,
+        "strength": 0.001517890094991875,
+        "within_scene": true
+      },
+      {
+        "frame": 100,
+        "frame_minus_sample": {
+          "denominator": 30,
+          "negative": false,
+          "numerator": "7680"
+        },
+        "sample": 159744,
+        "strength": 0.0007486372669873038,
+        "within_scene": true
+      },
+      {
+        "frame": 160,
+        "frame_minus_sample": {
+          "denominator": 30,
+          "negative": false,
+          "numerator": "0"
+        },
+        "sample": 256000,
+        "strength": 0.001517890094991875,
+        "within_scene": true
+      },
+      {
+        "frame": 220,
+        "frame_minus_sample": {
+          "denominator": 30,
+          "negative": false,
+          "numerator": "7680"
+        },
+        "sample": 351744,
+        "strength": 0.0007486372669873038,
+        "within_scene": true
+      }
+    ],
+    "input_truncated": false,
+    "radius_samples": 2000,
+    "refractory_filtered": true,
+    "scope": "local maxima among stored threshold crossings; approximate window centers, not beats",
+    "version": 1
+  },
+  "threshold": 0.0001,
+  "total_events": 4,
+  "total_samples": 480000,
+  "truncated": false
+}

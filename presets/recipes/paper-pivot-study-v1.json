@@ -1,0 +1,1825 @@
+{
+  "authoring_version": 1,
+  "id": "paper-pivot-study",
+  "revision": 1,
+  "name": "Paper Pivot Study",
+  "description": "Replaceable cutouts with independent held rotations around request-defined local anchors.",
+  "parameters": {
+    "a_pivot_x": {
+      "default": 95,
+      "minimum": 0,
+      "maximum": 190
+    },
+    "a_pivot_y": {
+      "default": 95,
+      "minimum": 0,
+      "maximum": 190
+    },
+    "b_pivot_x": {
+      "default": 95,
+      "minimum": 0,
+      "maximum": 190
+    },
+    "b_pivot_y": {
+      "default": 95,
+      "minimum": 0,
+      "maximum": 190
+    }
+  },
+  "required_capabilities": [
+    "shapes",
+    "text",
+    "images",
+    "nested_composition",
+    "color_tokens",
+    "content_substitution",
+    "transform_tracks"
+  ],
+  "background": {
+    "type": "token",
+    "name": "background"
+  },
+  "nodes": [
+    {
+      "type": "layer",
+      "layer": {
+        "role": "title",
+        "content": {
+          "type": "text",
+          "text": {
+            "type": "slot",
+            "name": "title"
+          },
+          "font": "sans",
+          "size": {
+            "type": "literal",
+            "value": 34
+          },
+          "max_width": {
+            "type": "literal",
+            "value": 580
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "ink"
+        },
+        "transform": {
+          "x": {
+            "type": "literal",
+            "value": 32
+          },
+          "y": {
+            "type": "literal",
+            "value": 20
+          }
+        },
+        "animations": []
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "subtitle",
+        "content": {
+          "type": "text",
+          "text": {
+            "type": "slot",
+            "name": "subtitle"
+          },
+          "font": "sans",
+          "size": {
+            "type": "literal",
+            "value": 11
+          },
+          "max_width": {
+            "type": "literal",
+            "value": 580
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "ink"
+        },
+        "transform": {
+          "x": {
+            "type": "literal",
+            "value": 34
+          },
+          "y": {
+            "type": "literal",
+            "value": 68
+          }
+        },
+        "animations": []
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "paper",
+        "content": {
+          "type": "rect",
+          "width": {
+            "type": "literal",
+            "value": 540
+          },
+          "height": {
+            "type": "literal",
+            "value": 195
+          },
+          "radius": {
+            "type": "literal",
+            "value": 3
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "paper"
+        },
+        "transform": {
+          "x": {
+            "type": "literal",
+            "value": 50
+          },
+          "y": {
+            "type": "literal",
+            "value": 105
+          }
+        },
+        "animations": []
+      }
+    },
+    {
+      "type": "group",
+      "role": "a",
+      "transform": {
+        "x": {
+          "type": "literal",
+          "value": 85
+        },
+        "y": {
+          "type": "literal",
+          "value": 108
+        }
+      },
+      "animations": [
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "at": {
+                "type": "frame",
+                "frame": 0
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 85
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "a_1"
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 85
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0.009731931258429638
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0.13917310096006544
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "a_2"
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 85
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0.00547810463172671
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": -0.10452846326765346
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "a_3"
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 85
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "a_4"
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 85
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0.00547810463172671
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0.10452846326765346
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "a_5"
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 85
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0.009731931258429638
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": -0.13917310096006544
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "a_6"
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 85
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0.0013704652454261668
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0.05233595624294383
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "a_7"
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 85
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            }
+          ]
+        },
+        {
+          "property": "y",
+          "keyframes": [
+            {
+              "at": {
+                "type": "frame",
+                "frame": 0
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 108
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "a_1"
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 108
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": -0.13917310096006544
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0.009731931258429638
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "a_2"
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 108
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0.10452846326765346
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0.00547810463172671
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "a_3"
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 108
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "a_4"
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 108
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": -0.10452846326765346
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0.00547810463172671
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "a_5"
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 108
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0.13917310096006544
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0.009731931258429638
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "a_6"
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 108
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": -0.05233595624294383
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0.0013704652454261668
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "a_7"
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 108
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "a_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            }
+          ]
+        },
+        {
+          "property": "rotation_degrees",
+          "keyframes": [
+            {
+              "at": {
+                "type": "frame",
+                "frame": 0
+              },
+              "value": {
+                "type": "literal",
+                "value": 0
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "a_1"
+              },
+              "value": {
+                "type": "literal",
+                "value": 8
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "a_2"
+              },
+              "value": {
+                "type": "literal",
+                "value": -6
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "a_3"
+              },
+              "value": {
+                "type": "literal",
+                "value": 0
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "a_4"
+              },
+              "value": {
+                "type": "literal",
+                "value": 6
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "a_5"
+              },
+              "value": {
+                "type": "literal",
+                "value": -8
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "a_6"
+              },
+              "value": {
+                "type": "literal",
+                "value": 3
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "a_7"
+              },
+              "value": {
+                "type": "literal",
+                "value": 0
+              },
+              "easing": {
+                "type": "step"
+              }
+            }
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "type": "layer",
+          "layer": {
+            "role": "cut",
+            "content": {
+              "type": "image",
+              "asset": "cut-a",
+              "width": {
+                "type": "literal",
+                "value": 190
+              },
+              "height": {
+                "type": "literal",
+                "value": 190
+              }
+            },
+            "color": {
+              "type": "token",
+              "name": "image"
+            },
+            "transform": {},
+            "animations": []
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "role": "b",
+      "transform": {
+        "x": {
+          "type": "literal",
+          "value": 358
+        },
+        "y": {
+          "type": "literal",
+          "value": 108
+        }
+      },
+      "animations": [
+        {
+          "property": "x",
+          "keyframes": [
+            {
+              "at": {
+                "type": "frame",
+                "frame": 0
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 358
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "b_1"
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 358
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0.01231165940486223
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": -0.15643446504023087
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "b_2"
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 358
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0.00547810463172671
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0.10452846326765346
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "b_3"
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 358
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "b_4"
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 358
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0.003805301908254455
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": -0.08715574274765817
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "b_5"
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 358
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0.009731931258429638
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0.13917310096006544
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "b_6"
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 358
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0.0024359497401758023
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": -0.0697564737441253
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "b_7"
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 358
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            }
+          ]
+        },
+        {
+          "property": "y",
+          "keyframes": [
+            {
+              "at": {
+                "type": "frame",
+                "frame": 0
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 108
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "b_1"
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 108
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0.15643446504023087
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0.01231165940486223
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "b_2"
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 108
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": -0.10452846326765346
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0.00547810463172671
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "b_3"
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 108
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "b_4"
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 108
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0.08715574274765817
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0.003805301908254455
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "b_5"
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 108
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": -0.13917310096006544
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0.009731931258429638
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "b_6"
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 108
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0.0697564737441253
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0.0024359497401758023
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "b_7"
+              },
+              "value": {
+                "type": "add",
+                "left": {
+                  "type": "literal",
+                  "value": 108
+                },
+                "right": {
+                  "type": "add",
+                  "left": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_x"
+                    }
+                  },
+                  "right": {
+                    "type": "multiply",
+                    "left": {
+                      "type": "literal",
+                      "value": 0
+                    },
+                    "right": {
+                      "type": "parameter",
+                      "name": "b_pivot_y"
+                    }
+                  }
+                }
+              },
+              "easing": {
+                "type": "step"
+              }
+            }
+          ]
+        },
+        {
+          "property": "rotation_degrees",
+          "keyframes": [
+            {
+              "at": {
+                "type": "frame",
+                "frame": 0
+              },
+              "value": {
+                "type": "literal",
+                "value": 0
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "b_1"
+              },
+              "value": {
+                "type": "literal",
+                "value": -9
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "b_2"
+              },
+              "value": {
+                "type": "literal",
+                "value": 6
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "b_3"
+              },
+              "value": {
+                "type": "literal",
+                "value": 0
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "b_4"
+              },
+              "value": {
+                "type": "literal",
+                "value": -5
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "b_5"
+              },
+              "value": {
+                "type": "literal",
+                "value": 8
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "b_6"
+              },
+              "value": {
+                "type": "literal",
+                "value": -4
+              },
+              "easing": {
+                "type": "step"
+              }
+            },
+            {
+              "at": {
+                "type": "event",
+                "name": "b_7"
+              },
+              "value": {
+                "type": "literal",
+                "value": 0
+              },
+              "easing": {
+                "type": "step"
+              }
+            }
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "type": "layer",
+          "layer": {
+            "role": "cut",
+            "content": {
+              "type": "image",
+              "asset": "cut-b",
+              "width": {
+                "type": "literal",
+                "value": 190
+              },
+              "height": {
+                "type": "literal",
+                "value": 190
+              }
+            },
+            "color": {
+              "type": "token",
+              "name": "image"
+            },
+            "transform": {},
+            "animations": []
+          }
+        }
+      ]
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "footer",
+        "content": {
+          "type": "text",
+          "text": {
+            "type": "slot",
+            "name": "footer"
+          },
+          "font": "sans",
+          "size": {
+            "type": "literal",
+            "value": 11
+          },
+          "max_width": {
+            "type": "literal",
+            "value": 580
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "ink"
+        },
+        "transform": {
+          "x": {
+            "type": "literal",
+            "value": 34
+          },
+          "y": {
+            "type": "literal",
+            "value": 324
+          }
+        },
+        "animations": []
+      }
+    }
+  ]
+}

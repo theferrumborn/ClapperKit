@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "captions": [
+    {"role":"first","slot":"a","start_event":"a_in","settle_event":"a_settle","out_event":"a_out","end_event":"a_end"},
+    {"role":"second","slot":"b","start_event":"b_in","settle_event":"b_settle","out_event":"b_out","end_event":"b_end"},
+    {"role":"third","slot":"c","start_event":"c_in","settle_event":"c_settle","out_event":"c_out","end_event":"c_end"},
+    {"role":"fourth","slot":"d","start_event":"d_in","settle_event":"d_settle","out_event":"d_out","end_event":"d_end"}
+  ],
+  "x":0.08,"y":0.65,"width":0.84,"height":0.22,
+  "padding_x":0.04,"padding_y":0.035,"font_size":0.045,"radius":0.015,
+  "entrance_distance":0.08,"exit_distance":0.04
+}

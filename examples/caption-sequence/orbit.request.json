@@ -1,0 +1,77 @@
+{
+  "authoring_version": 1,
+  "recipe": {
+    "id": "caption-sequence",
+    "revision": 1
+  },
+  "instance_id": "orbit",
+  "name": "Orbit caption sequence",
+  "canvas": {
+    "width": 360,
+    "height": 640,
+    "fps": {
+      "numerator": 30,
+      "denominator": 1
+    }
+  },
+  "timeline": {
+    "duration_frames": 180,
+    "events": {
+      "one_in": 0,
+      "one_settle": 8,
+      "one_out": 30,
+      "one_end": 44,
+      "two_in": 45,
+      "two_settle": 58,
+      "two_out": 101,
+      "two_end": 119,
+      "three_in": 120,
+      "three_settle": 136,
+      "three_out": 167,
+      "three_end": 179
+    }
+  },
+  "content": {
+    "text": {
+      "one": "SMALL STEPS\nCHANGE ORBITS",
+      "two": "NOTICE THE\nNEXT OPENING",
+      "three": "KEEP YOUR\nSIGNAL CLEAR"
+    }
+  },
+  "theme": {
+    "background": [
+      0.06,
+      0.025,
+      0.09,
+      1
+    ],
+    "panel": [
+      0.16,
+      0.08,
+      0.21,
+      1
+    ],
+    "accent": [
+      1,
+      0.55,
+      0.32,
+      1
+    ],
+    "ink": [
+      1,
+      0.95,
+      0.88,
+      1
+    ]
+  },
+  "parameters": {},
+  "seed": 71,
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "assets": []
+}

@@ -1,0 +1,695 @@
+{
+  "authoring_version": 1,
+  "id": "modular-tempo",
+  "revision": 1,
+  "name": "Modular Tempo",
+  "description": "Original typographic poster with an editable finite family of signal modules. Independent content, cell coordinates, colors and authored event frames become ordinary shapes, text and tracks.",
+  "parameters": {
+    "module_length": {
+      "default": 0.12,
+      "minimum": 0.06,
+      "maximum": 0.14
+    }
+  },
+  "required_capabilities": [
+    "shapes",
+    "text",
+    "color_tokens",
+    "content_substitution",
+    "transform_tracks"
+  ],
+  "background": {
+    "type": "token",
+    "name": "background"
+  },
+  "nodes": [
+    {
+      "type": "layer",
+      "layer": {
+        "role": "edition",
+        "content": {
+          "type": "text",
+          "text": {
+            "type": "slot",
+            "name": "edition"
+          },
+          "font": "sans",
+          "size": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.03
+          },
+          "max_width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.86
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "muted"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.065
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.09
+          }
+        },
+        "animations": []
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "title",
+        "content": {
+          "type": "text",
+          "text": {
+            "type": "slot",
+            "name": "title"
+          },
+          "font": "sans",
+          "size": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.12
+          },
+          "max_width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.44
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "primary"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.06
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.25
+          }
+        },
+        "animations": [
+          {
+            "property": "x",
+            "keyframes": [
+              {
+                "at": {
+                  "type": "frame",
+                  "frame": 0
+                },
+                "value": {
+                  "type": "canvas",
+                  "axis": "width",
+                  "fraction": -0.03
+                },
+                "easing": {
+                  "type": "cubic_bezier",
+                  "x1": 0.2,
+                  "y1": 0.8,
+                  "x2": 0.2,
+                  "y2": 1
+                }
+              },
+              {
+                "at": {
+                  "type": "event",
+                  "name": "title_in"
+                },
+                "value": {
+                  "type": "canvas",
+                  "axis": "width",
+                  "fraction": 0.06
+                }
+              }
+            ]
+          },
+          {
+            "property": "opacity",
+            "keyframes": [
+              {
+                "at": {
+                  "type": "frame",
+                  "frame": 0
+                },
+                "value": {
+                  "type": "literal",
+                  "value": 0
+                }
+              },
+              {
+                "at": {
+                  "type": "event",
+                  "name": "title_in"
+                },
+                "value": {
+                  "type": "literal",
+                  "value": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "subtitle",
+        "content": {
+          "type": "text",
+          "text": {
+            "type": "slot",
+            "name": "subtitle"
+          },
+          "font": "sans",
+          "size": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.035
+          },
+          "max_width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.43
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "primary"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.065
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.69
+          }
+        },
+        "animations": []
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "rule",
+        "content": {
+          "type": "rect",
+          "width": {
+            "type": "literal",
+            "value": 1
+          },
+          "height": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.63
+          },
+          "radius": {
+            "type": "literal",
+            "value": 0
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "muted"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.51
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.19
+          },
+          "opacity": {
+            "type": "literal",
+            "value": 0.45
+          }
+        },
+        "animations": []
+      }
+    },
+    {
+      "type": "for_each",
+      "role": "modules",
+      "items": "modules",
+      "nodes": [
+        {
+          "type": "layer",
+          "layer": {
+            "role": "stem",
+            "content": {
+              "type": "rect",
+              "width": {
+                "type": "multiply",
+                "left": {
+                  "type": "canvas",
+                  "axis": "width",
+                  "fraction": 1
+                },
+                "right": {
+                  "type": "parameter",
+                  "name": "module_length"
+                }
+              },
+              "height": {
+                "type": "canvas",
+                "axis": "height",
+                "fraction": 0.022
+              },
+              "radius": {
+                "type": "literal",
+                "value": 2
+              }
+            },
+            "color": {
+              "type": "token",
+              "name": "primary"
+            },
+            "transform": {
+              "x": {
+                "type": "multiply",
+                "left": {
+                  "type": "canvas",
+                  "axis": "width",
+                  "fraction": 1
+                },
+                "right": {
+                  "type": "item_number",
+                  "field": "x"
+                }
+              },
+              "y": {
+                "type": "multiply",
+                "left": {
+                  "type": "canvas",
+                  "axis": "height",
+                  "fraction": 1
+                },
+                "right": {
+                  "type": "item_number",
+                  "field": "y"
+                }
+              },
+              "rotation": {
+                "type": "item_number",
+                "field": "angle"
+              }
+            },
+            "animations": [
+              {
+                "property": "scale_x",
+                "keyframes": [
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 0
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0.01
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "event",
+                      "name": "title_in"
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0.01
+                    },
+                    "easing": {
+                      "type": "cubic_bezier",
+                      "x1": 0.2,
+                      "y1": 0.8,
+                      "x2": 0.2,
+                      "y2": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "event",
+                      "name": "modules_in"
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  }
+                ]
+              },
+              {
+                "property": "rotation_degrees",
+                "keyframes": [
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 0
+                    },
+                    "value": {
+                      "type": "item_number",
+                      "field": "angle"
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "event",
+                      "name": "accent"
+                    },
+                    "value": {
+                      "type": "item_number",
+                      "field": "angle"
+                    },
+                    "easing": {
+                      "type": "cubic_bezier",
+                      "x1": 0.2,
+                      "y1": 0.8,
+                      "x2": 0.2,
+                      "y2": 1
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "event",
+                      "name": "settle"
+                    },
+                    "value": {
+                      "type": "add",
+                      "left": {
+                        "type": "item_number",
+                        "field": "angle"
+                      },
+                      "right": {
+                        "type": "literal",
+                        "value": 90
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "layer",
+          "layer": {
+            "role": "disc",
+            "content": {
+              "type": "circle",
+              "radius": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.028
+              }
+            },
+            "color": {
+              "type": "token",
+              "name": "accent"
+            },
+            "transform": {
+              "x": {
+                "type": "multiply",
+                "left": {
+                  "type": "canvas",
+                  "axis": "width",
+                  "fraction": 1
+                },
+                "right": {
+                  "type": "item_number",
+                  "field": "x"
+                }
+              },
+              "y": {
+                "type": "multiply",
+                "left": {
+                  "type": "canvas",
+                  "axis": "height",
+                  "fraction": 1
+                },
+                "right": {
+                  "type": "item_number",
+                  "field": "y"
+                }
+              }
+            },
+            "animations": [
+              {
+                "property": "scale_x",
+                "keyframes": [
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 0
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0.05
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "event",
+                      "name": "title_in"
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0.05
+                    },
+                    "easing": {
+                      "type": "spring",
+                      "mass": 1,
+                      "stiffness": 100,
+                      "damping": 15,
+                      "initial_velocity": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "event",
+                      "name": "modules_in"
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  }
+                ]
+              },
+              {
+                "property": "scale_y",
+                "keyframes": [
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 0
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0.05
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "event",
+                      "name": "title_in"
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0.05
+                    },
+                    "easing": {
+                      "type": "spring",
+                      "mass": 1,
+                      "stiffness": 100,
+                      "damping": 15,
+                      "initial_velocity": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "event",
+                      "name": "modules_in"
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "layer",
+          "layer": {
+            "role": "label",
+            "content": {
+              "type": "text",
+              "text": {
+                "type": "item_text",
+                "field": "label"
+              },
+              "font": "sans",
+              "size": {
+                "type": "canvas",
+                "axis": "height",
+                "fraction": 0.029
+              },
+              "max_width": {
+                "type": "canvas",
+                "axis": "width",
+                "fraction": 0.12
+              }
+            },
+            "color": {
+              "type": "token",
+              "name": "muted"
+            },
+            "transform": {
+              "x": {
+                "type": "add",
+                "left": {
+                  "type": "multiply",
+                  "left": {
+                    "type": "canvas",
+                    "axis": "width",
+                    "fraction": 1
+                  },
+                  "right": {
+                    "type": "item_number",
+                    "field": "x"
+                  }
+                },
+                "right": {
+                  "type": "canvas",
+                  "axis": "width",
+                  "fraction": -0.018
+                }
+              },
+              "y": {
+                "type": "add",
+                "left": {
+                  "type": "multiply",
+                  "left": {
+                    "type": "canvas",
+                    "axis": "height",
+                    "fraction": 1
+                  },
+                  "right": {
+                    "type": "item_number",
+                    "field": "y"
+                  }
+                },
+                "right": {
+                  "type": "canvas",
+                  "axis": "height",
+                  "fraction": -0.092
+                }
+              }
+            },
+            "animations": [
+              {
+                "property": "opacity",
+                "keyframes": [
+                  {
+                    "at": {
+                      "type": "frame",
+                      "frame": 0
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "event",
+                      "name": "modules_in"
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 0
+                    }
+                  },
+                  {
+                    "at": {
+                      "type": "event",
+                      "name": "accent"
+                    },
+                    "value": {
+                      "type": "literal",
+                      "value": 1
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "footer",
+        "content": {
+          "type": "text",
+          "text": {
+            "type": "slot",
+            "name": "footer"
+          },
+          "font": "sans",
+          "size": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.027
+          },
+          "max_width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.87
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "muted"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.065
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.9
+          }
+        },
+        "animations": []
+      }
+    }
+  ]
+}

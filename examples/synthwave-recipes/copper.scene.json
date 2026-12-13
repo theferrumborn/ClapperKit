@@ -1,0 +1,819 @@
+{
+  "schema_version": 35,
+  "name": "copper synthwave",
+  "width": 720,
+  "height": 480,
+  "fps": {
+    "numerator": 30,
+    "denominator": 1
+  },
+  "duration_frames": 300,
+  "seed": 1985,
+  "background": [
+    0.035,
+    0.012,
+    0.045,
+    1.0
+  ],
+  "fonts": [
+    {
+      "id": "sans",
+      "path": "assets/NotoSans-Regular.ttf",
+      "family": "Noto Sans"
+    }
+  ],
+  "layers": [
+    {
+      "id": "r.copper.grain-field",
+      "content": {
+        "type": "rect",
+        "width": 720.0,
+        "height": 480.0,
+        "radius": 0.0
+      },
+      "color": [
+        0.035,
+        0.012,
+        0.045,
+        1.0
+      ],
+      "transform": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null,
+      "effects": [
+        {
+          "type": "grain",
+          "amount": 0.012,
+          "seed": 13764850661697019411,
+          "hold_frames": 3,
+          "clock": "owner",
+          "chromatic": false
+        }
+      ]
+    },
+    {
+      "id": "r.copper.sun",
+      "content": {
+        "type": "circle",
+        "radius": 105.6
+      },
+      "color": [
+        1.0,
+        0.58,
+        0.22,
+        1.0
+      ],
+      "transform": {
+        "x": 360.0,
+        "y": 201.6,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "y",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 259.20000000000005,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 110,
+              "value": 201.6,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null,
+      "effects": [
+        {
+          "type": "glow",
+          "sigma": 7.0,
+          "color": [
+            1.0,
+            0.08,
+            0.4,
+            0.9
+          ],
+          "intensity": 0.55
+        }
+      ]
+    },
+    {
+      "id": "r.copper.scan-0",
+      "content": {
+        "type": "rect",
+        "width": 122.4,
+        "height": 4.319999999999999,
+        "radius": 0.0
+      },
+      "color": [
+        0.035,
+        0.012,
+        0.045,
+        1.0
+      ],
+      "transform": {
+        "x": 298.8,
+        "y": 194.4,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.copper.scan-1",
+      "content": {
+        "type": "rect",
+        "width": 141.12,
+        "height": 5.279999999999999,
+        "radius": 0.0
+      },
+      "color": [
+        0.035,
+        0.012,
+        0.045,
+        1.0
+      ],
+      "transform": {
+        "x": 289.44,
+        "y": 210.24,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.copper.scan-2",
+      "content": {
+        "type": "rect",
+        "width": 151.2,
+        "height": 6.72,
+        "radius": 0.0
+      },
+      "color": [
+        0.035,
+        0.012,
+        0.045,
+        1.0
+      ],
+      "transform": {
+        "x": 284.40000000000003,
+        "y": 228.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.copper.scan-3",
+      "content": {
+        "type": "rect",
+        "width": 144.0,
+        "height": 8.639999999999999,
+        "radius": 0.0
+      },
+      "color": [
+        0.035,
+        0.012,
+        0.045,
+        1.0
+      ],
+      "transform": {
+        "x": 288.0,
+        "y": 247.2,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.copper.scan-4",
+      "content": {
+        "type": "rect",
+        "width": 115.2,
+        "height": 10.56,
+        "radius": 0.0
+      },
+      "color": [
+        0.035,
+        0.012,
+        0.045,
+        1.0
+      ],
+      "transform": {
+        "x": 302.4,
+        "y": 268.8,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.copper.mountains",
+      "content": {
+        "type": "vector",
+        "shape": {
+          "source": {
+            "type": "inline",
+            "path": {
+              "commands": [
+                {
+                  "type": "move",
+                  "to": [
+                    0.0,
+                    230.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    90.0,
+                    160.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    170.0,
+                    225.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    250.0,
+                    175.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    330.0,
+                    230.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    410.0,
+                    165.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    500.0,
+                    230.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    565.0,
+                    175.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    640.0,
+                    230.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    640.0,
+                    255.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    0.0,
+                    255.0
+                  ]
+                },
+                {
+                  "type": "close"
+                }
+              ],
+              "fill_rule": "non_zero"
+            }
+          },
+          "fill": true
+        }
+      },
+      "color": [
+        0.06,
+        0.015,
+        0.12,
+        1.0
+      ],
+      "transform": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale_x": 1.125,
+        "scale_y": 1.3333333333333337,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.copper.grid",
+      "content": {
+        "type": "vector",
+        "shape": {
+          "source": {
+            "type": "inline",
+            "path": {
+              "commands": [
+                {
+                  "type": "move",
+                  "to": [
+                    320.0,
+                    220.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    -200.0,
+                    360.0
+                  ]
+                },
+                {
+                  "type": "move",
+                  "to": [
+                    320.0,
+                    220.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    -100.0,
+                    360.0
+                  ]
+                },
+                {
+                  "type": "move",
+                  "to": [
+                    320.0,
+                    220.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    0.0,
+                    360.0
+                  ]
+                },
+                {
+                  "type": "move",
+                  "to": [
+                    320.0,
+                    220.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    100.0,
+                    360.0
+                  ]
+                },
+                {
+                  "type": "move",
+                  "to": [
+                    320.0,
+                    220.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    200.0,
+                    360.0
+                  ]
+                },
+                {
+                  "type": "move",
+                  "to": [
+                    320.0,
+                    220.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    320.0,
+                    360.0
+                  ]
+                },
+                {
+                  "type": "move",
+                  "to": [
+                    320.0,
+                    220.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    440.0,
+                    360.0
+                  ]
+                },
+                {
+                  "type": "move",
+                  "to": [
+                    320.0,
+                    220.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    540.0,
+                    360.0
+                  ]
+                },
+                {
+                  "type": "move",
+                  "to": [
+                    320.0,
+                    220.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    640.0,
+                    360.0
+                  ]
+                },
+                {
+                  "type": "move",
+                  "to": [
+                    320.0,
+                    220.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    740.0,
+                    360.0
+                  ]
+                },
+                {
+                  "type": "move",
+                  "to": [
+                    320.0,
+                    220.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    840.0,
+                    360.0
+                  ]
+                },
+                {
+                  "type": "move",
+                  "to": [
+                    0.0,
+                    224.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    640.0,
+                    224.0
+                  ]
+                },
+                {
+                  "type": "move",
+                  "to": [
+                    0.0,
+                    231.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    640.0,
+                    231.0
+                  ]
+                },
+                {
+                  "type": "move",
+                  "to": [
+                    0.0,
+                    241.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    640.0,
+                    241.0
+                  ]
+                },
+                {
+                  "type": "move",
+                  "to": [
+                    0.0,
+                    255.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    640.0,
+                    255.0
+                  ]
+                },
+                {
+                  "type": "move",
+                  "to": [
+                    0.0,
+                    274.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    640.0,
+                    274.0
+                  ]
+                },
+                {
+                  "type": "move",
+                  "to": [
+                    0.0,
+                    299.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    640.0,
+                    299.0
+                  ]
+                },
+                {
+                  "type": "move",
+                  "to": [
+                    0.0,
+                    330.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    640.0,
+                    330.0
+                  ]
+                },
+                {
+                  "type": "move",
+                  "to": [
+                    0.0,
+                    359.0
+                  ]
+                },
+                {
+                  "type": "line",
+                  "to": [
+                    640.0,
+                    359.0
+                  ]
+                }
+              ],
+              "fill_rule": "non_zero"
+            }
+          },
+          "fill": false,
+          "stroke": {
+            "width": 1.4,
+            "line_cap": "round",
+            "line_join": "round",
+            "miter_limit": 4.0,
+            "dash_array": [],
+            "dash_offset": 0.0
+          }
+        }
+      },
+      "color": [
+        0.4,
+        0.39,
+        0.95,
+        1.0
+      ],
+      "transform": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale_x": 1.125,
+        "scale_y": 1.3333333333333337,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 65,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.copper.eyebrow",
+      "content": {
+        "type": "text",
+        "text": "SYNTHETIC DAWN   /   02",
+        "font": "sans",
+        "size": 16.8,
+        "max_width": 633.6
+      },
+      "color": [
+        0.75,
+        0.55,
+        0.8,
+        1.0
+      ],
+      "transform": {
+        "x": 46.8,
+        "y": 36.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.copper.title-panel",
+      "content": {
+        "type": "rect",
+        "width": 403.2000000000001,
+        "height": 81.60000000000001,
+        "radius": 0.0
+      },
+      "color": [
+        0.035,
+        0.012,
+        0.045,
+        1.0
+      ],
+      "transform": {
+        "x": 32.4,
+        "y": 372.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.copper.title",
+      "content": {
+        "type": "text",
+        "text": "AFTER / GLOW",
+        "font": "sans",
+        "size": 36.0,
+        "max_width": 633.6
+      },
+      "color": [
+        0.98,
+        0.93,
+        1.0,
+        1.0
+      ],
+      "transform": {
+        "x": 46.8,
+        "y": 379.2000000000001,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "easing": {
+                "type": "linear"
+              }
+            },
+            {
+              "frame": 95,
+              "value": 1.0,
+              "easing": {
+                "type": "linear"
+              }
+            }
+          ]
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": null
+    },
+    {
+      "id": "r.copper.footer",
+      "content": {
+        "type": "text",
+        "text": "ORIGINAL MOTION STUDY  /  1985",
+        "font": "sans",
+        "size": 13.44,
+        "max_width": 633.6
+      },
+      "color": [
+        0.75,
+        0.55,
+        0.8,
+        1.0
+      ],
+      "transform": {
+        "x": 46.8,
+        "y": 434.4,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "rotation_degrees": 0.0,
+        "opacity": 1.0
+      },
+      "animations": [],
+      "start_frame": 0,
+      "end_frame": null
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "edits": [
+    {"composition":"c.r.windows.first","layer_id":"r.windows.first.caption","rectangle":[76.8,12.6,486.4,54.0],"min_size":6.0,"max_size":28.8,"steps":24,"alignment":["center","center"]},
+    {"composition":"c.r.windows.second","layer_id":"r.windows.second.caption","rectangle":[76.8,12.6,486.4,54.0],"min_size":6.0,"max_size":28.8,"steps":24,"alignment":["center","center"]},
+    {"composition":"c.r.windows.third","layer_id":"r.windows.third.caption","rectangle":[76.8,12.6,486.4,54.0],"min_size":6.0,"max_size":28.8,"steps":24,"alignment":["center","center"]},
+    {"composition":"c.r.windows.fourth","layer_id":"r.windows.fourth.caption","rectangle":[76.8,12.6,486.4,54.0],"min_size":6.0,"max_size":28.8,"steps":24,"alignment":["center","center"]}
+  ]
+}

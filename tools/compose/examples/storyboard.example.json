@@ -1,0 +1,8 @@
+{
+  "title": "FLOOR 13 — storyboard demo",
+  "shots": [
+    {"kind": "title", "title": "FLOOR 13", "subtitle": "CONTAINMENT BREACH", "duration_frames": 120},
+    {"kind": "statement", "text": "NO BROWSER. NO NODE.", "caption": "PURE RUST MOTION.", "duration_frames": 150},
+    {"kind": "end", "title": "NO EXIT.", "subtitle": "FLOOR 13", "duration_frames": 90}
+  ]
+}

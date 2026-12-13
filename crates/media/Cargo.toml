@@ -1,0 +1,36 @@
+[package]
+name = "rve-media"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+rve-core = { version = "0.1.0", path = "../core" }
+rve-scene = { version = "0.1.0", path = "../scene" }
+rve-render = { version = "0.1.0", path = "../render" }
+rav1e.workspace = true
+muxide.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+# Portable transfer functions shared with the existing render/audio dependency graph.
+libm = { version = "=0.2.16", default-features = false, features = ["force-soft-floats"] }
+
+# Optional bounded AV1-in-MP4 decoder. Pinned MIT forks are vendored under
+# vendor/oxideav-*; see their FORK_NOTES.md and the clip decode evidence.
+oxideav-core = { version = "=0.1.42", path = "../../vendor/oxideav-core", optional = true }
+oxideav-av1 = { version = "=0.1.21", path = "../../vendor/oxideav-av1", optional = true }
+oxideav-mp4 = { version = "=0.0.10", path = "../../vendor/oxideav-mp4", optional = true }
+
+[features]
+# Build the bounded video-clip decode adapter; the default headless engine does not select it.
+clip-decode = ["dep:oxideav-core", "dep:oxideav-av1", "dep:oxideav-mp4"]
+# Opt-in SIMD assembly kernels inside rav1e (AArch64 NEON via cc; x86_64 AVX2 via nasm-rs).
+av1-asm = ["rav1e/asm"]
+
+[dev-dependencies]
+sha2 = { version = "0.10", default-features = false }
+
+[lints]
+workspace = true

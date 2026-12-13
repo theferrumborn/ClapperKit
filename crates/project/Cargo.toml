@@ -1,0 +1,47 @@
+[package]
+name = "rve-project"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+# Native GIF decoding is opt-in independently of AV1.
+gif-decode = ["dep:gif"]
+audio-decode = ["rve-audio/decode"]
+# Optional bounded AV1-in-MP4 clip decoding for clip projects.
+clip-decode = ["dep:rve-media", "rve-media/clip-decode"]
+
+[dependencies]
+gif = { version = "=0.14.2", default-features = false, features = ["std"], optional = true }
+rve-scene = { version = "0.1.0", path = "../scene" }
+rve-animation = { version = "0.1.0", path = "../animation" }
+rve-render = { version = "0.1.0", path = "../render" }
+rve-import3d = { version = "0.1.0", path = "../import3d" }
+rve-graphics = { version = "0.1.0", path = "../graphics" }
+rve-audio = { version = "0.1.0", path = "../audio" }
+rve-media = { version = "0.1.0", path = "../media", optional = true }
+serde.workspace = true
+serde_json.workspace = true
+schemars.workspace = true
+blake3.workspace = true
+cosmic-text.workspace = true
+thiserror.workspace = true
+unicode-segmentation = "=1.13.3"
+ego-tree = { version = "=0.10.0", default-features = false }
+html5ever = { version = "=0.36.1", default-features = false }
+# Pure-Rust curve topology, shared with the fork's path-operation implementation.
+kurbo = "=0.13.1"
+linesweeper = "=0.5.0"
+
+[target.'cfg(windows)'.dependencies]
+same-file = "=1.0.6"
+
+[target.'cfg(unix)'.dependencies]
+nix = { version = "0.31.3", default-features = false, features = ["dir", "fs"] }
+rustix = { version = "1.1.6", features = ["fs"] }
+
+[target.'cfg(unix)'.dev-dependencies]
+nix = { version = "0.31.3", default-features = false, features = ["term", "process"] }
+
+[lints]
+workspace = true

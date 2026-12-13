@@ -1,0 +1,523 @@
+{
+  "authoring_version": 1,
+  "id": "aurora-glass",
+  "revision": 2,
+  "name": "Aurora Glass",
+  "description": "Original parameterized diffuse-light and ordered glass study with reusable canvas-relative field, panel and typography controls.",
+  "parameters": {
+    "field_radius": {
+      "default": 0.45,
+      "minimum": 0.25,
+      "maximum": 0.6
+    },
+    "panel_height": {
+      "default": 0.68,
+      "minimum": 0.6,
+      "maximum": 0.74
+    },
+    "title_size": {
+      "default": 0.09,
+      "minimum": 0.06,
+      "maximum": 0.1
+    },
+    "detail_size": {
+      "default": 0.045,
+      "minimum": 0.03,
+      "maximum": 0.05
+    }
+  },
+  "required_capabilities": [
+    "shapes",
+    "text",
+    "materials",
+    "color_tokens",
+    "content_substitution",
+    "transform_tracks"
+  ],
+  "background": {
+    "type": "token",
+    "name": "background"
+  },
+  "nodes": [
+    {
+      "type": "layer",
+      "layer": {
+        "role": "light-0",
+        "content": {
+          "type": "circle",
+          "radius": {
+            "type": "multiply",
+            "left": {
+              "type": "canvas",
+              "axis": "height",
+              "fraction": 1
+            },
+            "right": {
+              "type": "parameter",
+              "name": "field_radius"
+            }
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "aurora_a"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.15
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.3
+          }
+        },
+        "animations": [
+          {
+            "property": "x",
+            "keyframes": [
+              {
+                "at": {
+                  "type": "event",
+                  "name": "flow_start"
+                },
+                "value": {
+                  "type": "canvas",
+                  "axis": "width",
+                  "fraction": 0.15
+                },
+                "easing": {
+                  "type": "linear"
+                }
+              },
+              {
+                "at": {
+                  "type": "event",
+                  "name": "flow_turn"
+                },
+                "value": {
+                  "type": "canvas",
+                  "axis": "width",
+                  "fraction": 0.85
+                },
+                "easing": {
+                  "type": "linear"
+                }
+              },
+              {
+                "at": {
+                  "type": "event",
+                  "name": "flow_end"
+                },
+                "value": {
+                  "type": "canvas",
+                  "axis": "width",
+                  "fraction": 0.15
+                },
+                "easing": {
+                  "type": "linear"
+                }
+              }
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "type": "blur",
+            "sigma": 16
+          }
+        ]
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "light-1",
+        "content": {
+          "type": "circle",
+          "radius": {
+            "type": "multiply",
+            "left": {
+              "type": "canvas",
+              "axis": "height",
+              "fraction": 1
+            },
+            "right": {
+              "type": "parameter",
+              "name": "field_radius"
+            }
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "aurora_b"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.7
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.65
+          }
+        },
+        "animations": [
+          {
+            "property": "x",
+            "keyframes": [
+              {
+                "at": {
+                  "type": "event",
+                  "name": "flow_start"
+                },
+                "value": {
+                  "type": "canvas",
+                  "axis": "width",
+                  "fraction": 0.7
+                },
+                "easing": {
+                  "type": "linear"
+                }
+              },
+              {
+                "at": {
+                  "type": "event",
+                  "name": "flow_turn"
+                },
+                "value": {
+                  "type": "canvas",
+                  "axis": "width",
+                  "fraction": 0.30000000000000004
+                },
+                "easing": {
+                  "type": "linear"
+                }
+              },
+              {
+                "at": {
+                  "type": "event",
+                  "name": "flow_end"
+                },
+                "value": {
+                  "type": "canvas",
+                  "axis": "width",
+                  "fraction": 0.7
+                },
+                "easing": {
+                  "type": "linear"
+                }
+              }
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "type": "blur",
+            "sigma": 16
+          }
+        ]
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "light-2",
+        "content": {
+          "type": "circle",
+          "radius": {
+            "type": "multiply",
+            "left": {
+              "type": "canvas",
+              "axis": "height",
+              "fraction": 1
+            },
+            "right": {
+              "type": "parameter",
+              "name": "field_radius"
+            }
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "aurora_c"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.9
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.1
+          }
+        },
+        "animations": [
+          {
+            "property": "x",
+            "keyframes": [
+              {
+                "at": {
+                  "type": "event",
+                  "name": "flow_start"
+                },
+                "value": {
+                  "type": "canvas",
+                  "axis": "width",
+                  "fraction": 0.9
+                },
+                "easing": {
+                  "type": "linear"
+                }
+              },
+              {
+                "at": {
+                  "type": "event",
+                  "name": "flow_turn"
+                },
+                "value": {
+                  "type": "canvas",
+                  "axis": "width",
+                  "fraction": 0.09999999999999998
+                },
+                "easing": {
+                  "type": "linear"
+                }
+              },
+              {
+                "at": {
+                  "type": "event",
+                  "name": "flow_end"
+                },
+                "value": {
+                  "type": "canvas",
+                  "axis": "width",
+                  "fraction": 0.9
+                },
+                "easing": {
+                  "type": "linear"
+                }
+              }
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "type": "blur",
+            "sigma": 16
+          }
+        ]
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "glass",
+        "content": {
+          "type": "rect",
+          "width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.76
+          },
+          "height": {
+            "type": "multiply",
+            "left": {
+              "type": "canvas",
+              "axis": "height",
+              "fraction": 1
+            },
+            "right": {
+              "type": "parameter",
+              "name": "panel_height"
+            }
+          },
+          "radius": {
+            "type": "literal",
+            "value": 16
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "glass"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.12
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.16
+          }
+        },
+        "animations": [],
+        "backdrop": {
+          "sigma": 6,
+          "tint": [
+            0.8,
+            0.9,
+            1,
+            0.08
+          ],
+          "refraction": {
+            "amplitude_px": [
+              3,
+              2
+            ],
+            "cell_size_px": 36,
+            "seed": 17,
+            "hold_frames": 3,
+            "clock": "owner",
+            "edge": "clamp"
+          }
+        }
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "eyebrow",
+        "content": {
+          "type": "text",
+          "text": {
+            "type": "slot",
+            "name": "eyebrow"
+          },
+          "font": "sans",
+          "size": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.04
+          },
+          "max_width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.64
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "ink"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.18
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.27
+          }
+        },
+        "animations": []
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "title",
+        "content": {
+          "type": "text",
+          "text": {
+            "type": "slot",
+            "name": "title"
+          },
+          "font": "sans",
+          "size": {
+            "type": "multiply",
+            "left": {
+              "type": "canvas",
+              "axis": "height",
+              "fraction": 1
+            },
+            "right": {
+              "type": "parameter",
+              "name": "title_size"
+            }
+          },
+          "max_width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.64
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "ink"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.18
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.38
+          }
+        },
+        "animations": []
+      }
+    },
+    {
+      "type": "layer",
+      "layer": {
+        "role": "detail",
+        "content": {
+          "type": "text",
+          "text": {
+            "type": "slot",
+            "name": "detail"
+          },
+          "font": "sans",
+          "size": {
+            "type": "multiply",
+            "left": {
+              "type": "canvas",
+              "axis": "height",
+              "fraction": 1
+            },
+            "right": {
+              "type": "parameter",
+              "name": "detail_size"
+            }
+          },
+          "max_width": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.64
+          }
+        },
+        "color": {
+          "type": "token",
+          "name": "ink"
+        },
+        "transform": {
+          "x": {
+            "type": "canvas",
+            "axis": "width",
+            "fraction": 0.18
+          },
+          "y": {
+            "type": "canvas",
+            "axis": "height",
+            "fraction": 0.62
+          }
+        },
+        "animations": []
+      }
+    }
+  ]
+}
