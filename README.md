@@ -1,8 +1,10 @@
-# RustVideo Engine
+# ClapperKit — Rust Video Creator & Editor
 
-**Public alpha · command line and agent skills · editable 2D and 3D animation**
+**Public alpha · CLI and agent skills · 2D, 2.5D and 3D animation**
 
-Draw a scene in Rust, animate it on a frame clock, inspect the result, then export a local MP4. An agent can work with the same scene files and commands you use. The default workflow runs offline once dependencies are installed. No account, model API or external media executable is required.
+ClapperKit is the working title for the RustVideo engine and tools. The CLI is `rve`. Compose flat artwork, layer it for parallax, stage 3D objects or combine them in a single editable project.
+
+Animate on a frame clock, inspect the result and export a local MP4. An agent can work with the same scene files and commands you use. The default workflow runs offline once dependencies are installed. No account, model API or external media executable is required.
 
 The current scene format is **Scene35**. RustVideo is an independent project. It is not affiliated with or endorsed by the Rust Project or Rust Foundation.
 
